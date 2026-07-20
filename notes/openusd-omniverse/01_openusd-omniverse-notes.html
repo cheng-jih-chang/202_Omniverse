@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark" data-lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>01_openusd-omniverse-notes</title>
+<style>
+:root,
+html[data-theme="dark"] {
+  --bg: #0f1419;
+  --bg-page: linear-gradient(165deg, #0b1018 0%, #152030 45%, #0f1419 100%);
+  --bg-elev: #1a2332;
+  --bg-card: #243044;
+  --border: #3d4f66;
+  --text: #e8eef7;
+  --muted: #a8b8cc;
+  --accent: #4db6ff;
+  --accent-2: #7dcea0;
+  --warn: #f0c14a;
+  --danger: #ff8a80;
+  --code-bg: #0a0e14;
+  --code-text: #d5e4f5;
+  --banner-bg: linear-gradient(90deg, #1e3a5f, #1a4a3a);
+  --banner-code: #fff;
+  --callout-start-bg: #15304a;
+  --callout-open-bg: #1a3a2e;
+  --callout-rebuild-bg: #3a2e14;
+  --callout-ok-bg: #1a2e22;
+  --node-kit: #90caf9;
+  --node-app: #ce93d8;
+  --node-stage: #ffcc80;
+  --radius: 8px;
+  --toc-width: 15rem;
+  --max: 920px;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+html[data-theme="light"] {
+  --bg: #f4f6f9;
+  --bg-page: linear-gradient(165deg, #eef2f7 0%, #e4ebf3 45%, #f4f6f9 100%);
+  --bg-elev: #ffffff;
+  --bg-card: #eef2f7;
+  --border: #c5d0de;
+  --text: #1a2433;
+  --muted: #5a6b7d;
+  --accent: #0077c8;
+  --accent-2: #1a8f5c;
+  --warn: #a67c00;
+  --danger: #c62828;
+  --code-bg: #e8eef5;
+  --code-text: #1a2433;
+  --banner-bg: linear-gradient(90deg, #d6e8f7, #d4efe4);
+  --banner-code: #1a2433;
+  --callout-start-bg: #e3f0fa;
+  --callout-open-bg: #e4f5ec;
+  --callout-rebuild-bg: #faf0d8;
+  --callout-ok-bg: #e4f5ec;
+  --node-kit: #1565c0;
+  --node-app: #7b1fa2;
+  --node-stage: #e65100;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+html[data-lang="zh"] .lang-en { display: none !important; }
+html[data-lang="en"] .lang-zh { display: none !important; }
+html[data-lang="en"] body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+body {
+  margin: 0;
+  font-family: "Segoe UI", "Microsoft JhengHei", "PingFang TC", sans-serif;
+  background: var(--bg-page);
+  color: var(--text);
+  line-height: 1.65;
+  min-height: 100vh;
+}
+a { color: var(--accent); }
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--bg-elev);
+  color: var(--text);
+  padding: 0.5rem 1rem;
+  z-index: 1000;
+}
+.skip-link:focus { left: 0.5rem; top: 0.5rem; }
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg-elev);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+.header-inner {
+  max-width: calc(var(--toc-width) + var(--max) + 4rem);
+  margin: 0 auto;
+  padding: 0.75rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: space-between;
+}
+.brand {
+  margin: 0;
+  font-weight: 700;
+  font-size: 1rem;
+}
+.header-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  border-radius: 0.375rem;
+  padding: 0.4rem 0.75rem;
+}
+button:hover { border-color: var(--accent); color: var(--accent); }
+.lang-switch button.is-active {
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 700;
+}
+.layout {
+  max-width: calc(var(--toc-width) + var(--max) + 4rem);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  padding: 1.25rem;
+  align-items: start;
+}
+
+.toc {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+}
+.toc h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  color: var(--accent);
+}
+.toc ol {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+.toc li { margin: 0.2rem 0; }
+.toc a {
+  text-decoration: none;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.toc a:hover { color: var(--accent); text-decoration: underline; }
+.toc-mobile { display: block; }
+.toc-desktop { display: none; }
+
+.page-intro {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.25rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+.page-intro h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  letter-spacing: 0.02em;
+}
+.page-intro > p {
+  margin: 0;
+  color: var(--muted);
+  max-width: 40rem;
+}
+
+.banner {
+  margin-top: 1.25rem;
+  padding: 1rem 1.15rem;
+  background: var(--banner-bg);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+}
+.banner strong { color: var(--accent); display: block; margin-bottom: 0.35rem; }
+.banner code, .callout code, pre, code {
+  font-family: Consolas, "Cascadia Mono", "Courier New", monospace;
+}
+.banner code {
+  display: block;
+  margin-top: 0.25rem;
+  word-break: break-all;
+  color: var(--banner-code);
+  font-size: 0.9rem;
+}
+
+.content {
+  min-width: 0;
+}
+main {
+  padding: 0 0 1rem;
+}
+section {
+  margin-bottom: 2.25rem;
+}
+section > h2 {
+  margin: 0 0 0.85rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 1.25rem;
+  color: var(--accent);
+}
+article {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.2rem;
+  margin-bottom: 1rem;
+}
+article h3 {
+  margin: 0 0 0.6rem;
+  font-size: 1.05rem;
+  color: var(--accent-2);
+}
+p, li { color: var(--text); }
+.muted { color: var(--muted); }
+ul, ol { padding-left: 1.25rem; }
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.9rem 1rem;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--code-text);
+  margin: 0.75rem 0;
+}
+code {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.1rem 0.35rem;
+  font-size: 0.88em;
+}
+pre code {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: inherit;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  margin: 0.75rem 0;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 0.55rem 0.7rem;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: var(--bg-card); color: var(--accent); }
+.callout {
+  border-radius: var(--radius);
+  padding: 1rem 1.15rem;
+  margin: 1rem 0;
+  border: 1px solid var(--border);
+}
+.callout-start {
+  background: var(--callout-start-bg);
+  border-color: var(--accent);
+}
+.callout-open {
+  background: var(--callout-open-bg);
+  border-color: var(--accent-2);
+}
+.callout-rebuild {
+  background: var(--callout-rebuild-bg);
+  border-color: var(--warn);
+}
+.callout-ok {
+  background: var(--callout-ok-bg);
+  border-color: var(--accent-2);
+}
+.callout h3 {
+  margin: 0 0 0.5rem;
+  color: var(--warn);
+}
+.callout-start h3, .callout-open h3 { color: var(--accent); }
+.callout-ok h3 { color: var(--accent-2); }
+
+.diagram {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem 0.75rem;
+  overflow-x: auto;
+}
+.diagram-title {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+.flow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  min-width: 280px;
+}
+.node {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.55rem 0.9rem;
+  text-align: center;
+  font-size: 0.9rem;
+  max-width: 100%;
+}
+.node-user { border-color: var(--accent); color: var(--accent); }
+.node-bat { border-color: var(--warn); color: var(--warn); min-width: min(100%, 320px); }
+.node-kit { border-color: var(--node-kit); color: var(--node-kit); }
+.node-app { border-color: var(--node-app); color: var(--node-app); }
+.node-mgr { border-color: var(--accent-2); color: var(--accent-2); min-width: min(100%, 280px); }
+.node-stage { border-color: var(--node-stage); color: var(--node-stage); }
+.arrow {
+  width: 2px;
+  height: 18px;
+  background: var(--muted);
+  position: relative;
+  margin: 2px 0;
+}
+.arrow::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 7px solid var(--muted);
+}
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  width: min(100%, 420px);
+  margin: 0.25rem 0;
+}
+.split .node { width: 100%; }
+.merge-line {
+  display: flex;
+  justify-content: center;
+  width: min(100%, 420px);
+  height: 20px;
+  position: relative;
+}
+.merge-line::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 25%;
+  right: 25%;
+  height: 2px;
+  background: var(--muted);
+}
+.merge-line::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 2px;
+  height: 20px;
+  background: var(--muted);
+  transform: translateX(-50%);
+}
+.ext-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.5rem;
+  width: min(100%, 560px);
+  margin: 0.5rem 0;
+}
+.ext-grid .node { font-size: 0.8rem; padding: 0.45rem 0.5rem; }
+
+.dataflow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  padding: 0.5rem 0;
+}
+.df-node {
+  background: var(--bg-card);
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  padding: 0.6rem 1.25rem;
+  min-width: 180px;
+  text-align: center;
+  font-weight: 600;
+}
+.df-arrow {
+  color: var(--accent);
+  font-size: 1.25rem;
+  line-height: 1.4;
+  margin: 0.15rem 0;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+@media (max-width: 700px) {
+  .two-col { grid-template-columns: 1fr; }
+  .split { grid-template-columns: 1fr; width: 100%; }
+  .merge-line { display: none; }
+}
+
+footer {
+  border-top: 1px solid var(--border);
+  background: var(--bg-elev);
+  padding: 1.25rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+footer .wrap {
+  max-width: calc(var(--toc-width) + var(--max) + 4rem);
+  margin: 0 auto;
+}
+
+.no-js-note {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 960px) {
+  .layout {
+    grid-template-columns: var(--toc-width) 1fr;
+  }
+  .toc-mobile { display: none; }
+  .toc-desktop {
+    display: block;
+    position: sticky;
+    top: 4.25rem;
+    max-height: calc(100vh - 5rem);
+    overflow: auto;
+  }
+  #menu-toggle { display: none; }
+}
+
+@media print {
+  .site-header,
+  .toc,
+  #menu-toggle,
+  .header-actions,
+  .no-js-note {
+    display: none !important;
+  }
+  .layout {
+    display: block;
+    max-width: none;
+    padding: 0;
+  }
+  body { background: white; color: black; }
+  a { color: inherit; text-decoration: none; }
+  pre { white-space: pre-wrap; }
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main"><span class="lang-zh">跳至主要內容</span><span class="lang-en">Skip to main content</span></a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <p class="brand">01_openusd-omniverse-notes</p>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" id="lang-zh" class="is-active" aria-pressed="true">中文</button>
+        <button type="button" id="lang-en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" id="menu-toggle" aria-expanded="false" aria-controls="toc-mobile"><span class="lang-zh">目錄</span><span class="lang-en">Contents</span></button>
+      <button type="button" id="theme-toggle" aria-pressed="true" aria-label="Toggle light or dark theme"><span class="lang-zh">淺色主題</span><span class="lang-en">Light theme</span></button>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <nav id="toc-mobile" class="toc toc-mobile" aria-label="Table of contents" hidden>
+    <h2><span class="lang-zh">目錄</span><span class="lang-en">Contents</span></h2>
+    <ol>
+      <li><a href="#s1"><span class="lang-zh">OpenUSD 概觀</span><span class="lang-en">Overview</span></a></li>
+      <li><a href="#s2"><span class="lang-zh">場景結構</span><span class="lang-en">Scene structure</span></a></li>
+      <li><a href="#s3"><span class="lang-zh">場景組合</span><span class="lang-en">Composition</span></a></li>
+      <li><a href="#s4">Variant Set</a></li>
+      <li><a href="#s5"><span class="lang-zh">Schema 與 Metadata</span><span class="lang-en">Schema &amp; Metadata</span></a></li>
+      <li><a href="#s6"><span class="lang-zh">座標轉換</span><span class="lang-en">Transforms</span></a></li>
+      <li><a href="#s7">Instancing</a></li>
+      <li><a href="#s8"><span class="lang-zh">材質與物理</span><span class="lang-en">Materials &amp; Physics</span></a></li>
+      <li><a href="#s9"><span class="lang-zh">USD 檔案格式</span><span class="lang-en">File formats</span></a></li>
+      <li><a href="#s10">Python</a></li>
+      <li><a href="#s11"><span class="lang-zh">工廠案例</span><span class="lang-en">Factory case</span></a></li>
+      <li><a href="#s12"><span class="lang-zh">BIM 對照</span><span class="lang-en">BIM mapping</span></a></li>
+      <li><a href="#s13"><span class="lang-zh">總複習</span><span class="lang-en">Review</span></a></li>
+    </ol>
+  </nav>
+
+  <nav class="toc toc-desktop" aria-label="Table of contents">
+    <h2><span class="lang-zh">目錄</span><span class="lang-en">Contents</span></h2>
+    <ol>
+      <li><a href="#s1"><span class="lang-zh">OpenUSD 概觀</span><span class="lang-en">Overview</span></a></li>
+      <li><a href="#s2"><span class="lang-zh">場景結構</span><span class="lang-en">Scene structure</span></a></li>
+      <li><a href="#s3"><span class="lang-zh">場景組合</span><span class="lang-en">Composition</span></a></li>
+      <li><a href="#s4">Variant Set</a></li>
+      <li><a href="#s5"><span class="lang-zh">Schema 與 Metadata</span><span class="lang-en">Schema &amp; Metadata</span></a></li>
+      <li><a href="#s6"><span class="lang-zh">座標轉換</span><span class="lang-en">Transforms</span></a></li>
+      <li><a href="#s7">Instancing</a></li>
+      <li><a href="#s8"><span class="lang-zh">材質與物理</span><span class="lang-en">Materials &amp; Physics</span></a></li>
+      <li><a href="#s9"><span class="lang-zh">USD 檔案格式</span><span class="lang-en">File formats</span></a></li>
+      <li><a href="#s10">Python</a></li>
+      <li><a href="#s11"><span class="lang-zh">工廠案例</span><span class="lang-en">Factory case</span></a></li>
+      <li><a href="#s12"><span class="lang-zh">BIM 對照</span><span class="lang-en">BIM mapping</span></a></li>
+      <li><a href="#s13"><span class="lang-zh">總複習</span><span class="lang-en">Review</span></a></li>
+    </ol>
+  </nav>
+
+  <div class="content">
+    <div class="page-intro">
+      <h1>01_openusd-omniverse-notes</h1>
+      <p><span class="lang-zh">OpenUSD 與 NVIDIA Omniverse 核心概念入門。可離線雙擊開啟。</span><span class="lang-en">Core OpenUSD and NVIDIA Omniverse concepts. Open offline by double-clicking this file.</span></p>
+      <div class="banner callout-start">
+        <strong><span class="lang-zh">給 BIM／建築軟體工程師</span><span class="lang-en">For BIM / AEC software engineers</span></strong>
+        <span class="lang-zh">官方術語保留英文；概念以繁體中文說明。BIM 類比有助理解，但不是一對一等同。專案根目錄：</span><span class="lang-en">Official terms stay in English; concepts are explained in parallel. BIM analogies help, but are not one-to-one. Project root:</span>
+        <code>202_Omniverse</code>
+      </div>
+    </div>
+
+    <main id="main">
+      <noscript>
+        <p class="no-js-note"><span class="lang-zh">JavaScript 已停用：主題與語言切換不可用，但全部筆記內容仍可閱讀。預設為深色主題與中文。</span><span class="lang-en">JavaScript is disabled: theme and language switching are unavailable, but all note content remains readable. Default is dark theme and Chinese.</span></p>
+      </noscript>
+
+  <section id="s1">
+    <h2><span class="lang-zh">1. OpenUSD 概觀</span><span class="lang-en">1. OpenUSD Overview</span></h2>
+    <article>
+      <h3><span class="lang-zh">什麼是 OpenUSD？</span><span class="lang-en">What is OpenUSD?</span></h3>
+      <p><span class="lang-zh"><strong>OpenUSD</strong>（Universal Scene Description）是一套場景描述<strong>框架</strong>。它不只定義幾何如何存檔，更定義場景如何被組合、覆寫、重用、延遲載入與跨應用互通。</span><span class="lang-en"><strong>OpenUSD</strong> (Universal Scene Description) is a scene-description <strong>framework</strong>. It defines more than how geometry is stored—it defines how scenes are composed, overridden, reused, deferred-loaded, and exchanged across apps.</span></p>
+      <p><span class="lang-zh">對 BIM 工程師來說，更貼切的起點是：把 OpenUSD 想成「可程式化、可分層、可重用的專案世界描述」，而不是另一個匯出匯入的模型容器。</span><span class="lang-en">For BIM engineers, a better starting point is to treat OpenUSD as a programmable, layered, reusable project-world description—not another export/import model container.</span></p>
+      <p class="muted"><span class="lang-zh">若只把 OpenUSD 想成另一種檔案格式，會低估其核心價值。檔案格式關心如何序列化資料；OpenUSD 更關心多份意見如何組成一個一致世界。</span><span class="lang-en">Thinking of OpenUSD as “just another file format” undersells it. Formats serialize data; OpenUSD focuses on how multiple opinions compose into one coherent world.</span></p>
+    </article>
+    <article>
+      <h3><span class="lang-zh">Omniverse 如何使用 OpenUSD？</span><span class="lang-en">How Omniverse uses OpenUSD</span></h3>
+      <p><span class="lang-zh"><strong>NVIDIA Omniverse</strong> 以 OpenUSD 作為核心場景語意與協作基礎。應用、Extension、模擬器與連線工具可讀寫同一套 USD 資料，在 Kit 環境中組成可預覽、協作與模擬的世界。</span><span class="lang-en"><strong>NVIDIA Omniverse</strong> uses OpenUSD as its core scene semantics and collaboration foundation. Apps, Extensions, simulators, and connectors read/write the same USD data inside Kit to preview, collaborate, and simulate.</span></p>
+    </article>
+    <article>
+      <h3><span class="lang-zh">各領域價值</span><span class="lang-en">Value by domain</span></h3>
+      <table>
+        <thead>
+          <tr><th><span class="lang-zh">領域</span><span class="lang-en">Domain</span></th><th><span class="lang-zh">價值</span><span class="lang-en">Value</span></th></tr>
+        </thead>
+        <tbody>
+          <tr><td>BIM</td><td><span class="lang-zh">分專業 Layer、設備重用、參數化屬性、座標與單位統一</span><span class="lang-en">Discipline Layers, asset reuse, parametric attributes, unified units/coords</span></td></tr>
+          <tr><td><span class="lang-zh">工廠</span><span class="lang-en">Factory</span></td><td><span class="lang-zh">大型場景分層、Payload 延遲載入、重複設備 Instancing</span><span class="lang-en">Large-scene layering, Payload deferred load, repeated Instancing</span></td></tr>
+          <tr><td><span class="lang-zh">機器人</span><span class="lang-en">Robotics</span></td><td><span class="lang-zh">資產 Reference、路徑與關係、物理碰撞</span><span class="lang-en">Asset References, paths/relationships, physics collision</span></td></tr>
+          <tr><td><span class="lang-zh">模擬</span><span class="lang-en">Simulation</span></td><td><span class="lang-zh">Collision／Rigid Body、材質與重力語意</span><span class="lang-en">Collision / Rigid Body, material and gravity semantics</span></td></tr>
+          <tr><td><span class="lang-zh">數位孿生</span><span class="lang-en">Digital twin</span></td><td><span class="lang-zh">營運屬性、感測關係、狀態覆寫與跨系統互通</span><span class="lang-en">Ops attributes, sensor relationships, live overrides, interchange</span></td></tr>
+        </tbody>
+      </table>
+    </article>
+    <article>
+      <h3><span class="lang-zh">心智模型</span><span class="lang-en">Mental model</span></h3>
+<pre><code>Stage = composed world
+Layer = opinion storage
+Prim = scene-tree object
+Property = data on a Prim
+Attribute = typed value
+Relationship = link to other paths</code></pre>
+      <div class="callout callout-open">
+        <h3><span class="lang-zh">重點</span><span class="lang-en">Key point</span></h3>
+        <p><span class="lang-zh">Stage 是結果；Layer 是意見來源；Prim／Property 是世界裡有什麼。組合後的 Stage 由 Root Layer、Sublayers、References、Payloads、Variants、Session-layer overrides 即時合成，不是單一匯入模型。</span><span class="lang-en">Stage is the result; Layers are opinion sources; Prim/Property are what exists in the world. A composed Stage is synthesized live from Root Layer, Sublayers, References, Payloads, Variants, and Session-layer overrides—not a single imported model.</span></p>
+      </div>
+    </article>
+  </section>
+
+  <section id="s2">
+    <h2><span class="lang-zh">2. 場景結構</span><span class="lang-en">2. Scene Structure</span></h2>
+    <article>
+      <h3>Stage</h3>
+      <p><span class="lang-zh"><strong>Stage</strong> 是應用程式所見的組合完成場景。</span><span class="lang-en"><strong>Stage</strong> is the composed scene the application sees.</span></p>
+      <p class="muted"><span class="lang-zh"><strong>BIM 類比：</strong> 主 Revit Project 連結建築、結構、機電模型，再加上本地覆寫——畫面中看到的是合成專案世界。</span><span class="lang-en"><strong>BIM analogy:</strong> a main Revit project with linked architecture/structure/MEP plus local overrides—the view shows a composed project world.</span></p>
+    </article>
+    <article>
+      <h3>Prim</h3>
+      <p><span class="lang-zh"><strong>Prim</strong> 是場景樹節點，具路徑、父子階層與 namespace。可為 Typed Prim、Grouping Prim 或 Geometry Prim。</span><span class="lang-en"><strong>Prim</strong> is a scene-tree node with a path, parent/child hierarchy, and namespace. It may be a Typed Prim, Grouping Prim, or Geometry Prim.</span></p>
+<pre><code>/Factory
+/Factory/Building
+/Factory/Building/Floor_01
+/Factory/Building/Floor_01/AHU_01</code></pre>
+    </article>
+    <article>
+      <h3>Property · Attribute · Relationship</h3>
+      <p><span class="lang-zh"><strong>Property</strong> 是 Prim 資料的總稱，包含 Attribute 與 Relationship。</span><span class="lang-en"><strong>Property</strong> is the umbrella for Prim data: Attributes and Relationships.</span></p>
+      <p><span class="lang-zh"><strong>Attribute</strong> 儲存有型別的數值，可有 default 與 time-sampled values。</span><span class="lang-en"><strong>Attribute</strong> stores typed values, with defaults and optional time samples.</span></p>
+<pre><code>equipmentId
+manufacturer
+airFlow
+temperature
+installationStatus</code></pre>
+      <p><span class="lang-zh"><strong>Relationship</strong> 指向其他 Prim 或 Property 路徑，例如：AHU serves Zone_A；Mesh uses Steel material。</span><span class="lang-en"><strong>Relationship</strong> points to other Prim or Property paths, e.g. AHU serves Zone_A; Mesh uses Steel material.</span></p>
+      <table>
+        <thead>
+          <tr><th>Concept</th><th><span class="lang-zh">主要問題</span><span class="lang-en">Main question</span></th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Attribute</td><td><span class="lang-zh">這個物件有什麼值？</span><span class="lang-en">What value does this object have?</span></td></tr>
+          <tr><td>Relationship</td><td><span class="lang-zh">它連到哪個其他物件？</span><span class="lang-en">Which other object is it connected to?</span></td></tr>
+        </tbody>
+      </table>
+    </article>
+  </section>
+
+  <section id="s3">
+    <h2><span class="lang-zh">3. 場景組合（Composition）</span><span class="lang-en">3. Composition</span></h2>
+    <article>
+      <h3>Layer · Sublayer</h3>
+      <p><span class="lang-zh"><strong>Layer</strong> 是儲存與編輯單位，可對應 <code>.usd</code>、<code>.usda</code>、<code>.usdc</code>。多個 Layer 可對同一 Prim 提出意見。</span><span class="lang-en"><strong>Layer</strong> is the storage and edit unit, often a <code>.usd</code>/<code>.usda</code>/<code>.usdc</code> file. Multiple Layers can author opinions on the same Prim.</span></p>
+<pre><code>architecture.usdc
+structure.usdc
+mep.usdc
+operations.usda
+simulation.usda</code></pre>
+      <p><span class="lang-zh"><strong>Sublayer</strong> 組合 Layer stack，通常共享命名空間，像透明疊圖或各專業模型疊加。</span><span class="lang-en"><strong>Sublayer</strong> builds a Layer stack, usually sharing a namespace—like transparent overlays of discipline models.</span></p>
+    </article>
+    <article>
+      <h3>Reference · Payload</h3>
+      <p><span class="lang-zh"><strong>Reference</strong> 將外部資產或 Prim 引入另一命名空間，適合 AHU、Robots、Forklifts、Furniture 與可重用 BIM 元件。</span><span class="lang-en"><strong>Reference</strong> brings an external asset or Prim into another namespace—good for AHUs, robots, forklifts, furniture, and reusable BIM components.</span></p>
+      <p><span class="lang-zh"><strong>Payload</strong> 類似 Reference，但支援延遲載入與卸載。大型工廠可只載入目前檢視的產線。</span><span class="lang-en"><strong>Payload</strong> is like Reference but supports deferred load/unload. Large factories can load only the line currently in view.</span></p>
+      <table>
+        <thead>
+          <tr>
+            <th>Mechanism</th>
+            <th><span class="lang-zh">主要用途</span><span class="lang-en">Main use</span></th>
+            <th><span class="lang-zh">命名空間</span><span class="lang-en">Namespace</span></th>
+            <th><span class="lang-zh">載入行為</span><span class="lang-en">Load behavior</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Sublayer</td>
+            <td><span class="lang-zh">分專業或覆寫資料</span><span class="lang-en">Discipline or override data</span></td>
+            <td><span class="lang-zh">通常共享</span><span class="lang-en">Usually shared</span></td>
+            <td><span class="lang-zh">隨 Layer stack 載入</span><span class="lang-en">Loaded with Layer stack</span></td>
+          </tr>
+          <tr>
+            <td>Reference</td>
+            <td><span class="lang-zh">重用外部資產</span><span class="lang-en">Reuse external asset</span></td>
+            <td><span class="lang-zh">可掛到新 Prim 路徑</span><span class="lang-en">Can introduce under a new Prim path</span></td>
+            <td><span class="lang-zh">通常立即組合</span><span class="lang-en">Normally composed immediately</span></td>
+          </tr>
+          <tr>
+            <td>Payload</td>
+            <td><span class="lang-zh">按需載入重型內容</span><span class="lang-en">Heavy content on demand</span></td>
+            <td><span class="lang-zh">類似 Reference</span><span class="lang-en">Similar to Reference</span></td>
+            <td><span class="lang-zh">可載入／卸載</span><span class="lang-en">Can be loaded or unloaded</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="callout callout-open">
+        <h3><span class="lang-zh">重點</span><span class="lang-en">Key point</span></h3>
+        <p><span class="lang-zh">Sublayer 偏同世界疊層；Reference／Payload 偏把外部資產掛進場景樹。Payload 額外提供載入開關。</span><span class="lang-en">Sublayer layers opinions in one world; Reference/Payload hang external assets into the tree. Payload adds a load switch.</span></p>
+      </div>
+    </article>
+  </section>
+
+  <section id="s4">
+    <h2><span class="lang-zh">4. Variant Set</span><span class="lang-en">4. Variant Set</span></h2>
+    <article>
+      <p><span class="lang-zh"><strong>Variant Set</strong> 儲存互斥替代方案，例如 AHU capacity、Façade design、Level of detail、Material option、Robot configuration。</span><span class="lang-en"><strong>Variant Set</strong> stores mutually exclusive alternatives—e.g. AHU capacity, façade design, LOD, material option, robot configuration.</span></p>
+      <p><span class="lang-zh">Variant 可替換 Attributes、Geometry、Materials、References 與 Child Prim hierarchies。</span><span class="lang-en">A Variant can swap Attributes, Geometry, Materials, References, and child Prim hierarchies.</span></p>
+      <p class="muted"><span class="lang-zh">概念上類似 Revit Design Options 或可配置 Family，但是 USD Composition 的一部分；請視為類比，而非完全相同行為。</span><span class="lang-en">Conceptually similar to Revit Design Options or configurable Families, but it is part of USD Composition—treat as analogy, not identical behavior.</span></p>
+    </article>
+  </section>
+
+  <section id="s5">
+    <h2><span class="lang-zh">5. Schema 與 Metadata</span><span class="lang-en">5. Schema and Metadata</span></h2>
+    <article>
+      <h3>Schema</h3>
+      <p><span class="lang-zh"><strong>Schema</strong> 是正式資料契約。</span><span class="lang-en"><strong>Schema</strong> is a formal data contract.</span></p>
+<pre><code>Typed Schema = what the Prim is
+API Schema = which additional capabilities the Prim has</code></pre>
+<pre><code>UsdGeomMesh
+UsdGeomXform
+UsdShadeMaterial
+UsdLuxLight
+UsdPhysicsRigidBodyAPI
+UsdPhysicsCollisionAPI</code></pre>
+      <p><span class="lang-zh">Typed Schema 是 is-a；API Schema 是 has-a。</span><span class="lang-en">Typed Schema is is-a; API Schema is has-a.</span></p>
+    </article>
+    <article>
+      <h3><span class="lang-zh">Metadata 與自訂屬性</span><span class="lang-en">Metadata vs custom attributes</span></h3>
+      <p><span class="lang-zh">Metadata 是關於資料的資料；Attribute 是具型別的場景資料；<code>userProperties:</code> 常用於自訂屬性命名空間。</span><span class="lang-en">Metadata is data about data; Attributes are typed scene data; <code>userProperties:</code> is a common custom-attribute namespace.</span></p>
+      <div class="callout callout-rebuild">
+        <h3><span class="lang-zh">重點</span><span class="lang-en">Key point</span></h3>
+        <p><span class="lang-zh">BIM 值如 Element ID、風量、製造商、安裝狀態，優先做成 typed Attribute，而非任意 metadata。需要查詢與模擬讀取的工程參數，優先做成 Attribute。</span><span class="lang-en">BIM values such as Element ID, airflow, manufacturer, and install status belong in typed Attributes—not arbitrary metadata. Prefer Attributes for anything queryable or simulation-readable.</span></p>
+      </div>
+    </article>
+  </section>
+
+  <section id="s6">
+    <h2><span class="lang-zh">6. 座標轉換與空間慣例</span><span class="lang-en">6. Transforms and Spatial Conventions</span></h2>
+    <article>
+      <h3>Xform hierarchy</h3>
+<pre><code>World transform
+=
+Parent world transform
+× Local transform</code></pre>
+      <p><span class="lang-zh">包含 Local／Parent／World transform、Translation、Rotation、Scale、Orientation 與 transformation matrix。移動父 Prim 會帶動子 Mesh。</span><span class="lang-en">Covers Local/Parent/World transforms, translation, rotation, scale, orientation, and the transformation matrix. Moving a parent Prim moves child meshes with it.</span></p>
+    </article>
+    <article>
+      <h3><span class="lang-zh">單位與朝上軸</span><span class="lang-en">Units and up axis</span></h3>
+<pre><code>metersPerUnit = 1.0</code></pre>
+      <p><span class="lang-zh">表示一個 Stage 單位為一公尺。</span><span class="lang-en">Means one Stage unit equals one metre.</span></p>
+      <table>
+        <thead>
+          <tr><th>Unit</th><th>metersPerUnit</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>metre</td><td>1.0</td></tr>
+          <tr><td>centimetre</td><td>0.01</td></tr>
+          <tr><td>millimetre</td><td>0.001</td></tr>
+        </tbody>
+      </table>
+<pre><code>12500 mm → 12.5 m
+4500 mm → 4.5 m</code></pre>
+      <div class="callout callout-rebuild">
+        <h3><span class="lang-zh">重點</span><span class="lang-en">Key point</span></h3>
+        <p><span class="lang-zh">只改 <code>metersPerUnit</code> 不會自動修正已錯誤縮放的座標。BIM 常用 Z-up；部分 DCC 用 Y-up。轉換需考慮軸向、handedness、旋轉、法線、攝影機、重力與物理。</span><span class="lang-en">Changing only <code>metersPerUnit</code> does not fix already wrong-scaled coordinates. BIM often uses Z-up; some DCC tools use Y-up. Conversion must consider axes, handedness, rotation, normals, cameras, gravity, and physics.</span></p>
+      </div>
+    </article>
+  </section>
+
+  <section id="s7">
+    <h2><span class="lang-zh">7. Instancing</span><span class="lang-en">7. Instancing</span></h2>
+    <article>
+      <h3>Instance · Prototype</h3>
+      <p><span class="lang-zh">多個 Prim <strong>Instance</strong> 可共享同一組合資產資料，適合 Lights、Chairs、Bolts、Sprinklers、Repeated machines。限制是 instance 內部子資料通常不能各自獨立覆寫。</span><span class="lang-en">Multiple Prim <strong>Instances</strong> can share one composed asset—good for lights, chairs, bolts, sprinklers, repeated machines. Limit: instance-internal child data usually cannot be uniquely overridden per instance.</span></p>
+      <p><span class="lang-zh"><strong>Prototype</strong> 是相符 Instances 共享的組合表示。USD 可在內部產生 Prototype。</span><span class="lang-en"><strong>Prototype</strong> is the shared composed representation of matching Instances. USD may create Prototypes internally.</span></p>
+    </article>
+    <article>
+      <h3>Point Instancer</h3>
+      <p><span class="lang-zh">以 Prototype list、<code>protoIndices</code>、<code>positions</code>、<code>orientations</code>、<code>scales</code>、IDs 描述超大量重複族群，例如數千盞天花燈或噴頭。</span><span class="lang-en">Describes huge repeated populations with a Prototype list, <code>protoIndices</code>, <code>positions</code>, <code>orientations</code>, <code>scales</code>, and IDs—e.g. thousands of ceiling lights or sprinklers.</span></p>
+      <table>
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Instance</th>
+            <th>Point Instancer</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="lang-zh">表示方式</span><span class="lang-en">Representation</span></td>
+            <td><span class="lang-zh">個別 instance Prim</span><span class="lang-en">Individual instance Prim</span></td>
+            <td><span class="lang-zh">陣列式 instance 資料</span><span class="lang-en">Array-based instance data</span></td>
+          </tr>
+          <tr>
+            <td><span class="lang-zh">適合</span><span class="lang-en">Best for</span></td>
+            <td><span class="lang-zh">設備、家具、重複資產</span><span class="lang-en">Equipment, furniture, repeated assets</span></td>
+            <td><span class="lang-zh">極大量重複族群</span><span class="lang-en">Very large repeated populations</span></td>
+          </tr>
+          <tr>
+            <td><span class="lang-zh">個別選取</span><span class="lang-en">Individual selection</span></td>
+            <td><span class="lang-zh">較容易</span><span class="lang-en">Easier</span></td>
+            <td><span class="lang-zh">通常依 index／ID</span><span class="lang-en">Usually index or ID based</span></td>
+          </tr>
+          <tr>
+            <td><span class="lang-zh">效能</span><span class="lang-en">Performance</span></td>
+            <td><span class="lang-zh">高效</span><span class="lang-en">Efficient</span></td>
+            <td><span class="lang-zh">大規模極高效</span><span class="lang-en">Extremely efficient at large scale</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </article>
+  </section>
+
+  <section id="s8">
+    <h2><span class="lang-zh">8. 材質與物理</span><span class="lang-en">8. Materials and Physics</span></h2>
+    <article>
+      <h3>Material</h3>
+      <p><span class="lang-zh"><code>UsdShadeMaterial</code>、Shader networks、透過 Relationship 的 material binding，以及顏色、roughness、metallic、opacity、textures、normal maps。例如鋼構 Mesh 綁定 Steel material。</span><span class="lang-en"><code>UsdShadeMaterial</code>, shader networks, material binding via Relationship, plus color, roughness, metallic, opacity, textures, normal maps—e.g. a steel Mesh bound to a Steel material.</span></p>
+    </article>
+    <article>
+      <h3>Collision · Rigid Body</h3>
+      <p><span class="lang-zh">Visual mesh 與 collision geometry 應分開思考。Collider 可為 Box、Sphere、Convex hull、Mesh。靜態碰撞物件常用於樓板與牆；簡化 collider 通常較利於模擬效能。</span><span class="lang-en">Keep visual mesh and collision geometry separate. Colliders may be Box, Sphere, Convex hull, or Mesh. Static colliders suit floors and walls; simplified colliders usually help simulation performance.</span></p>
+      <p><span class="lang-zh">Rigid Body 涵蓋 Mass、Gravity、Velocity、Collision response、Forces；例如 static floor 對比 dynamic forklift。Omniverse 可透過 PhysX 解讀 USD 物理資料。</span><span class="lang-en">Rigid Body covers mass, gravity, velocity, collision response, and forces—e.g. static floor vs dynamic forklift. Omniverse can interpret USD physics data via PhysX.</span></p>
+    </article>
+  </section>
+
+  <section id="s9">
+    <h2><span class="lang-zh">9. USD 檔案格式</span><span class="lang-en">9. USD File Formats</span></h2>
+    <article>
+      <ul>
+        <li><span class="lang-zh"><strong>USDA</strong>：人類可讀文字；適合學習、除錯、原始碼控管與審查。</span><span class="lang-en"><strong>USDA:</strong> human-readable text; best for learning, debugging, source control, and review.</span></li>
+        <li><span class="lang-zh"><strong>USDC</strong>：二進位 Crate；高效隨機存取；適合大型幾何與正式資產。</span><span class="lang-en"><strong>USDC:</strong> binary Crate; efficient random access; good for large geometry and production assets.</span></li>
+        <li><span class="lang-zh"><strong>USD</strong>：通用副檔名；內部可能是文字或二進位。</span><span class="lang-en"><strong>USD:</strong> generic extension; contents may be text or binary.</span></li>
+        <li><span class="lang-zh"><strong>USDZ</strong>：包裝 USD 與相關資產的套件；常見於交付與 AR；是包裝格式，不是新的場景模型。</span><span class="lang-en"><strong>USDZ:</strong> package of USD plus related assets; common for delivery/AR; packaging format, not a new scene model.</span></li>
+      </ul>
+      <table>
+        <thead>
+          <tr>
+            <th><span class="lang-zh">格式</span><span class="lang-en">Format</span></th>
+            <th>Readability</th>
+            <th>Performance</th>
+            <th><span class="lang-zh">典型用途</span><span class="lang-en">Typical use</span></th>
+            <th>Git diff</th>
+            <th>Packaging</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>USDA</td>
+            <td><span class="lang-zh">高</span><span class="lang-en">High</span></td>
+            <td><span class="lang-zh">中／低（大檔）</span><span class="lang-en">Med/low (large)</span></td>
+            <td><span class="lang-zh">學習、審查</span><span class="lang-en">Learning, review</span></td>
+            <td><span class="lang-zh">佳</span><span class="lang-en">Good</span></td>
+            <td><span class="lang-zh">否</span><span class="lang-en">No</span></td>
+          </tr>
+          <tr>
+            <td>USDC</td>
+            <td><span class="lang-zh">低</span><span class="lang-en">Low</span></td>
+            <td><span class="lang-zh">高</span><span class="lang-en">High</span></td>
+            <td><span class="lang-zh">正式幾何與資產</span><span class="lang-en">Production geometry</span></td>
+            <td><span class="lang-zh">差</span><span class="lang-en">Poor</span></td>
+            <td><span class="lang-zh">否</span><span class="lang-en">No</span></td>
+          </tr>
+          <tr>
+            <td>USD</td>
+            <td><span class="lang-zh">視內容而定</span><span class="lang-en">Depends</span></td>
+            <td><span class="lang-zh">視內容而定</span><span class="lang-en">Depends</span></td>
+            <td><span class="lang-zh">通用交換</span><span class="lang-en">Generic interchange</span></td>
+            <td><span class="lang-zh">視內容而定</span><span class="lang-en">Depends</span></td>
+            <td><span class="lang-zh">否</span><span class="lang-en">No</span></td>
+          </tr>
+          <tr>
+            <td>USDZ</td>
+            <td><span class="lang-zh">低（套件）</span><span class="lang-en">Low (package)</span></td>
+            <td><span class="lang-zh">視內容而定</span><span class="lang-en">Depends</span></td>
+            <td><span class="lang-zh">交付／AR</span><span class="lang-en">Delivery / AR</span></td>
+            <td><span class="lang-zh">差</span><span class="lang-en">Poor</span></td>
+            <td><span class="lang-zh">是</span><span class="lang-en">Yes</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </article>
+  </section>
+
+  <section id="s10">
+    <h2><span class="lang-zh">10. 以 Python 操作 OpenUSD</span><span class="lang-en">10. Python and OpenUSD</span></h2>
+    <article>
+      <p><span class="lang-zh">以下初學者友善範例使用 <code>pxr</code>。本機未必已安裝 OpenUSD Python 套件，無需實際執行；請當學習地圖閱讀。</span><span class="lang-en">Beginner-friendly <code>pxr</code> example. OpenUSD Python may not be installed locally—no need to run it; read it as a learning map.</span></p>
+<pre><code>from pxr import Gf, Sdf, Usd, UsdGeom, UsdPhysics, UsdShade
+
+# 1) Create Stage; set metres + Z-up (BIM-friendly)
+stage = Usd.Stage.CreateNew("smart_factory_demo.usda")
+UsdGeom.SetStageMetersPerUnit(stage, 1.0)  # 1 unit = 1 metre
+UsdGeom.SetStageUpAxis(stage, UsdGeom.Tokens.z)
+
+# 2) Factory / floor Xforms + equipment Prim
+factory = UsdGeom.Xform.Define(stage, "/Factory")
+floor = UsdGeom.Xform.Define(stage, "/Factory/Floor_01")
+ahu = UsdGeom.Xform.Define(stage, "/Factory/Floor_01/AHU_01")
+
+# 3) Translate equipment (local metres)
+UsdGeom.XformCommonAPI(ahu).SetTranslate(Gf.Vec3d(12.5, 4.5, 0.0))
+
+# 4) Typed BIM / ops attributes
+prim = ahu.GetPrim()
+prim.CreateAttribute("userProperties:equipmentId", Sdf.ValueTypeNames.String).Set("AHU-F1-01")
+prim.CreateAttribute("userProperties:manufacturer", Sdf.ValueTypeNames.String).Set("AcmeHVAC")
+prim.CreateAttribute("userProperties:airFlow", Sdf.ValueTypeNames.Float).Set(8500.0)
+prim.CreateAttribute("userProperties:installationStatus", Sdf.ValueTypeNames.String).Set("installed")
+
+# 5) Relationship: AHU serves a zone
+zone = UsdGeom.Xform.Define(stage, "/Factory/Zones/Zone_A")
+serves = prim.CreateRelationship("userProperties:serves")
+serves.SetTargets([zone.GetPath()])
+
+# 6) Variant Set: mutually exclusive capacity
+vsets = prim.GetVariantSets()
+vset = vsets.AddVariantSet("capacity")
+vset.AddVariant("standard")
+vset.AddVariant("high")
+vset.SetVariantSelection("standard")
+with vset.GetVariantEditContext():
+    prim.CreateAttribute("userProperties:airFlow", Sdf.ValueTypeNames.Float).Set(8500.0)
+
+# 7) Reference: reuse external AHU asset
+asset_prim = UsdGeom.Xform.Define(stage, "/Factory/Floor_01/AHU_Ref")
+asset_prim.GetPrim().GetReferences().AddReference("./assets/ahu.usdc")
+
+# 8) Payload: deferred heavy production line
+line = UsdGeom.Xform.Define(stage, "/Factory/ProductionLine_A")
+line.GetPrim().GetPayloads().AddPayload("./assets/robot.usdc")
+
+# 9) Instanceable prototype
+chair = UsdGeom.Xform.Define(stage, "/Factory/Assets/ChairProto")
+chair.GetPrim().SetInstanceable(True)
+
+# 10) Collision + rigid body (static slab vs dynamic forklift)
+floor_mesh = UsdGeom.Cube.Define(stage, "/Factory/Floor_01/Slab")
+UsdPhysics.CollisionAPI.Apply(floor_mesh.GetPrim())
+
+forklift = UsdGeom.Xform.Define(stage, "/Factory/Floor_01/Forklift_01")
+UsdPhysics.CollisionAPI.Apply(forklift.GetPrim())
+UsdPhysics.RigidBodyAPI.Apply(forklift.GetPrim())
+
+# 11) Save
+stage.GetRootLayer().Save()
+
+# 12) Re-open and traverse
+opened = Usd.Stage.Open("smart_factory_demo.usda")
+for p in opened.Traverse():
+    print(p.GetPath())</code></pre>
+    </article>
+  </section>
+
+  <section id="s11">
+    <h2><span class="lang-zh">11. 智慧工廠數位孿生案例</span><span class="lang-en">11. Smart Factory Digital-Twin Case</span></h2>
+    <article>
+      <p><span class="lang-zh">本節把前述概念串成連貫案例。</span><span class="lang-en">This section wires the concepts into one coherent case.</span></p>
+<pre><code>Factory/
+├─ factory.usda
+├─ layers/
+│  ├─ architecture.usdc
+│  ├─ structure.usdc
+│  ├─ mep.usdc
+│  ├─ operations.usda
+│  └─ physics.usda
+└─ assets/
+   ├─ ahu.usdc
+   ├─ robot.usdc
+   ├─ forklift.usdc
+   └─ ceiling_light.usdc</code></pre>
+      <table>
+        <thead>
+          <tr><th><span class="lang-zh">概念</span><span class="lang-en">Concept</span></th><th><span class="lang-zh">在本案例中的用法</span><span class="lang-en">Use in this case</span></th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Stage</td><td><span class="lang-zh">組合完成的完整工廠世界</span><span class="lang-en">Fully composed factory world</span></td></tr>
+          <tr><td>Sublayer</td><td><span class="lang-zh">architecture、structure、MEP、operations、physics 分層</span><span class="lang-en">Layered architecture, structure, MEP, operations, physics</span></td></tr>
+          <tr><td>Reference</td><td><span class="lang-zh">AHU、forklift 等可重用資產</span><span class="lang-en">Reusable AHU, forklift, etc.</span></td></tr>
+          <tr><td>Payload</td><td><span class="lang-zh">重型產線或 robot 資產按需載入</span><span class="lang-en">Heavy lines / robots loaded on demand</span></td></tr>
+          <tr><td>Variant Set</td><td><span class="lang-zh">設備風量或 LOD</span><span class="lang-en">Equipment capacity or LOD</span></td></tr>
+          <tr><td>Point Instancer</td><td><span class="lang-zh">數千盞天花燈</span><span class="lang-en">Thousands of ceiling lights</span></td></tr>
+          <tr><td>Attribute</td><td><span class="lang-zh">BIM 與營運屬性</span><span class="lang-en">BIM and ops attributes</span></td></tr>
+          <tr><td>Relationship</td><td><span class="lang-zh">服務區域與材質綁定</span><span class="lang-en">Served zones and material binds</span></td></tr>
+          <tr><td>Collision／Rigid Body</td><td><span class="lang-zh">模擬樓板與堆高機</span><span class="lang-en">Simulate slab and forklift</span></td></tr>
+          <tr><td><span class="lang-zh">單位與軸向</span><span class="lang-en">Units &amp; axis</span></td><td><span class="lang-zh">自 BIM 來源轉換到 Stage</span><span class="lang-en">Convert from BIM source into Stage</span></td></tr>
+        </tbody>
+      </table>
+      <p class="muted"><span class="lang-zh">刻意把設計資料與營運／模擬資料分開：設計 Layer 變動較慢；營運 Layer 可能頻繁更新感測值與狀態。</span><span class="lang-en">Deliberately separate design data from ops/simulation: design Layers change slowly; ops Layers may update sensor values and status frequently.</span></p>
+    </article>
+  </section>
+
+  <section id="s12">
+    <h2><span class="lang-zh">12. OpenUSD 與 BIM 對照</span><span class="lang-en">12. OpenUSD ↔ BIM Mapping</span></h2>
+    <article>
+      <table>
+        <thead>
+          <tr>
+            <th><span class="lang-zh">BIM／Revit 概念</span><span class="lang-en">BIM / Revit concept</span></th>
+            <th><span class="lang-zh">OpenUSD 概念</span><span class="lang-en">OpenUSD concept</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="lang-zh">含連結模型的專案</span><span class="lang-en">Project with linked models</span></td><td><span class="lang-zh">由 Layers 與 References 組成的 Stage</span><span class="lang-en">Stage composed from Layers and References</span></td></tr>
+          <tr><td>Revit element</td><td>Prim</td></tr>
+          <tr><td>Parameter</td><td>Attribute</td></tr>
+          <tr><td><span class="lang-zh">元素關聯</span><span class="lang-en">Element association</span></td><td>Relationship</td></tr>
+          <tr><td><span class="lang-zh">連結模型或可重用資產</span><span class="lang-en">Linked model or reusable asset</span></td><td>Reference</td></tr>
+          <tr><td><span class="lang-zh">可選的重型連結內容</span><span class="lang-en">Optional heavy linked content</span></td><td>Payload</td></tr>
+          <tr><td><span class="lang-zh">Design Option 或可配置類型</span><span class="lang-en">Design Option or configurable type</span></td><td>Variant Set</td></tr>
+          <tr><td><span class="lang-zh">巢狀族階層</span><span class="lang-en">Nested family hierarchy</span></td><td><span class="lang-zh">Prim 與 Xform 階層</span><span class="lang-en">Prim and Xform hierarchy</span></td></tr>
+          <tr><td><span class="lang-zh">重複 Family Instance</span><span class="lang-en">Repeated Family Instance</span></td><td>Instance and Prototype</td></tr>
+          <tr><td><span class="lang-zh">極大量重複族群</span><span class="lang-en">Very large repeated populations</span></td><td>Point Instancer</td></tr>
+          <tr><td><span class="lang-zh">共享座標與單位</span><span class="lang-en">Shared coordinates and units</span></td><td><span class="lang-zh">Stage 軸向、單位與變換</span><span class="lang-en">Stage axis, units, and transforms</span></td></tr>
+          <tr><td><span class="lang-zh">材料指定</span><span class="lang-en">Material assignment</span></td><td>UsdShade Material binding</td></tr>
+        </tbody>
+      </table>
+      <div class="callout callout-rebuild">
+        <h3><span class="lang-zh">警告</span><span class="lang-en">Warning</span></h3>
+        <p><span class="lang-zh">這些對應是類比，不是精確一對一等價。學會匯出 USD 只是起點；真正價值在分層、引用、變體、延遲載入、屬性與物理語意，並在 Omniverse 中持續更新。</span><span class="lang-en">These mappings are analogies, not exact one-to-one equivalents. Exporting USD is only the start; real value is layering, references, variants, deferred load, attributes, physics semantics, and ongoing updates in Omniverse.</span></p>
+      </div>
+    </article>
+  </section>
+
+  <section id="s13">
+    <h2><span class="lang-zh">13. 總複習</span><span class="lang-en">13. Review</span></h2>
+    <article>
+      <h3><span class="lang-zh">精簡詞彙表</span><span class="lang-en">Glossary</span></h3>
+      <table>
+        <thead>
+          <tr><th>Term</th><th><span class="lang-zh">說明</span><span class="lang-en">Meaning</span></th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Stage</td><td><span class="lang-zh">組合完成、應用所見的世界</span><span class="lang-en">Composed world the app sees</span></td></tr>
+          <tr><td>Layer</td><td><span class="lang-zh">儲存意見的資料層</span><span class="lang-en">Opinion storage layer</span></td></tr>
+          <tr><td>Prim</td><td><span class="lang-zh">場景樹節點</span><span class="lang-en">Scene-tree node</span></td></tr>
+          <tr><td>Property</td><td><span class="lang-zh">Prim 擁有的資料總稱</span><span class="lang-en">Umbrella for Prim data</span></td></tr>
+          <tr><td>Attribute</td><td><span class="lang-zh">有型別的數值屬性</span><span class="lang-en">Typed value property</span></td></tr>
+          <tr><td>Relationship</td><td><span class="lang-zh">指向其他路徑的關聯</span><span class="lang-en">Link to other paths</span></td></tr>
+          <tr><td>Sublayer</td><td><span class="lang-zh">同命名空間的疊層組合</span><span class="lang-en">Same-namespace layering</span></td></tr>
+          <tr><td>Reference</td><td><span class="lang-zh">引入外部資產到新路徑</span><span class="lang-en">Bring external asset under a path</span></td></tr>
+          <tr><td>Payload</td><td><span class="lang-zh">可延遲載入的類 Reference</span><span class="lang-en">Reference-like with deferred load</span></td></tr>
+          <tr><td>Variant Set</td><td><span class="lang-zh">互斥替代方案集合</span><span class="lang-en">Mutually exclusive alternatives</span></td></tr>
+          <tr><td>Schema／metadata</td><td><span class="lang-zh">資料契約與關於資料的資料</span><span class="lang-en">Data contracts and data-about-data</span></td></tr>
+          <tr><td>Xform</td><td><span class="lang-zh">變換階層與座標定位</span><span class="lang-en">Transform hierarchy and placement</span></td></tr>
+          <tr><td>metersPerUnit</td><td><span class="lang-zh">Stage 單位對公尺的比例</span><span class="lang-en">Stage unit scale vs metres</span></td></tr>
+          <tr><td>Y-up／Z-up</td><td><span class="lang-zh">朝上軸約定</span><span class="lang-en">Up-axis convention</span></td></tr>
+          <tr><td>Instance／Prototype</td><td><span class="lang-zh">共享組合資料的實例機制</span><span class="lang-en">Shared composed-instance mechanism</span></td></tr>
+          <tr><td>Point Instancer</td><td><span class="lang-zh">超大量重複的陣列實例</span><span class="lang-en">Array-based mass instancing</span></td></tr>
+          <tr><td>Material</td><td><span class="lang-zh">UsdShade 材質與綁定</span><span class="lang-en">UsdShade materials and binding</span></td></tr>
+          <tr><td>Collision／Rigid Body</td><td><span class="lang-zh">碰撞幾何與剛體模擬語意</span><span class="lang-en">Collision geometry and rigid-body semantics</span></td></tr>
+          <tr><td>USDA／USDC／USDZ</td><td><span class="lang-zh">文字、二進位與包裝格式</span><span class="lang-en">Text, binary, and package formats</span></td></tr>
+        </tbody>
+      </table>
+    </article>
+    <article>
+      <h3><span class="lang-zh">十題複習</span><span class="lang-en">Ten review questions</span></h3>
+      <ol>
+        <li><span class="lang-zh">為什麼說 OpenUSD 不只是檔案格式？</span><span class="lang-en">Why is OpenUSD more than a file format?</span></li>
+        <li><span class="lang-zh">Stage 與單一匯入模型有何不同？</span><span class="lang-en">How does a Stage differ from a single imported model?</span></li>
+        <li><span class="lang-zh">Attribute 與 Relationship 各回答什麼問題？</span><span class="lang-en">What questions do Attribute vs Relationship answer?</span></li>
+        <li><span class="lang-zh">Sublayer、Reference、Payload 的主要差異？</span><span class="lang-en">Main differences among Sublayer, Reference, and Payload?</span></li>
+        <li><span class="lang-zh">Variant Set 能替換哪些內容？與 Design Options 有何異同？</span><span class="lang-en">What can a Variant Set replace? How does it compare to Design Options?</span></li>
+        <li><span class="lang-zh">Typed Schema 與 API Schema 的 is-a／has-a 差異？</span><span class="lang-en">Typed vs API Schema: is-a vs has-a?</span></li>
+        <li><span class="lang-zh">為何只改 metersPerUnit 不夠？</span><span class="lang-en">Why is changing only metersPerUnit not enough?</span></li>
+        <li><span class="lang-zh">Y-up／Z-up 轉換還要考慮哪些事項？</span><span class="lang-en">What else matters in Y-up / Z-up conversion?</span></li>
+        <li><span class="lang-zh">Instance 與 Point Instancer 各適合什麼情境？</span><span class="lang-en">When to use Instance vs Point Instancer?</span></li>
+        <li><span class="lang-zh">USDA／USDC／USDZ 分別適合何時使用？</span><span class="lang-en">When to use USDA / USDC / USDZ?</span></li>
+      </ol>
+    </article>
+    <article>
+      <h3><span class="lang-zh">五項實作練習</span><span class="lang-en">Five practice exercises</span></h3>
+      <ol>
+        <li><span class="lang-zh">用手繪或文字列出一個小型工廠的 Prim 路徑樹（至少三層）。</span><span class="lang-en">Sketch or list a small factory Prim path tree (at least three levels).</span></li>
+        <li><span class="lang-zh">規劃五個 Layer 檔名，並說明各自負責的意見。</span><span class="lang-en">Plan five Layer filenames and the opinions each owns.</span></li>
+        <li><span class="lang-zh">為 AHU 設計三個 Attribute 與一個 Relationship。</span><span class="lang-en">Design three Attributes and one Relationship for an AHU.</span></li>
+        <li><span class="lang-zh">描述何時用 Reference、何時改用 Payload。</span><span class="lang-en">Describe when to use Reference vs Payload.</span></li>
+        <li><span class="lang-zh">把 12500 mm、4500 mm 換成公尺，並指定 Stage 為 Z-up。</span><span class="lang-en">Convert 12500 mm and 4500 mm to metres and set Stage Z-up.</span></li>
+      </ol>
+    </article>
+    <article>
+      <h3><span class="lang-zh">接下來學什麼</span><span class="lang-en">What to learn next</span></h3>
+      <ul>
+        <li>USD composition strength</li>
+        <li>Edit targets</li>
+        <li>Session Layers</li>
+        <li>Prim specs versus composed Prim</li>
+        <li>Model hierarchy and <code>kind</code></li>
+        <li>Asset resolution</li>
+        <li>Omniverse Kit</li>
+        <li>Omniverse Extensions</li>
+        <li>USD Physics and PhysX</li>
+        <li>Revit-to-USD data mapping</li>
+        <li>Real-time digital-twin updates</li>
+      </ul>
+    </article>
+  </section>
+    </main>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p><span class="lang-zh">專案根目錄：</span><span class="lang-en">Project root:</span> <code>202_Omniverse</code></p>
+    <p><span class="lang-zh">離線自包含技術文件 · 無外部 CSS／JS／字型／圖片</span><span class="lang-en">Offline self-contained technical doc · No external CSS / JS / fonts / images</span></p>
+  </div>
+</footer>
+
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var themeToggle = document.getElementById("theme-toggle");
+  var menuToggle = document.getElementById("menu-toggle");
+  var tocMobile = document.getElementById("toc-mobile");
+  var langZh = document.getElementById("lang-zh");
+  var langEn = document.getElementById("lang-en");
+  var dark = root.getAttribute("data-theme") !== "light";
+  var lang = root.getAttribute("data-lang") === "en" ? "en" : "zh";
+
+  function applyTheme() {
+    if (!themeToggle) return;
+    var lightLabel = themeToggle.querySelector(".lang-zh");
+    var lightLabelEn = themeToggle.querySelector(".lang-en");
+    if (dark) {
+      root.setAttribute("data-theme", "dark");
+      themeToggle.setAttribute("aria-pressed", "true");
+      if (lightLabel) lightLabel.textContent = "淺色主題";
+      if (lightLabelEn) lightLabelEn.textContent = "Light theme";
+    } else {
+      root.setAttribute("data-theme", "light");
+      themeToggle.setAttribute("aria-pressed", "false");
+      if (lightLabel) lightLabel.textContent = "深色主題";
+      if (lightLabelEn) lightLabelEn.textContent = "Dark theme";
+    }
+  }
+
+  function applyLang() {
+    root.setAttribute("data-lang", lang);
+    root.setAttribute("lang", lang === "en" ? "en" : "zh-Hant");
+    if (langZh) {
+      langZh.classList.toggle("is-active", lang === "zh");
+      langZh.setAttribute("aria-pressed", lang === "zh" ? "true" : "false");
+    }
+    if (langEn) {
+      langEn.classList.toggle("is-active", lang === "en");
+      langEn.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+    }
+  }
+
+  applyLang();
+
+  if (langZh) {
+    langZh.addEventListener("click", function () {
+      lang = "zh";
+      applyLang();
+    });
+  }
+
+  if (langEn) {
+    langEn.addEventListener("click", function () {
+      lang = "en";
+      applyLang();
+    });
+  }
+
+  if (themeToggle) {
+    applyTheme();
+    themeToggle.addEventListener("click", function () {
+      dark = !dark;
+      applyTheme();
+    });
+  }
+
+  if (menuToggle && tocMobile) {
+    menuToggle.addEventListener("click", function () {
+      var open = tocMobile.hasAttribute("hidden") === false;
+      if (open) {
+        tocMobile.setAttribute("hidden", "");
+        menuToggle.setAttribute("aria-expanded", "false");
+      } else {
+        tocMobile.removeAttribute("hidden");
+        menuToggle.setAttribute("aria-expanded", "true");
+      }
+    });
+
+    tocMobile.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        tocMobile.setAttribute("hidden", "");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1286 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark" data-lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>03_USDA-Format-Guide</title>
+<style>
+:root,
+html[data-theme="dark"] {
+  --bg: #0f1419;
+  --bg-page: linear-gradient(165deg, #0b1018 0%, #152030 45%, #0f1419 100%);
+  --bg-elev: #1a2332;
+  --bg-card: #243044;
+  --border: #3d4f66;
+  --text: #e8eef7;
+  --muted: #a8b8cc;
+  --accent: #4db6ff;
+  --accent-2: #7dcea0;
+  --warn: #f0c14a;
+  --danger: #ff8a80;
+  --code-bg: #0a0e14;
+  --code-text: #d5e4f5;
+  --banner-bg: linear-gradient(90deg, #1e3a5f, #1a4a3a);
+  --banner-code: #fff;
+  --callout-start-bg: #15304a;
+  --callout-open-bg: #1a3a2e;
+  --callout-rebuild-bg: #3a2e14;
+  --callout-ok-bg: #1a2e22;
+  --node-kit: #90caf9;
+  --node-app: #ce93d8;
+  --node-stage: #ffcc80;
+  --radius: 8px;
+  --toc-width: 15rem;
+  --max: 920px;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+html[data-theme="light"] {
+  --bg: #f4f6f9;
+  --bg-page: linear-gradient(165deg, #eef2f7 0%, #e4ebf3 45%, #f4f6f9 100%);
+  --bg-elev: #ffffff;
+  --bg-card: #eef2f7;
+  --border: #c5d0de;
+  --text: #1a2433;
+  --muted: #5a6b7d;
+  --accent: #0077c8;
+  --accent-2: #1a8f5c;
+  --warn: #a67c00;
+  --danger: #c62828;
+  --code-bg: #e8eef5;
+  --code-text: #1a2433;
+  --banner-bg: linear-gradient(90deg, #d6e8f7, #d4efe4);
+  --banner-code: #1a2433;
+  --callout-start-bg: #e3f0fa;
+  --callout-open-bg: #e4f5ec;
+  --callout-rebuild-bg: #faf0d8;
+  --callout-ok-bg: #e4f5ec;
+  --node-kit: #1565c0;
+  --node-app: #7b1fa2;
+  --node-stage: #e65100;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+html[data-lang="zh"] .lang-en { display: none !important; }
+html[data-lang="en"] .lang-zh { display: none !important; }
+html[data-lang="en"] body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+body {
+  margin: 0;
+  font-family: "Segoe UI", "Microsoft JhengHei", "PingFang TC", sans-serif;
+  background: var(--bg-page);
+  color: var(--text);
+  line-height: 1.65;
+  min-height: 100vh;
+}
+a { color: var(--accent); }
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--bg-elev);
+  color: var(--text);
+  padding: 0.5rem 1rem;
+  z-index: 1000;
+}
+.skip-link:focus { left: 0.5rem; top: 0.5rem; }
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg-elev);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+.header-inner {
+  max-width: calc(var(--toc-width) + var(--max) + 4rem);
+  margin: 0 auto;
+  padding: 0.75rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: space-between;
+}
+.brand {
+  margin: 0;
+  font-weight: 700;
+  font-size: 1rem;
+}
+.header-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  border-radius: 0.375rem;
+  padding: 0.4rem 0.75rem;
+}
+button:hover { border-color: var(--accent); color: var(--accent); }
+.lang-switch button.is-active {
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 700;
+}
+.layout {
+  max-width: calc(var(--toc-width) + var(--max) + 4rem);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  padding: 1.25rem;
+  align-items: start;
+}
+
+.toc {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+}
+.toc h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  color: var(--accent);
+}
+.toc ol {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+.toc li { margin: 0.2rem 0; }
+.toc a {
+  text-decoration: none;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.toc a:hover { color: var(--accent); text-decoration: underline; }
+.toc-mobile { display: block; }
+.toc-desktop { display: none; }
+
+.page-intro {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.25rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+.page-intro h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  letter-spacing: 0.02em;
+}
+.page-intro > p {
+  margin: 0;
+  color: var(--muted);
+  max-width: 40rem;
+}
+
+.banner {
+  margin-top: 1.25rem;
+  padding: 1rem 1.15rem;
+  background: var(--banner-bg);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+}
+.banner strong { color: var(--accent); display: block; margin-bottom: 0.35rem; }
+.banner code, .callout code, pre, code {
+  font-family: Consolas, "Cascadia Mono", "Courier New", monospace;
+}
+.banner code {
+  display: block;
+  margin-top: 0.25rem;
+  word-break: break-all;
+  color: var(--banner-code);
+  font-size: 0.9rem;
+}
+
+.content {
+  min-width: 0;
+}
+main {
+  padding: 0 0 1rem;
+}
+section {
+  margin-bottom: 2.25rem;
+}
+section > h2 {
+  margin: 0 0 0.85rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 1.25rem;
+  color: var(--accent);
+}
+article {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.2rem;
+  margin-bottom: 1rem;
+}
+article h3 {
+  margin: 0 0 0.6rem;
+  font-size: 1.05rem;
+  color: var(--accent-2);
+}
+p, li { color: var(--text); }
+.muted { color: var(--muted); }
+ul, ol { padding-left: 1.25rem; }
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.9rem 1rem;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--code-text);
+  margin: 0.75rem 0;
+}
+code {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.1rem 0.35rem;
+  font-size: 0.88em;
+}
+pre code {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: inherit;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  margin: 0.75rem 0;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 0.55rem 0.7rem;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: var(--bg-card); color: var(--accent); }
+.callout {
+  border-radius: var(--radius);
+  padding: 1rem 1.15rem;
+  margin: 1rem 0;
+  border: 1px solid var(--border);
+}
+.callout-start {
+  background: var(--callout-start-bg);
+  border-color: var(--accent);
+}
+.callout-open {
+  background: var(--callout-open-bg);
+  border-color: var(--accent-2);
+}
+.callout-rebuild {
+  background: var(--callout-rebuild-bg);
+  border-color: var(--warn);
+}
+.callout-ok {
+  background: var(--callout-ok-bg);
+  border-color: var(--accent-2);
+}
+.callout h3 {
+  margin: 0 0 0.5rem;
+  color: var(--warn);
+}
+.callout-start h3, .callout-open h3 { color: var(--accent); }
+.callout-ok h3 { color: var(--accent-2); }
+
+.diagram {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem 0.75rem;
+  overflow-x: auto;
+}
+.diagram-title {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+.flow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  min-width: 280px;
+}
+.node {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.55rem 0.9rem;
+  text-align: center;
+  font-size: 0.9rem;
+  max-width: 100%;
+}
+.node-user { border-color: var(--accent); color: var(--accent); }
+.node-bat { border-color: var(--warn); color: var(--warn); min-width: min(100%, 320px); }
+.node-kit { border-color: var(--node-kit); color: var(--node-kit); }
+.node-app { border-color: var(--node-app); color: var(--node-app); }
+.node-mgr { border-color: var(--accent-2); color: var(--accent-2); min-width: min(100%, 280px); }
+.node-stage { border-color: var(--node-stage); color: var(--node-stage); }
+.arrow {
+  width: 2px;
+  height: 18px;
+  background: var(--muted);
+  position: relative;
+  margin: 2px 0;
+}
+.arrow::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 7px solid var(--muted);
+}
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  width: min(100%, 420px);
+  margin: 0.25rem 0;
+}
+.split .node { width: 100%; }
+.merge-line {
+  display: flex;
+  justify-content: center;
+  width: min(100%, 420px);
+  height: 20px;
+  position: relative;
+}
+.merge-line::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 25%;
+  right: 25%;
+  height: 2px;
+  background: var(--muted);
+}
+.merge-line::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 2px;
+  height: 20px;
+  background: var(--muted);
+  transform: translateX(-50%);
+}
+.ext-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.5rem;
+  width: min(100%, 560px);
+  margin: 0.5rem 0;
+}
+.ext-grid .node { font-size: 0.8rem; padding: 0.45rem 0.5rem; }
+
+.dataflow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  padding: 0.5rem 0;
+}
+.df-node {
+  background: var(--bg-card);
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  padding: 0.6rem 1.25rem;
+  min-width: 180px;
+  text-align: center;
+  font-weight: 600;
+}
+.df-arrow {
+  color: var(--accent);
+  font-size: 1.25rem;
+  line-height: 1.4;
+  margin: 0.15rem 0;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+@media (max-width: 700px) {
+  .two-col { grid-template-columns: 1fr; }
+  .split { grid-template-columns: 1fr; width: 100%; }
+  .merge-line { display: none; }
+}
+
+footer {
+  border-top: 1px solid var(--border);
+  background: var(--bg-elev);
+  padding: 1.25rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+footer .wrap {
+  max-width: calc(var(--toc-width) + var(--max) + 4rem);
+  margin: 0 auto;
+}
+
+.no-js-note {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 960px) {
+  .layout {
+    grid-template-columns: var(--toc-width) 1fr;
+  }
+  .toc-mobile { display: none; }
+  .toc-desktop {
+    display: block;
+    position: sticky;
+    top: 4.25rem;
+    max-height: calc(100vh - 5rem);
+    overflow: auto;
+  }
+  #menu-toggle { display: none; }
+}
+
+@media print {
+  .site-header,
+  .toc,
+  #menu-toggle,
+  .header-actions,
+  .no-js-note {
+    display: none !important;
+  }
+  .layout {
+    display: block;
+    max-width: none;
+    padding: 0;
+  }
+  body { background: white; color: black; }
+  a { color: inherit; text-decoration: none; }
+  pre { white-space: pre-wrap; }
+}
+
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main"><span class="lang-zh">跳至主要內容</span><span class="lang-en">Skip to main content</span></a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <p class="brand">03_USDA-Format-Guide</p>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" id="lang-zh" class="is-active" aria-pressed="true">中文</button>
+        <button type="button" id="lang-en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" id="menu-toggle" aria-expanded="false" aria-controls="toc-mobile"><span class="lang-zh">目錄</span><span class="lang-en">Contents</span></button>
+      <button type="button" id="theme-toggle" aria-pressed="true" aria-label="Toggle light or dark theme"><span class="lang-zh">淺色主題</span><span class="lang-en">Light theme</span></button>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <nav id="toc-mobile" class="toc toc-mobile" aria-label="Table of contents" hidden>
+    <h2><span class="lang-zh">目錄</span><span class="lang-en">Contents</span></h2>
+    <ol>
+<li><a href="#usda-1"><span class="lang-zh">USDA 是什麼</span><span class="lang-en">What is USDA</span></a></li>
+<li><a href="#usda-2"><span class="lang-zh">USDA 整體架構</span><span class="lang-en">USDA overall structure</span></a></li>
+<li><a href="#usda-3"><span class="lang-zh">檔案格式宣告 `#usda 1.0`</span><span class="lang-en">File format declaration</span></a></li>
+<li><a href="#usda-4"><span class="lang-zh">Layer Metadata</span><span class="lang-en">Layer Metadata</span></a></li>
+<li><a href="#usda-5"><span class="lang-zh">Prim 基本語法</span><span class="lang-en">Prim basics</span></a></li>
+<li><a href="#usda-6"><span class="lang-zh">Attribute 與資料型別</span><span class="lang-en">Attributes and types</span></a></li>
+<li><a href="#usda-7"><span class="lang-zh">Prim Metadata 與 Attribute Metadata</span><span class="lang-en">Prim / Attribute metadata</span></a></li>
+<li><a href="#usda-8"><span class="lang-zh">Transform</span><span class="lang-en">Transform</span></a></li>
+<li><a href="#usda-9"><span class="lang-zh">Cube 與矩形柱（重要，容易算錯）</span><span class="lang-en">Cube and rectangular columns</span></a></li>
+<li><a href="#usda-10"><span class="lang-zh">Mesh</span><span class="lang-en">Mesh</span></a></li>
+<li><a href="#usda-11"><span class="lang-zh">Primvar 與 displayColor</span><span class="lang-en">Primvars and displayColor</span></a></li>
+<li><a href="#usda-12"><span class="lang-zh">Relationship vs Attribute</span><span class="lang-en">Relationship vs Attribute</span></a></li>
+<li><a href="#usda-13"><span class="lang-zh">String／Prim Path／Asset Path 比較</span><span class="lang-en">String / Path / Asset Path</span></a></li>
+<li><a href="#usda-14"><span class="lang-zh">Sublayer</span><span class="lang-en">Sublayer</span></a></li>
+<li><a href="#usda-15"><span class="lang-zh">Reference</span><span class="lang-en">Reference</span></a></li>
+<li><a href="#usda-16"><span class="lang-zh">Payload</span><span class="lang-en">Payload</span></a></li>
+<li><a href="#usda-17"><span class="lang-zh">Inherit 與 Specialize（進階，概念性介紹）</span><span class="lang-en">Inherit 與 Specialize（進階，概念性介紹）</span></a></li>
+<li><a href="#usda-18"><span class="lang-zh">Variant Set</span><span class="lang-en">Variant Set</span></a></li>
+<li><a href="#usda-19"><span class="lang-zh">Time Samples</span><span class="lang-en">Time Samples</span></a></li>
+<li><a href="#usda-20"><span class="lang-zh">List Editing（prepend／append／delete／reorder／explicit）</span><span class="lang-en">List Editing（prepend／append／delete／reorder／explicit）</span></a></li>
+<li><a href="#usda-21"><span class="lang-zh">BIM 自訂 Attribute</span><span class="lang-en">BIM custom attributes</span></a></li>
+<li><a href="#usda-22"><span class="lang-zh">完整 BIM USDA 範例</span><span class="lang-en">Full BIM USDA example</span></a></li>
+<li><a href="#usda-23"><span class="lang-zh">USDA 閱讀順序（建議 12 步）</span><span class="lang-en">USDA 閱讀順序（建議 12 步）</span></a></li>
+<li><a href="#usda-24"><span class="lang-zh">常見錯誤</span><span class="lang-en">Common mistakes</span></a></li>
+<li><a href="#usda-25"><span class="lang-zh">驗證方法</span><span class="lang-en">Validation</span></a></li>
+<li><a href="#usda-26"><span class="lang-zh">結尾：快速參考</span><span class="lang-en">Quick reference</span></a></li>
+    </ol>
+  </nav>
+
+  <nav class="toc toc-desktop" aria-label="Table of contents">
+    <h2><span class="lang-zh">目錄</span><span class="lang-en">Contents</span></h2>
+    <ol>
+<li><a href="#usda-1"><span class="lang-zh">USDA 是什麼</span><span class="lang-en">What is USDA</span></a></li>
+<li><a href="#usda-2"><span class="lang-zh">USDA 整體架構</span><span class="lang-en">USDA overall structure</span></a></li>
+<li><a href="#usda-3"><span class="lang-zh">檔案格式宣告 `#usda 1.0`</span><span class="lang-en">File format declaration</span></a></li>
+<li><a href="#usda-4"><span class="lang-zh">Layer Metadata</span><span class="lang-en">Layer Metadata</span></a></li>
+<li><a href="#usda-5"><span class="lang-zh">Prim 基本語法</span><span class="lang-en">Prim basics</span></a></li>
+<li><a href="#usda-6"><span class="lang-zh">Attribute 與資料型別</span><span class="lang-en">Attributes and types</span></a></li>
+<li><a href="#usda-7"><span class="lang-zh">Prim Metadata 與 Attribute Metadata</span><span class="lang-en">Prim / Attribute metadata</span></a></li>
+<li><a href="#usda-8"><span class="lang-zh">Transform</span><span class="lang-en">Transform</span></a></li>
+<li><a href="#usda-9"><span class="lang-zh">Cube 與矩形柱（重要，容易算錯）</span><span class="lang-en">Cube and rectangular columns</span></a></li>
+<li><a href="#usda-10"><span class="lang-zh">Mesh</span><span class="lang-en">Mesh</span></a></li>
+<li><a href="#usda-11"><span class="lang-zh">Primvar 與 displayColor</span><span class="lang-en">Primvars and displayColor</span></a></li>
+<li><a href="#usda-12"><span class="lang-zh">Relationship vs Attribute</span><span class="lang-en">Relationship vs Attribute</span></a></li>
+<li><a href="#usda-13"><span class="lang-zh">String／Prim Path／Asset Path 比較</span><span class="lang-en">String / Path / Asset Path</span></a></li>
+<li><a href="#usda-14"><span class="lang-zh">Sublayer</span><span class="lang-en">Sublayer</span></a></li>
+<li><a href="#usda-15"><span class="lang-zh">Reference</span><span class="lang-en">Reference</span></a></li>
+<li><a href="#usda-16"><span class="lang-zh">Payload</span><span class="lang-en">Payload</span></a></li>
+<li><a href="#usda-17"><span class="lang-zh">Inherit 與 Specialize（進階，概念性介紹）</span><span class="lang-en">Inherit 與 Specialize（進階，概念性介紹）</span></a></li>
+<li><a href="#usda-18"><span class="lang-zh">Variant Set</span><span class="lang-en">Variant Set</span></a></li>
+<li><a href="#usda-19"><span class="lang-zh">Time Samples</span><span class="lang-en">Time Samples</span></a></li>
+<li><a href="#usda-20"><span class="lang-zh">List Editing（prepend／append／delete／reorder／explicit）</span><span class="lang-en">List Editing（prepend／append／delete／reorder／explicit）</span></a></li>
+<li><a href="#usda-21"><span class="lang-zh">BIM 自訂 Attribute</span><span class="lang-en">BIM custom attributes</span></a></li>
+<li><a href="#usda-22"><span class="lang-zh">完整 BIM USDA 範例</span><span class="lang-en">Full BIM USDA example</span></a></li>
+<li><a href="#usda-23"><span class="lang-zh">USDA 閱讀順序（建議 12 步）</span><span class="lang-en">USDA 閱讀順序（建議 12 步）</span></a></li>
+<li><a href="#usda-24"><span class="lang-zh">常見錯誤</span><span class="lang-en">Common mistakes</span></a></li>
+<li><a href="#usda-25"><span class="lang-zh">驗證方法</span><span class="lang-en">Validation</span></a></li>
+<li><a href="#usda-26"><span class="lang-zh">結尾：快速參考</span><span class="lang-en">Quick reference</span></a></li>
+    </ol>
+  </nav>
+
+  <div class="content">
+    <div class="page-intro">
+      <h1>03_USDA-Format-Guide</h1>
+      <p><span class="lang-zh">本篇是 <strong>USDA</strong>（USD ASCII，OpenUSD 的純文字格式）語法參考手冊，聚焦「怎麼寫、怎麼讀 USDA」，並大量對照本專案 <code>convert2usd</code> 實際產出的柱、梁、樓板 USDA。OpenUSD 的完整歷史背景與 USDA／USDC／USD／USDZ 的格式比較，請見另一篇筆記，本篇不重複。</span><span class="lang-en">本篇是 <strong>USDA</strong>（USD ASCII，OpenUSD 的純文字格式）語法參考手冊，聚焦「怎麼寫、怎麼讀 USDA」，並大量對照本專案 <code>convert2usd</code> 實際產出的柱、梁、樓板 USDA。OpenUSD 的完整歷史背景與 USDA／USDC／USD／USDZ 的格式比較，請見另一篇筆記，本篇不重複。</span></p><p class="muted"><span class="lang-zh">雙語 HTML：<a href="./03_USDA-Format-Guide.html">03_USDA-Format-Guide.html</a> · 格式與載入專篇：<a href="./02_OpenUSD-Formats-and-Omniverse-Loading.html">02_OpenUSD-Formats-and-Omniverse-Loading.html</a> · 相關概念入門：<a href="./01_openusd-omniverse-notes.html">01_openusd-omniverse-notes.html</a></span><span class="lang-en">雙語 HTML：<a href="./03_USDA-Format-Guide.html">03_USDA-Format-Guide.html</a> · 格式與載入專篇：<a href="./02_OpenUSD-Formats-and-Omniverse-Loading.html">02_OpenUSD-Formats-and-Omniverse-Loading.html</a> · 相關概念入門：<a href="./01_openusd-omniverse-notes.html">01_openusd-omniverse-notes.html</a></span></p>
+      <div class="banner callout-start"><strong><span class="lang-zh">專案根目錄</span><span class="lang-en">Project root</span></strong><code>202_Omniverse</code></div>
+      <p class="muted"><span class="lang-zh">可離線雙擊開啟。內容與對應 Markdown 技術說明一致。</span><span class="lang-en">Open offline by double-clicking. Technical content matches the Markdown note.</span></p>
+    </div>
+
+    <main id="main">
+      <noscript>
+        <p class="no-js-note"><span class="lang-zh">JavaScript 已停用：主題與語言切換不可用，但全部筆記內容仍可閱讀。預設為深色主題與中文。</span><span class="lang-en">JavaScript is disabled: theme and language switching are unavailable, but all note content remains readable. Default is dark theme and Chinese.</span></p>
+      </noscript>
+
+<section id="usda-1">
+<h2><span class="lang-zh">1. USDA 是什麼</span><span class="lang-en">1. What is USDA</span></h2>
+<article>
+<p><span class="lang-zh"><strong>USDA</strong>（USD ASCII）是 OpenUSD 的<strong>純文字場景描述格式</strong>。它和二進位的 <strong>USDC</strong>（Crate）用的是<strong>完全相同的場景模型</strong>：同一套 Stage／Layer／Prim／Property／Composition 規則，差別只在「怎麼把這些資料存成位元組」——USDA 存成人類可讀的文字，USDC 存成緊湊的二進位。</span><span class="lang-en"><strong>USDA</strong>（USD ASCII）是 OpenUSD 的<strong>純文字場景描述格式</strong>。它和二進位的 <strong>USDC</strong>（Crate）用的是<strong>完全相同的場景模型</strong>：同一套 Stage／Layer／Prim／Property／Composition 規則，差別只在「怎麼把這些資料存成位元組」——USDA 存成人類可讀的文字，USDC 存成緊湊的二進位。</span></p>
+<div class="callout callout-open"><h3><span class="lang-zh">提示：</span><span class="lang-en">Tip: </span></h3><p><span class="lang-zh">把 USDA／USDC 想成同一份資料的兩種「存檔格式」，不是兩套不同的場景系統。用 <code>Usd.Stage.Open()</code> 開啟時，應用程式看到的 Prim／Attribute 行為完全一樣。</span><span class="lang-en">把 USDA／USDC 想成同一份資料的兩種「存檔格式」，不是兩套不同的場景系統。用 <code>Usd.Stage.Open()</code> 開啟時，應用程式看到的 Prim／Attribute 行為完全一樣。</span></p></div>
+<p><span class="lang-zh">因為是文字檔，USDA 特別適合：</span><span class="lang-en">因為是文字檔，USDA 特別適合：</span></p>
+<ul><li><span class="lang-zh">學習與除錯（直接用文字編輯器打開就能讀）</span><span class="lang-en">學習與除錯（直接用文字編輯器打開就能讀）</span></li><li><span class="lang-zh">版本控制（Git diff 清楚）</span><span class="lang-en">版本控制（Git diff 清楚）</span></li><li><span class="lang-zh">手寫或程式產生小型場景（例如本專案 <code>convert2usd</code> 的輸出）</span><span class="lang-en">手寫或程式產生小型場景（例如本專案 <code>convert2usd</code> 的輸出）</span></li></ul>
+<p><span class="lang-zh">USDA／USDC／USD／USDZ 的完整比較、選型建議與歷史脈絡，請見 <a href="./02_OpenUSD-Formats-and-Omniverse-Loading.html">02_OpenUSD-Formats-and-Omniverse-Loading.html</a>；本篇之後只談語法本身。</span><span class="lang-en">USDA／USDC／USD／USDZ 的完整比較、選型建議與歷史脈絡，請見 <a href="./02_OpenUSD-Formats-and-Omniverse-Loading.html">02_OpenUSD-Formats-and-Omniverse-Loading.html</a>；本篇之後只談語法本身。</span></p>
+</article>
+</section>
+<section id="usda-2">
+<h2><span class="lang-zh">2. USDA 整體架構</span><span class="lang-en">2. USDA overall structure</span></h2>
+<article>
+<p><span class="lang-zh">一份 USDA 檔案由上到下大致分三塊：</span><span class="lang-en">一份 USDA 檔案由上到下大致分三塊：</span></p>
+<pre><code class="language-text">#usda 1.0            ← 檔案格式宣告（必須是第一行）
+( ... )               ← Layer Metadata（選填，方括號跟在檔案宣告後）
+def Type &quot;Name&quot; { }  ← 一個或多個根層 Prim，可再巢狀子 Prim</code></pre>
+<p><span class="lang-zh">最小可執行範例：</span><span class="lang-en">最小可執行範例：</span></p>
+<pre><code class="language-usda">#usda 1.0
+(
+    defaultPrim = &quot;World&quot;
+)
+
+def Xform &quot;World&quot;
+{
+    def Sphere &quot;Ball&quot;
+    {
+    }
+}</code></pre>
+<p><span class="lang-zh">對應的場景樹：</span><span class="lang-en">對應的場景樹：</span></p>
+<pre><code class="language-text">/World
+/World/Ball</code></pre>
+<p><span class="lang-zh"><code>World</code> 是一個 <strong>Xform</strong>（可承載變換的群組節點），<code>Ball</code> 是它的子 Prim，型別為 <strong>Sphere</strong>。路徑一律從根 <code>/</code> 開始，用 <code>/</code> 分隔父子層級——這和前一篇筆記提到的 Prim 命名空間是同一件事，本篇之後的每個範例都會用「USDA 原始碼 + 場景樹」的方式並排說明。</span><span class="lang-en"><code>World</code> 是一個 <strong>Xform</strong>（可承載變換的群組節點），<code>Ball</code> 是它的子 Prim，型別為 <strong>Sphere</strong>。路徑一律從根 <code>/</code> 開始，用 <code>/</code> 分隔父子層級——這和前一篇筆記提到的 Prim 命名空間是同一件事，本篇之後的每個範例都會用「USDA 原始碼 + 場景樹」的方式並排說明。</span></p>
+</article>
+</section>
+<section id="usda-3">
+<h2><span class="lang-zh">3. 檔案格式宣告 `#usda 1.0`</span><span class="lang-en">3. File format declaration</span></h2>
+<article>
+<pre><code class="language-usda">#usda 1.0</code></pre>
+<p><span class="lang-zh">規則：</span><span class="lang-en">規則：</span></p>
+<ul><li><span class="lang-zh">必須是檔案的<strong>第一行</strong>，前面不能有空行或空白字元。</span><span class="lang-en">必須是檔案的<strong>第一行</strong>，前面不能有空行或空白字元。</span></li><li><span class="lang-zh"><code>1.0</code> 是目前的 USDA cookie／版本號，實務上幾乎固定寫 <code>1.0</code>。</span><span class="lang-en"><code>1.0</code> 是目前的 USDA cookie／版本號，實務上幾乎固定寫 <code>1.0</code>。</span></li><li><span class="lang-zh">少了這一行，解析器無法辨識這是 USDA 檔，<code>Usd.Stage.Open()</code> 會直接失敗。</span><span class="lang-en">少了這一行，解析器無法辨識這是 USDA 檔，<code>Usd.Stage.Open()</code> 會直接失敗。</span></li></ul>
+<div class="callout callout-rebuild"><h3><span class="lang-zh">注意：</span><span class="lang-en">Note: </span></h3><p><span class="lang-zh">這一行常被誤認為「只是註解」而被手動刪掉或搬到後面。它其實是格式辨識用的 magic cookie，位置與拼寫都不能錯。</span><span class="lang-en">這一行常被誤認為「只是註解」而被手動刪掉或搬到後面。它其實是格式辨識用的 magic cookie，位置與拼寫都不能錯。</span></p></div>
+</article>
+</section>
+<section id="usda-4">
+<h2><span class="lang-zh">4. Layer Metadata</span><span class="lang-en">4. Layer Metadata</span></h2>
+<article>
+<p><span class="lang-zh">檔案宣告之後，可以用一組括號 <code>( ... )</code> 附上這個 <strong>Layer</strong> 的中繼資料。常見欄位：</span><span class="lang-en">檔案宣告之後，可以用一組括號 <code>( ... )</code> 附上這個 <strong>Layer</strong> 的中繼資料。常見欄位：</span></p>
+<pre><code class="language-usda">#usda 1.0
+(
+    defaultPrim = &quot;Building&quot;
+    metersPerUnit = 1
+    upAxis = &quot;Z&quot;
+    startTimeCode = 0
+    endTimeCode = 100
+    timeCodesPerSecond = 24
+    subLayers = [
+        @./architecture.usda@,
+        @./structure.usda@
+    ]
+)</code></pre>
+<table><thead><tr><th><span class="lang-zh">欄位</span><span class="lang-en">欄位</span></th><th><span class="lang-zh">說明</span><span class="lang-en">說明</span></th></tr></thead><tbody><tr><td><span class="lang-zh"><code>defaultPrim</code></span><span class="lang-en"><code>defaultPrim</code></span></td><td><span class="lang-zh">Stage 被當作 Reference／Payload 引用時，預設代表的根層 Prim 名稱</span><span class="lang-en">Stage 被當作 Reference／Payload 引用時，預設代表的根層 Prim 名稱</span></td></tr><tr><td><span class="lang-zh"><code>metersPerUnit</code></span><span class="lang-en"><code>metersPerUnit</code></span></td><td><span class="lang-zh">1 個 Stage 單位等於多少公尺</span><span class="lang-en">1 個 Stage 單位等於多少公尺</span></td></tr><tr><td><span class="lang-zh"><code>upAxis</code></span><span class="lang-en"><code>upAxis</code></span></td><td><span class="lang-zh">朝上軸，<code>&quot;Y&quot;</code> 或 <code>&quot;Z&quot;</code></span><span class="lang-en">朝上軸，<code>&quot;Y&quot;</code> 或 <code>&quot;Z&quot;</code></span></td></tr><tr><td><span class="lang-zh"><code>startTimeCode</code> / <code>endTimeCode</code></span><span class="lang-en"><code>startTimeCode</code> / <code>endTimeCode</code></span></td><td><span class="lang-zh">動畫／時序資料的時間範圍</span><span class="lang-en">動畫／時序資料的時間範圍</span></td></tr><tr><td><span class="lang-zh"><code>timeCodesPerSecond</code></span><span class="lang-en"><code>timeCodesPerSecond</code></span></td><td><span class="lang-zh">每秒對應多少 time code（類似 FPS）</span><span class="lang-en">每秒對應多少 time code（類似 FPS）</span></td></tr><tr><td><span class="lang-zh"><code>subLayers</code></span><span class="lang-en"><code>subLayers</code></span></td><td><span class="lang-zh">疊入的其他 Layer 清單，用 Asset Path 語法 <code>@...@</code></span><span class="lang-en">疊入的其他 Layer 清單，用 Asset Path 語法 <code>@...@</code></span></td></tr></tbody></table>
+<h3><span class="lang-zh">BIM 單位注意事項</span><span class="lang-en">BIM 單位注意事項</span></h3>
+<div class="callout callout-rebuild"><h3><span class="lang-zh">警告：</span><span class="lang-en">Warning: </span></h3><p><span class="lang-zh"><code>metersPerUnit</code> 只是「告訴消費端 1 個單位代表多少公尺」的<strong>宣告</strong>，它<strong>不會</strong>回頭換算檔案裡已經寫好的座標與尺寸數字。單位換算永遠是「作者端先把數值換算好，再宣告對應的 <code>metersPerUnit</code>」，兩者必須一致。</span><span class="lang-en"><code>metersPerUnit</code> 只是「告訴消費端 1 個單位代表多少公尺」的<strong>宣告</strong>，它<strong>不會</strong>回頭換算檔案裡已經寫好的座標與尺寸數字。單位換算永遠是「作者端先把數值換算好，再宣告對應的 <code>metersPerUnit</code>」，兩者必須一致。</span></p></div>
+<p><span class="lang-zh">以本專案的 <code>convert2usd</code> 為例：</span><span class="lang-en">以本專案的 <code>convert2usd</code> 為例：</span></p>
+<ul><li><span class="lang-zh">JSON 輸入單位固定是 <strong>cm</strong>（<code>SUPPORTED_INPUT_UNIT = &quot;cm&quot;</code>）。</span><span class="lang-en">JSON 輸入單位固定是 <strong>cm</strong>（<code>SUPPORTED_INPUT_UNIT = &quot;cm&quot;</code>）。</span></li><li><span class="lang-zh">轉換程式用常數 <code>CM_TO_M = 0.01</code> 把所有幾何數值（座標、寬、深、高）換算成<strong>公尺</strong>後才寫入 USDA。</span><span class="lang-en">轉換程式用常數 <code>CM_TO_M = 0.01</code> 把所有幾何數值（座標、寬、深、高）換算成<strong>公尺</strong>後才寫入 USDA。</span></li><li><span class="lang-zh">同時宣告 <code>metersPerUnit = 1</code>，因為寫入的數值本身已經是「公尺」。</span><span class="lang-en">同時宣告 <code>metersPerUnit = 1</code>，因為寫入的數值本身已經是「公尺」。</span></li></ul>
+<pre><code class="language-usda">(
+    defaultPrim = &quot;Building&quot;
+    metersPerUnit = 1
+    upAxis = &quot;Z&quot;
+)</code></pre>
+<p><span class="lang-zh">也就是說：<code>metersPerUnit = 1</code> 之所以正確，是因為程式<strong>已經</strong>把 cm 除以 100 換成公尺；如果只改這個欄位而沒有換算幾何數值，柱子就會變成原尺寸的 1/100 或 100 倍。</span><span class="lang-en">也就是說：<code>metersPerUnit = 1</code> 之所以正確，是因為程式<strong>已經</strong>把 cm 除以 100 換成公尺；如果只改這個欄位而沒有換算幾何數值，柱子就會變成原尺寸的 1/100 或 100 倍。</span></p>
+</article>
+</section>
+<section id="usda-5">
+<h2><span class="lang-zh">5. Prim 基本語法</span><span class="lang-en">5. Prim basics</span></h2>
+<article>
+<p><span class="lang-zh">Prim 的宣告語法是：</span><span class="lang-en">Prim 的宣告語法是：</span></p>
+<pre><code class="language-text">def &lt;Type&gt; &quot;&lt;Name&gt;&quot; ( &lt;可選 metadata&gt; )
+{
+    &lt;properties 與子 Prim&gt;
+}</code></pre>
+<p><span class="lang-zh">三種宣告關鍵字：</span><span class="lang-en">三種宣告關鍵字：</span></p>
+<table><thead><tr><th><span class="lang-zh">關鍵字</span><span class="lang-en">關鍵字</span></th><th><span class="lang-zh">意義</span><span class="lang-en">意義</span></th></tr></thead><tbody><tr><td><span class="lang-zh"><code>def</code></span><span class="lang-en"><code>def</code></span></td><td><span class="lang-zh">定義一個具體的 Prim，並提出一份「意見」（會影響是否存在）</span><span class="lang-en">定義一個具體的 Prim，並提出一份「意見」（會影響是否存在）</span></td></tr><tr><td><span class="lang-zh"><code>over</code></span><span class="lang-en"><code>over</code></span></td><td><span class="lang-zh">對既有 Prim <strong>覆寫</strong>屬性，不會單獨讓 Prim 存在</span><span class="lang-en">對既有 Prim <strong>覆寫</strong>屬性，不會單獨讓 Prim 存在</span></td></tr><tr><td><span class="lang-zh"><code>class</code></span><span class="lang-en"><code>class</code></span></td><td><span class="lang-zh">定義抽象的 <strong>Prim class</strong>，僅供 <code>inherits</code> 使用，預設不會顯示為一般場景物件</span><span class="lang-en">定義抽象的 <strong>Prim class</strong>，僅供 <code>inherits</code> 使用，預設不會顯示為一般場景物件</span></td></tr></tbody></table>
+<p><span class="lang-zh">常見型別（Type）：</span><span class="lang-en">常見型別（Type）：</span></p>
+<pre><code class="language-usda">def Xform &quot;Column_01&quot;
+{
+}
+
+def Scope &quot;Columns&quot;
+{
+}
+
+def Mesh &quot;Floor&quot;
+{
+}
+
+def Cube &quot;Geometry&quot;
+{
+}</code></pre>
+<table><thead><tr><th><span class="lang-zh">型別</span><span class="lang-en">型別</span></th><th><span class="lang-zh">用途</span><span class="lang-en">用途</span></th></tr></thead><tbody><tr><td><span class="lang-zh"><code>Xform</code></span><span class="lang-en"><code>Xform</code></span></td><td><span class="lang-zh">帶變換的群組節點，可承載子 Prim</span><span class="lang-en">帶變換的群組節點，可承載子 Prim</span></td></tr><tr><td><span class="lang-zh"><code>Scope</code></span><span class="lang-en"><code>Scope</code></span></td><td><span class="lang-zh">純命名空間分組，不帶變換、不帶幾何</span><span class="lang-en">純命名空間分組，不帶變換、不帶幾何</span></td></tr><tr><td><span class="lang-zh"><code>Mesh</code></span><span class="lang-en"><code>Mesh</code></span></td><td><span class="lang-zh">多邊形網格幾何</span><span class="lang-en">多邊形網格幾何</span></td></tr><tr><td><span class="lang-zh"><code>Cube</code></span><span class="lang-en"><code>Cube</code></span></td><td><span class="lang-zh">以邊長 <code>size</code> 定義的正方體幾何</span><span class="lang-en">以邊長 <code>size</code> 定義的正方體幾何</span></td></tr><tr><td><span class="lang-zh"><code>Sphere</code> / <code>Cylinder</code> / <code>Cone</code></span><span class="lang-en"><code>Sphere</code> / <code>Cylinder</code> / <code>Cone</code></span></td><td><span class="lang-zh">基本幾何 Primitive</span><span class="lang-en">基本幾何 Primitive</span></td></tr><tr><td><span class="lang-zh"><code>Material</code></span><span class="lang-en"><code>Material</code></span></td><td><span class="lang-zh">材質定義（見第 12、22 節）</span><span class="lang-en">材質定義（見第 12、22 節）</span></td></tr></tbody></table>
+<p><span class="lang-zh"><code>over</code> 範例（例如在另一個較強的 Layer 裡覆寫顏色，不重新定義幾何）：</span><span class="lang-en"><code>over</code> 範例（例如在另一個較強的 Layer 裡覆寫顏色，不重新定義幾何）：</span></p>
+<pre><code class="language-usda">over &quot;Column_01&quot;
+{
+    color3f[] primvars:displayColor = [(1, 0, 0)]
+}</code></pre>
+</article>
+</section>
+<section id="usda-6">
+<h2><span class="lang-zh">6. Attribute 與資料型別</span><span class="lang-en">6. Attributes and types</span></h2>
+<article>
+<p><span class="lang-zh">Attribute 的語法：</span><span class="lang-en">Attribute 的語法：</span></p>
+<pre><code class="language-text">&lt;variability&gt; &lt;type&gt; &lt;name&gt; = &lt;value&gt;</code></pre>
+<p><span class="lang-zh"><code>variability</code> 通常省略（預設 <code>varying</code>，允許 time-sampled 值），需要明確標示「不隨時間變化」時才會寫 <code>uniform</code>：</span><span class="lang-en"><code>variability</code> 通常省略（預設 <code>varying</code>，允許 time-sampled 值），需要明確標示「不隨時間變化」時才會寫 <code>uniform</code>：</span></p>
+<pre><code class="language-usda">double size = 1
+float3 xformOp:scale = (0.6, 0.6, 3.0)
+uniform token[] xformOpOrder = [&quot;xformOp:scale&quot;]</code></pre>
+<p><span class="lang-zh">常見型別：</span><span class="lang-en">常見型別：</span></p>
+<table><thead><tr><th><span class="lang-zh">類別</span><span class="lang-en">類別</span></th><th><span class="lang-zh">型別</span><span class="lang-en">型別</span></th></tr></thead><tbody><tr><td><span class="lang-zh">布林／整數</span><span class="lang-en">布林／整數</span></td><td><span class="lang-zh"><code>bool</code>、<code>int</code>、<code>uint</code>、<code>int64</code>、<code>uint64</code></span><span class="lang-en"><code>bool</code>、<code>int</code>、<code>uint</code>、<code>int64</code>、<code>uint64</code></span></td></tr><tr><td><span class="lang-zh">浮點</span><span class="lang-en">浮點</span></td><td><span class="lang-zh"><code>half</code>、<code>float</code>、<code>double</code></span><span class="lang-en"><code>half</code>、<code>float</code>、<code>double</code></span></td></tr><tr><td><span class="lang-zh">文字</span><span class="lang-en">文字</span></td><td><span class="lang-zh"><code>string</code>、<code>token</code>、<code>asset</code></span><span class="lang-en"><code>string</code>、<code>token</code>、<code>asset</code></span></td></tr><tr><td><span class="lang-zh">向量</span><span class="lang-en">向量</span></td><td><span class="lang-zh"><code>float3</code>、<code>double3</code>、<code>color3f</code>、<code>normal3f</code>、<code>point3f</code></span><span class="lang-en"><code>float3</code>、<code>double3</code>、<code>color3f</code>、<code>normal3f</code>、<code>point3f</code></span></td></tr><tr><td><span class="lang-zh">矩陣／四元數</span><span class="lang-en">矩陣／四元數</span></td><td><span class="lang-zh"><code>matrix4d</code>、<code>quatf</code></span><span class="lang-en"><code>matrix4d</code>、<code>quatf</code></span></td></tr><tr><td><span class="lang-zh">時間碼</span><span class="lang-en">時間碼</span></td><td><span class="lang-zh"><code>timecode</code></span><span class="lang-en"><code>timecode</code></span></td></tr><tr><td><span class="lang-zh">陣列</span><span class="lang-en">陣列</span></td><td><span class="lang-zh">任何型別加 <code>[]</code>，例如 <code>point3f[]</code>、<code>int[]</code></span><span class="lang-en">任何型別加 <code>[]</code>，例如 <code>point3f[]</code>、<code>int[]</code></span></td></tr></tbody></table>
+<div class="callout callout-open"><h3><span class="lang-zh">提示：</span><span class="lang-en">Tip: </span></h3><p><span class="lang-zh"><code>token</code> 和 <code>string</code> 都存文字，但 <code>token</code> 會被 interned（同值共享），適合「枚舉值」用途，例如 <code>uniform token upAxis = &quot;Z&quot;</code>、<code>uniform token orientation = &quot;rightHanded&quot;</code>。任意自由文字（人名、備註）用 <code>string</code> 較合適。</span><span class="lang-en"><code>token</code> 和 <code>string</code> 都存文字，但 <code>token</code> 會被 interned（同值共享），適合「枚舉值」用途，例如 <code>uniform token upAxis = &quot;Z&quot;</code>、<code>uniform token orientation = &quot;rightHanded&quot;</code>。任意自由文字（人名、備註）用 <code>string</code> 較合適。</span></p></div>
+</article>
+</section>
+<section id="usda-7">
+<h2><span class="lang-zh">7. Prim Metadata 與 Attribute Metadata</span><span class="lang-en">7. Prim / Attribute metadata</span></h2>
+<article>
+<p><span class="lang-zh"><strong>Prim metadata</strong> 寫在 <code>def</code>／<code>over</code> 之後、大括號之前的 <code>( ... )</code> 內，描述這個 Prim 本身（而不是它的資料）：</span><span class="lang-en"><strong>Prim metadata</strong> 寫在 <code>def</code>／<code>over</code> 之後、大括號之前的 <code>( ... )</code> 內，描述這個 Prim 本身（而不是它的資料）：</span></p>
+<pre><code class="language-usda">def Mesh &quot;Wall&quot; (
+    kind = &quot;component&quot;
+    active = true
+)
+{
+}</code></pre>
+<p><span class="lang-zh">常見 Prim metadata：<code>kind</code>、<code>active</code>、<code>instanceable</code>、<code>hidden</code>、<code>apiSchemas</code>、<code>references</code>、<code>payload</code>、<code>variantSets</code>、<code>variants</code>、<code>inherits</code>、<code>specializes</code>。</span><span class="lang-en">常見 Prim metadata：<code>kind</code>、<code>active</code>、<code>instanceable</code>、<code>hidden</code>、<code>apiSchemas</code>、<code>references</code>、<code>payload</code>、<code>variantSets</code>、<code>variants</code>、<code>inherits</code>、<code>specializes</code>。</span></p>
+<p><span class="lang-zh"><strong>Attribute metadata</strong> 寫在屬性宣告後面的 <code>( ... )</code> 內，描述這個屬性該怎麼被解讀：</span><span class="lang-en"><strong>Attribute metadata</strong> 寫在屬性宣告後面的 <code>( ... )</code> 內，描述這個屬性該怎麼被解讀：</span></p>
+<pre><code class="language-usda">color3f[] primvars:displayColor = [(0.8, 0.8, 0.8)] (
+    interpolation = &quot;constant&quot;
+)</code></pre>
+<p><span class="lang-zh">常見 Attribute metadata：<code>interpolation</code>（Primvar 插值方式）、<code>custom</code>（是否為非 Schema 定義的自訂屬性）、<code>hidden</code>、<code>comment</code>。</span><span class="lang-en">常見 Attribute metadata：<code>interpolation</code>（Primvar 插值方式）、<code>custom</code>（是否為非 Schema 定義的自訂屬性）、<code>hidden</code>、<code>comment</code>。</span></p>
+<div class="callout callout-rebuild"><h3><span class="lang-zh">注意：</span><span class="lang-en">Note: </span></h3><p><span class="lang-zh">Prim metadata 描述「這個物件是什麼／有什麼能力」；Attribute metadata 描述「這個數值怎麼被套用」。兩者都寫在括號裡，容易搞混，看括號出現在哪一行就能分辨。</span><span class="lang-en">Prim metadata 描述「這個物件是什麼／有什麼能力」；Attribute metadata 描述「這個數值怎麼被套用」。兩者都寫在括號裡，容易搞混，看括號出現在哪一行就能分辨。</span></p></div>
+</article>
+</section>
+<section id="usda-8">
+<h2><span class="lang-zh">8. Transform</span><span class="lang-en">8. Transform</span></h2>
+<article>
+<p><span class="lang-zh">USD 的變換是用一串具名的 <strong>xformOp</strong> 屬性，加上一個決定套用順序的 <code>xformOpOrder</code>：</span><span class="lang-en">USD 的變換是用一串具名的 <strong>xformOp</strong> 屬性，加上一個決定套用順序的 <code>xformOpOrder</code>：</span></p>
+<pre><code class="language-usda">def Xform &quot;Column_01&quot;
+{
+    double3 xformOp:translate = (23.85, 0, 2.1)
+    float xformOp:rotateZ = 0
+    uniform token[] xformOpOrder = [&quot;xformOp:translate&quot;, &quot;xformOp:rotateZ&quot;]
+}</code></pre>
+<p><span class="lang-zh">常見 xformOp：<code>xformOp:translate</code>、<code>xformOp:rotateX/Y/Z</code>、<code>xformOp:rotateXYZ</code>、<code>xformOp:scale</code>、<code>xformOp:transform</code>（單一 4×4 矩陣）。<code>xformOpOrder</code> 陣列的順序就是實際套用的順序，寫錯順序會得到不同結果（先旋轉再平移，和先平移再旋轉，通常不是同一個位置）。</span><span class="lang-en">常見 xformOp：<code>xformOp:translate</code>、<code>xformOp:rotateX/Y/Z</code>、<code>xformOp:rotateXYZ</code>、<code>xformOp:scale</code>、<code>xformOp:transform</code>（單一 4×4 矩陣）。<code>xformOpOrder</code> 陣列的順序就是實際套用的順序，寫錯順序會得到不同結果（先旋轉再平移，和先平移再旋轉，通常不是同一個位置）。</span></p>
+<p><span class="lang-zh"><strong>Local 與 World：</strong></span><span class="lang-en"><strong>Local 與 World：</strong></span></p>
+<pre><code class="language-text">World transform = Parent world transform × Local transform</code></pre>
+<ul><li><span class="lang-zh">每個 Prim 上的 <code>xformOp*</code> 只描述<strong>相對父節點</strong>的 Local transform。</span><span class="lang-en">每個 Prim 上的 <code>xformOp*</code> 只描述<strong>相對父節點</strong>的 Local transform。</span></li><li><span class="lang-zh">應用程式沿著父子鏈累乘，才得到 <strong>World transform</strong>。</span><span class="lang-en">應用程式沿著父子鏈累乘，才得到 <strong>World transform</strong>。</span></li><li><span class="lang-zh">移動父 Prim，所有子 Prim 會跟著移動——這是第 5 節 <code>Xform</code> 群組節點常被用來代表「安裝位置」的原因。</span><span class="lang-en">移動父 Prim，所有子 Prim 會跟著移動——這是第 5 節 <code>Xform</code> 群組節點常被用來代表「安裝位置」的原因。</span></li></ul>
+<p><span class="lang-zh"><strong>&lt;code&gt;resetXformStack&lt;/code&gt;（簡述）：</strong></span><span class="lang-en"><strong>&lt;code&gt;resetXformStack&lt;/code&gt;（簡述）：</strong></span></p>
+<pre><code class="language-usda">uniform token[] xformOpOrder = [&quot;!resetXformStack!&quot;, &quot;xformOp:translate&quot;]</code></pre>
+<p><span class="lang-zh">在 <code>xformOpOrder</code> 裡加入 <code>!resetXformStack!</code>，會讓這個 Prim <strong>忽略父節點累積下來的變換</strong>，改以世界原點為基準重新開始疊加後面的 xformOp。這是進階用法，日常場景中很少需要，先知道它存在即可。</span><span class="lang-en">在 <code>xformOpOrder</code> 裡加入 <code>!resetXformStack!</code>，會讓這個 Prim <strong>忽略父節點累積下來的變換</strong>，改以世界原點為基準重新開始疊加後面的 xformOp。這是進階用法，日常場景中很少需要，先知道它存在即可。</span></p>
+</article>
+</section>
+<section id="usda-9">
+<h2><span class="lang-zh">9. Cube 與矩形柱（重要，容易算錯）</span><span class="lang-en">9. Cube and rectangular columns</span></h2>
+<article>
+<p><span class="lang-zh"><code>UsdGeomCube</code> 是最容易在「單位換算」上出錯的型別，務必記住三個規則：</span><span class="lang-en"><code>UsdGeomCube</code> 是最容易在「單位換算」上出錯的型別，務必記住三個規則：</span></p>
+<ol><li><span class="lang-zh"><code>UsdGeomCube</code> <strong>永遠以原點為中心</strong>：<code>size = 1</code> 代表這個正方體的每個軸從 <code>-0.5</code> 延伸到 <code>+0.5</code>。</span><span class="lang-en"><code>UsdGeomCube</code> <strong>永遠以原點為中心</strong>：<code>size = 1</code> 代表這個正方體的每個軸從 <code>-0.5</code> 延伸到 <code>+0.5</code>。</span></li><li><span class="lang-zh"><code>size</code> 屬性是<strong>未縮放前的邊長</strong>（三軸相同，正方體）。</span><span class="lang-en"><code>size</code> 屬性是<strong>未縮放前的邊長</strong>（三軸相同，正方體）。</span></li><li><span class="lang-zh">加上 <code>xformOp:scale = (sx, sy, sz)</code> 後，<strong>最終每一軸的實際尺寸 = &lt;code&gt;size × 該軸的 scale&lt;/code&gt;</strong>。</span><span class="lang-en">加上 <code>xformOp:scale = (sx, sy, sz)</code> 後，<strong>最終每一軸的實際尺寸 = &lt;code&gt;size × 該軸的 scale&lt;/code&gt;</strong>。</span></li></ol>
+<p><span class="lang-zh">也就是說，若固定用 <code>size = 1</code>（本專案的慣例），<code>scale</code> 三個分量就直接等於「公尺為單位的最終邊長」——<strong>不是</strong>邊長的一半，也不需要再除以 2。</span><span class="lang-en">也就是說，若固定用 <code>size = 1</code>（本專案的慣例），<code>scale</code> 三個分量就直接等於「公尺為單位的最終邊長」——<strong>不是</strong>邊長的一半，也不需要再除以 2。</span></p>
+<div class="callout callout-rebuild"><h3><span class="lang-zh">警告：</span><span class="lang-en">Warning: </span></h3><p><span class="lang-zh">這是最容易犯錯的地方。想要一根 <code>0.6 × 0.6 × 3.0</code> 公尺的柱子，<code>scale</code> <strong>必須是</strong> <code>(0.6, 0.6, 3.0)</code>；如果誤寫成 <code>(0.3, 0.3, 1.5)</code>，實際做出來的是一根 <code>0.3 × 0.3 × 1.5</code> 公尺的柱子——只有目標尺寸的一半，不是「半徑」或任何其他合理換算。<code>size = 1</code> 的 Cube 沒有「半徑」的概念，<code>scale</code> 就是實際邊長本身。</span><span class="lang-en">這是最容易犯錯的地方。想要一根 <code>0.6 × 0.6 × 3.0</code> 公尺的柱子，<code>scale</code> <strong>必須是</strong> <code>(0.6, 0.6, 3.0)</code>；如果誤寫成 <code>(0.3, 0.3, 1.5)</code>，實際做出來的是一根 <code>0.3 × 0.3 × 1.5</code> 公尺的柱子——只有目標尺寸的一半，不是「半徑」或任何其他合理換算。<code>size = 1</code> 的 Cube 沒有「半徑」的概念，<code>scale</code> 就是實際邊長本身。</span></p></div>
+<table><thead><tr><th><span class="lang-zh"><code>size</code></span><span class="lang-en"><code>size</code></span></th><th><span class="lang-zh"><code>scale</code></span><span class="lang-en"><code>scale</code></span></th><th><span class="lang-zh">實際邊長</span><span class="lang-en">實際邊長</span></th><th><span class="lang-zh">是否正確（目標 0.6×0.6×3.0）</span><span class="lang-en">是否正確（目標 0.6×0.6×3.0）</span></th></tr></thead><tbody><tr><td><span class="lang-zh">1</span><span class="lang-en">1</span></td><td><span class="lang-zh"><code>(0.3, 0.3, 1.5)</code></span><span class="lang-en"><code>(0.3, 0.3, 1.5)</code></span></td><td><span class="lang-zh">0.3 × 0.3 × 1.5</span><span class="lang-en">0.3 × 0.3 × 1.5</span></td><td><span class="lang-zh">❌ 錯誤，只有目標的一半</span><span class="lang-en">❌ 錯誤，只有目標的一半</span></td></tr><tr><td><span class="lang-zh">1</span><span class="lang-en">1</span></td><td><span class="lang-zh"><code>(0.6, 0.6, 3.0)</code></span><span class="lang-en"><code>(0.6, 0.6, 3.0)</code></span></td><td><span class="lang-zh">0.6 × 0.6 × 3.0</span><span class="lang-en">0.6 × 0.6 × 3.0</span></td><td><span class="lang-zh">✅ 正確</span><span class="lang-en">✅ 正確</span></td></tr></tbody></table>
+<p><span class="lang-zh"><strong>高度置放：</strong> 因為 Cube 以自身中心為原點，若柱子底部要落在 <code>Z = 0</code>、總高 3 公尺，父 <code>Xform</code> 的 <code>translate.z</code> 必須是<strong>半高</strong>，也就是 <code>1.5</code>（不是 <code>0</code> 也不是 <code>3</code>）：</span><span class="lang-en"><strong>高度置放：</strong> 因為 Cube 以自身中心為原點，若柱子底部要落在 <code>Z = 0</code>、總高 3 公尺，父 <code>Xform</code> 的 <code>translate.z</code> 必須是<strong>半高</strong>，也就是 <code>1.5</code>（不是 <code>0</code> 也不是 <code>3</code>）：</span></p>
+<pre><code class="language-text">translate.z = (bottomZ + topZ) / 2 = (0 + 3) / 2 = 1.5</code></pre>
+<p><span class="lang-zh"><strong>修正後的完整柱子範例：</strong></span><span class="lang-en"><strong>修正後的完整柱子範例：</strong></span></p>
+<pre><code class="language-usda">def Xform &quot;Column_Corrected&quot;
+{
+    double3 xformOp:translate = (0, 0, 1.5)
+    uniform token[] xformOpOrder = [&quot;xformOp:translate&quot;]
+
+    def Cube &quot;Geometry&quot;
+    {
+        double size = 1
+        float3 xformOp:scale = (0.6, 0.6, 3.0)
+        uniform token[] xformOpOrder = [&quot;xformOp:scale&quot;]
+    }
+}</code></pre>
+<p><span class="lang-zh">驗算：Cube 局部範圍 <code>[-0.5, 0.5]</code> 乘上 <code>scale</code> 後變成 X、Y 方向 <code>[-0.3, 0.3]</code>、Z 方向 <code>[-1.5, 1.5]</code>；父節點再平移 <code>+1.5</code>，Z 方向最終落在 <code>[0, 3]</code>——底部剛好在 <code>Z = 0</code>，總高 3 公尺，與目標一致。</span><span class="lang-en">驗算：Cube 局部範圍 <code>[-0.5, 0.5]</code> 乘上 <code>scale</code> 後變成 X、Y 方向 <code>[-0.3, 0.3]</code>、Z 方向 <code>[-1.5, 1.5]</code>；父節點再平移 <code>+1.5</code>，Z 方向最終落在 <code>[0, 3]</code>——底部剛好在 <code>Z = 0</code>，總高 3 公尺，與目標一致。</span></p>
+<p><span class="lang-zh">這也正是本專案 <code>convert2usd</code>（<code>column_usd/converter.py</code>）的實際做法：<code>Cube</code> 一律 <code>size = 1</code>，寬／深／高換算成公尺後直接寫進 <code>xformOp:scale</code>，柱子中心高度 <code>(bottomZ + topZ) / 2</code> 寫進父 <code>Xform</code> 的 <code>xformOp:translate</code>。</span><span class="lang-en">這也正是本專案 <code>convert2usd</code>（<code>column_usd/converter.py</code>）的實際做法：<code>Cube</code> 一律 <code>size = 1</code>，寬／深／高換算成公尺後直接寫進 <code>xformOp:scale</code>，柱子中心高度 <code>(bottomZ + topZ) / 2</code> 寫進父 <code>Xform</code> 的 <code>xformOp:translate</code>。</span></p>
+</article>
+</section>
+<section id="usda-10">
+<h2><span class="lang-zh">10. Mesh</span><span class="lang-en">10. Mesh</span></h2>
+<article>
+<p><span class="lang-zh"><code>Mesh</code> 用「點 + 面」描述任意多邊形網格。最基本的必要屬性：</span><span class="lang-en"><code>Mesh</code> 用「點 + 面」描述任意多邊形網格。最基本的必要屬性：</span></p>
+<pre><code class="language-usda">def Mesh &quot;Floor&quot;
+{
+    point3f[] points = [(-2, -2, 0), (2, -2, 0), (2, 2, 0), (-2, 2, 0)]
+    int[] faceVertexCounts = [4]
+    int[] faceVertexIndices = [0, 1, 2, 3]
+    uniform token orientation = &quot;rightHanded&quot;
+    uniform token subdivisionScheme = &quot;none&quot;
+    float3[] extent = [(-2, -2, 0), (2, 2, 0)]
+}</code></pre>
+<table><thead><tr><th><span class="lang-zh">屬性</span><span class="lang-en">屬性</span></th><th><span class="lang-zh">說明</span><span class="lang-en">說明</span></th></tr></thead><tbody><tr><td><span class="lang-zh"><code>points</code></span><span class="lang-en"><code>points</code></span></td><td><span class="lang-zh">所有頂點座標（局部空間）</span><span class="lang-en">所有頂點座標（局部空間）</span></td></tr><tr><td><span class="lang-zh"><code>faceVertexCounts</code></span><span class="lang-en"><code>faceVertexCounts</code></span></td><td><span class="lang-zh">每個面用幾個頂點（例如都是三角形就是全部 <code>3</code>）</span><span class="lang-en">每個面用幾個頂點（例如都是三角形就是全部 <code>3</code>）</span></td></tr><tr><td><span class="lang-zh"><code>faceVertexIndices</code></span><span class="lang-en"><code>faceVertexIndices</code></span></td><td><span class="lang-zh">依 <code>faceVertexCounts</code> 切段，指向 <code>points</code> 的索引</span><span class="lang-en">依 <code>faceVertexCounts</code> 切段，指向 <code>points</code> 的索引</span></td></tr><tr><td><span class="lang-zh"><code>orientation</code></span><span class="lang-en"><code>orientation</code></span></td><td><span class="lang-zh"><code>rightHanded</code> 或 <code>leftHanded</code>，決定法線方向如何從繞序推算</span><span class="lang-en"><code>rightHanded</code> 或 <code>leftHanded</code>，決定法線方向如何從繞序推算</span></td></tr><tr><td><span class="lang-zh"><code>subdivisionScheme</code></span><span class="lang-en"><code>subdivisionScheme</code></span></td><td><span class="lang-zh">平面／低面數幾何常設 <code>&quot;none&quot;</code>（不細分）</span><span class="lang-en">平面／低面數幾何常設 <code>&quot;none&quot;</code>（不細分）</span></td></tr><tr><td><span class="lang-zh"><code>extent</code></span><span class="lang-en"><code>extent</code></span></td><td><span class="lang-zh">局部空間的邊界框，<code>[min, max]</code> 兩點</span><span class="lang-en">局部空間的邊界框，<code>[min, max]</code> 兩點</span></td></tr></tbody></table>
+<p><span class="lang-zh"><strong>拓樸規則（容易出錯的地方）：</strong></span><span class="lang-en"><strong>拓樸規則（容易出錯的地方）：</strong></span></p>
+<ul><li><span class="lang-zh"><code>sum(faceVertexCounts)</code> 必須等於 <code>len(faceVertexIndices)</code>。</span><span class="lang-en"><code>sum(faceVertexCounts)</code> 必須等於 <code>len(faceVertexIndices)</code>。</span></li><li><span class="lang-zh"><code>faceVertexIndices</code> 裡的每個數字都必須是合法的 <code>points</code> 索引（<code>0</code> 到 <code>len(points) - 1</code>）。</span><span class="lang-en"><code>faceVertexIndices</code> 裡的每個數字都必須是合法的 <code>points</code> 索引（<code>0</code> 到 <code>len(points) - 1</code>）。</span></li><li><span class="lang-zh">繞序（winding order）配合 <code>orientation</code> 決定法線朝向：<code>rightHanded</code> 時，逆時針（從法線指向的那一側看）繞序代表法線朝外。</span><span class="lang-en">繞序（winding order）配合 <code>orientation</code> 決定法線朝向：<code>rightHanded</code> 時，逆時針（從法線指向的那一側看）繞序代表法線朝外。</span></li><li><span class="lang-zh">三角形化的實心體（例如本專案樓板 Mesh）需要頂面、底面各自的三角形，加上側面的成對三角形把頂面與底面邊緣封起來，才會是封閉體。</span><span class="lang-en">三角形化的實心體（例如本專案樓板 Mesh）需要頂面、底面各自的三角形，加上側面的成對三角形把頂面與底面邊緣封起來，才會是封閉體。</span></li></ul>
+<div class="callout callout-open"><h3><span class="lang-zh">提示：</span><span class="lang-en">Tip: </span></h3><p><span class="lang-zh">本專案的 <code>slab_converter.py</code> 會先把樓板多邊形用 ear-clipping 三角化，再各自產生「頂面」「底面（反向繞序）」「側面」三組三角形，拼出一個封閉的實心 Mesh。閱讀真實輸出時，先看 <code>points</code> 數量是否是 2D 邊界點數的兩倍（頂＋底），會比較快抓到結構。</span><span class="lang-en">本專案的 <code>slab_converter.py</code> 會先把樓板多邊形用 ear-clipping 三角化，再各自產生「頂面」「底面（反向繞序）」「側面」三組三角形，拼出一個封閉的實心 Mesh。閱讀真實輸出時，先看 <code>points</code> 數量是否是 2D 邊界點數的兩倍（頂＋底），會比較快抓到結構。</span></p></div>
+</article>
+</section>
+<section id="usda-11">
+<h2><span class="lang-zh">11. Primvar 與 displayColor</span><span class="lang-en">11. Primvars and displayColor</span></h2>
+<article>
+<p><span class="lang-zh"><strong>Primvar</strong>（primitive variable）是「附掛在幾何上、可依插值規則變化」的資料，最常見的是視覺化用的 <code>displayColor</code>：</span><span class="lang-en"><strong>Primvar</strong>（primitive variable）是「附掛在幾何上、可依插值規則變化」的資料，最常見的是視覺化用的 <code>displayColor</code>：</span></p>
+<pre><code class="language-usda">def Cube &quot;Geometry&quot;
+{
+    double size = 1
+    color3f[] primvars:displayColor = [(0.6, 0.6, 0.65)] (
+        interpolation = &quot;constant&quot;
+    )
+}</code></pre>
+<p><span class="lang-zh"><code>interpolation</code> 決定陣列裡的值要怎麼對應到幾何：</span><span class="lang-en"><code>interpolation</code> 決定陣列裡的值要怎麼對應到幾何：</span></p>
+<table><thead><tr><th><span class="lang-zh">值</span><span class="lang-en">值</span></th><th><span class="lang-zh">意義</span><span class="lang-en">意義</span></th></tr></thead><tbody><tr><td><span class="lang-zh"><code>constant</code></span><span class="lang-en"><code>constant</code></span></td><td><span class="lang-zh">整個 Prim 共用同一個值</span><span class="lang-en">整個 Prim 共用同一個值</span></td></tr><tr><td><span class="lang-zh"><code>uniform</code></span><span class="lang-en"><code>uniform</code></span></td><td><span class="lang-zh">每個 face 一個值</span><span class="lang-en">每個 face 一個值</span></td></tr><tr><td><span class="lang-zh"><code>varying</code></span><span class="lang-en"><code>varying</code></span></td><td><span class="lang-zh">每個頂點一個值，線性插值</span><span class="lang-en">每個頂點一個值，線性插值</span></td></tr><tr><td><span class="lang-zh"><code>vertex</code></span><span class="lang-en"><code>vertex</code></span></td><td><span class="lang-zh">每個頂點一個值，依 subdivision 規則插值</span><span class="lang-en">每個頂點一個值，依 subdivision 規則插值</span></td></tr><tr><td><span class="lang-zh"><code>faceVarying</code></span><span class="lang-en"><code>faceVarying</code></span></td><td><span class="lang-zh">每個面的每個角各自一個值</span><span class="lang-en">每個面的每個角各自一個值</span></td></tr></tbody></table>
+<div class="callout callout-open"><h3><span class="lang-zh">提示：</span><span class="lang-en">Tip: </span></h3><p><span class="lang-zh">只是想讓整顆柱子／整片樓板顯示成同一種顏色，<code>constant</code> + 單一元素陣列（如上例）最簡單也最常見。</span><span class="lang-en">只是想讓整顆柱子／整片樓板顯示成同一種顏色，<code>constant</code> + 單一元素陣列（如上例）最簡單也最常見。</span></p></div>
+</article>
+</section>
+<section id="usda-12">
+<h2><span class="lang-zh">12. Relationship vs Attribute</span><span class="lang-en">12. Relationship vs Attribute</span></h2>
+<article>
+<table><thead><tr><th><span class="lang-zh">概念</span><span class="lang-en">概念</span></th><th><span class="lang-zh">回答的問題</span><span class="lang-en">回答的問題</span></th><th><span class="lang-zh">語法關鍵字</span><span class="lang-en">語法關鍵字</span></th></tr></thead><tbody><tr><td><span class="lang-zh">Attribute</span><span class="lang-en">Attribute</span></td><td><span class="lang-zh">這個物件自己的數值是什麼？</span><span class="lang-en">這個物件自己的數值是什麼？</span></td><td><span class="lang-zh">型別關鍵字（<code>double</code>、<code>string</code>…）</span><span class="lang-en">型別關鍵字（<code>double</code>、<code>string</code>…）</span></td></tr><tr><td><span class="lang-zh">Relationship</span><span class="lang-en">Relationship</span></td><td><span class="lang-zh">這個物件跟誰有關聯？</span><span class="lang-en">這個物件跟誰有關聯？</span></td><td><span class="lang-zh"><code>rel</code></span><span class="lang-en"><code>rel</code></span></td></tr></tbody></table>
+<p><span class="lang-zh">Relationship 語法：</span><span class="lang-en">Relationship 語法：</span></p>
+<pre><code class="language-usda">def Xform &quot;Beam_01&quot;
+{
+    rel material:binding = &lt;/Building/Materials/Concrete&gt;
+    rel userProperties:restsOn = &lt;/Building/Levels/Level_01/Columns/Column_01&gt;
+}</code></pre>
+<p><span class="lang-zh">一個 Relationship 可以指向一個路徑，也可以指向一組路徑（陣列形式）：</span><span class="lang-en">一個 Relationship 可以指向一個路徑，也可以指向一組路徑（陣列形式）：</span></p>
+<pre><code class="language-usda">rel userProperties:supportedBy = [
+    &lt;/Building/Levels/Level_01/Columns/Column_01&gt;,
+    &lt;/Building/Levels/Level_01/Columns/Column_02&gt;,
+]</code></pre>
+<p><span class="lang-zh">Relationship 的目標是 <strong>Prim Path</strong>（見下一節），寫在 <code>&lt;...&gt;</code> 裡；Attribute 的值則依型別而定，通常不用角括號。</span><span class="lang-en">Relationship 的目標是 <strong>Prim Path</strong>（見下一節），寫在 <code>&lt;...&gt;</code> 裡；Attribute 的值則依型別而定，通常不用角括號。</span></p>
+</article>
+</section>
+<section id="usda-13">
+<h2><span class="lang-zh">13. String／Prim Path／Asset Path 比較</span><span class="lang-en">13. String / Path / Asset Path</span></h2>
+<article>
+<p><span class="lang-zh">USDA 裡三種常被混淆的「文字類」語法，各自用不同的括號標記：</span><span class="lang-en">USDA 裡三種常被混淆的「文字類」語法，各自用不同的括號標記：</span></p>
+<table><thead><tr><th><span class="lang-zh">語法</span><span class="lang-en">語法</span></th><th><span class="lang-zh">範例</span><span class="lang-en">範例</span></th><th><span class="lang-zh">意義</span><span class="lang-en">意義</span></th><th><span class="lang-zh">型別</span><span class="lang-en">型別</span></th></tr></thead><tbody><tr><td><span class="lang-zh"><code>&quot;...&quot;</code></span><span class="lang-en"><code>&quot;...&quot;</code></span></td><td><span class="lang-zh"><code>&quot;Column_01&quot;</code></span><span class="lang-en"><code>&quot;Column_01&quot;</code></span></td><td><span class="lang-zh">一般字串常值</span><span class="lang-en">一般字串常值</span></td><td><span class="lang-zh"><code>string</code> 或 <code>token</code> 的值</span><span class="lang-en"><code>string</code> 或 <code>token</code> 的值</span></td></tr><tr><td><span class="lang-zh"><code>&lt;...&gt;</code></span><span class="lang-en"><code>&lt;...&gt;</code></span></td><td><span class="lang-zh"><code>&lt;/Building/Columns/Column_01&gt;</code></span><span class="lang-en"><code>&lt;/Building/Columns/Column_01&gt;</code></span></td><td><span class="lang-zh"><strong>Prim Path</strong> 或 <strong>Property Path</strong></span><span class="lang-en"><strong>Prim Path</strong> 或 <strong>Property Path</strong></span></td><td><span class="lang-zh"><code>SdfPath</code>（用於 Relationship 目標、<code>inherits</code>、<code>specializes</code> 等）</span><span class="lang-en"><code>SdfPath</code>（用於 Relationship 目標、<code>inherits</code>、<code>specializes</code> 等）</span></td></tr><tr><td><span class="lang-zh"><code>@...@</code></span><span class="lang-en"><code>@...@</code></span></td><td><span class="lang-zh"><code>@./assets/ahu.usda@</code></span><span class="lang-en"><code>@./assets/ahu.usda@</code></span></td><td><span class="lang-zh"><strong>Asset Path</strong>，指向另一個檔案</span><span class="lang-en"><strong>Asset Path</strong>，指向另一個檔案</span></td><td><span class="lang-zh"><code>asset</code>（用於 <code>references</code>、<code>payload</code>、<code>subLayers</code>）</span><span class="lang-en"><code>asset</code>（用於 <code>references</code>、<code>payload</code>、<code>subLayers</code>）</span></td></tr></tbody></table>
+<div class="callout callout-rebuild"><h3><span class="lang-zh">注意：</span><span class="lang-en">Note: </span></h3><p><span class="lang-zh">三者不能互換。把檔案路徑寫成 <code>&quot;./assets/ahu.usda&quot;</code>（雙引號）而不是 <code>@./assets/ahu.usda@</code>，語法上可能仍會被當成一般字串，而不是被組合系統解讀為「要載入的資產」。</span><span class="lang-en">三者不能互換。把檔案路徑寫成 <code>&quot;./assets/ahu.usda&quot;</code>（雙引號）而不是 <code>@./assets/ahu.usda@</code>，語法上可能仍會被當成一般字串，而不是被組合系統解讀為「要載入的資產」。</span></p></div>
+</article>
+</section>
+<section id="usda-14">
+<h2><span class="lang-zh">14. Sublayer</span><span class="lang-en">14. Sublayer</span></h2>
+<article>
+<p><span class="lang-zh"><strong>Sublayer</strong> 把多個 Layer 疊進同一個 Layer stack，共享同一個命名空間，寫在 Layer metadata 的 <code>subLayers</code> 裡：</span><span class="lang-en"><strong>Sublayer</strong> 把多個 Layer 疊進同一個 Layer stack，共享同一個命名空間，寫在 Layer metadata 的 <code>subLayers</code> 裡：</span></p>
+<pre><code class="language-usda">#usda 1.0
+(
+    subLayers = [
+        @./architecture.usda@,
+        @./structure.usda@,
+        @./operations.usda@
+    ]
+)</code></pre>
+<ul><li><span class="lang-zh">陣列<strong>越前面</strong>的 Layer，意見<strong>越強</strong>（更可能勝出）。</span><span class="lang-en">陣列<strong>越前面</strong>的 Layer，意見<strong>越強</strong>（更可能勝出）。</span></li><li><span class="lang-zh">越後面的 Layer 意見較弱，只有在沒有更強覆寫時才會顯現。</span><span class="lang-en">越後面的 Layer 意見較弱，只有在沒有更強覆寫時才會顯現。</span></li><li><span class="lang-zh">適合「同一場景、不同專業或不同生命週期資料」分層維護（例如建築、結構、機電、營運各自一份檔案）。</span><span class="lang-en">適合「同一場景、不同專業或不同生命週期資料」分層維護（例如建築、結構、機電、營運各自一份檔案）。</span></li></ul>
+</article>
+</section>
+<section id="usda-15">
+<h2><span class="lang-zh">15. Reference</span><span class="lang-en">15. Reference</span></h2>
+<article>
+<p><span class="lang-zh"><strong>Reference</strong> 把外部資產（或另一個 Prim）引入目前的命名空間，寫在 Prim metadata 裡：</span><span class="lang-en"><strong>Reference</strong> 把外部資產（或另一個 Prim）引入目前的命名空間，寫在 Prim metadata 裡：</span></p>
+<pre><code class="language-usda">def Xform &quot;AHU_01&quot; (
+    prepend references = @./assets/ahu.usda@
+)
+{
+}</code></pre>
+<p><span class="lang-zh">也可以引用某個檔案裡的特定 Prim，而不是整個 defaultPrim：</span><span class="lang-en">也可以引用某個檔案裡的特定 Prim，而不是整個 defaultPrim：</span></p>
+<pre><code class="language-usda">def Xform &quot;AHU_01&quot; (
+    prepend references = @./assets/library.usda@&lt;/Equipment/AHU_Standard&gt;
+)
+{
+}</code></pre>
+<p><span class="lang-zh">Reference 通常會<strong>立即合成</strong>，適合「單一真相來源」的可重用資產（設備、家具、標準構件）。</span><span class="lang-en">Reference 通常會<strong>立即合成</strong>，適合「單一真相來源」的可重用資產（設備、家具、標準構件）。</span></p>
+<div class="callout callout-rebuild"><h3><span class="lang-zh">注意：</span><span class="lang-en">Note: </span></h3><p><span class="lang-zh">本專案 <code>convert2usd</code> 目前<strong>尚未</strong>產生任何 <code>references</code>；柱／梁／樓板皆以獨立幾何直接寫入 USDA。以上為學習 USDA 語法用的示範，不代表目前轉換工具的實際輸出。</span><span class="lang-en">本專案 <code>convert2usd</code> 目前<strong>尚未</strong>產生任何 <code>references</code>；柱／梁／樓板皆以獨立幾何直接寫入 USDA。以上為學習 USDA 語法用的示範，不代表目前轉換工具的實際輸出。</span></p></div>
+</article>
+</section>
+<section id="usda-16">
+<h2><span class="lang-zh">16. Payload</span><span class="lang-en">16. Payload</span></h2>
+<article>
+<p><span class="lang-zh"><strong>Payload</strong> 語法與 Reference 幾乎一樣，差別在關鍵字與<strong>是否延遲載入</strong>：</span><span class="lang-en"><strong>Payload</strong> 語法與 Reference 幾乎一樣，差別在關鍵字與<strong>是否延遲載入</strong>：</span></p>
+<pre><code class="language-usda">def Xform &quot;ProductionLine_A&quot; (
+    prepend payload = @./assets/robot_line.usda@
+)
+{
+}</code></pre>
+<ul><li><span class="lang-zh">Payload 內容預設<strong>可以不載入</strong>，開啟 Stage 時只看到掛好的 Prim 位置，內部細節要另外 <code>Load()</code>。</span><span class="lang-en">Payload 內容預設<strong>可以不載入</strong>，開啟 Stage 時只看到掛好的 Prim 位置，內部細節要另外 <code>Load()</code>。</span></li><li><span class="lang-zh">適合大型、非必要立即載入的內容（整條產線、重型資產）。</span><span class="lang-en">適合大型、非必要立即載入的內容（整條產線、重型資產）。</span></li><li><span class="lang-zh">在 Python 中用 <code>stage.Load(path)</code> / <code>stage.Unload(path)</code> 控制。</span><span class="lang-en">在 Python 中用 <code>stage.Load(path)</code> / <code>stage.Unload(path)</code> 控制。</span></li></ul>
+<div class="callout callout-rebuild"><h3><span class="lang-zh">注意：</span><span class="lang-en">Note: </span></h3><p><span class="lang-zh">同 Reference，目前 <code>convert2usd</code> <strong>沒有</strong>產生任何 <code>payload</code>；此處純粹作為 USDA 語法教學。</span><span class="lang-en">同 Reference，目前 <code>convert2usd</code> <strong>沒有</strong>產生任何 <code>payload</code>；此處純粹作為 USDA 語法教學。</span></p></div>
+</article>
+</section>
+<section id="usda-17">
+<h2><span class="lang-zh">17. Inherit 與 Specialize（進階，概念性介紹）</span><span class="lang-en">17. Inherit 與 Specialize（進階，概念性介紹）</span></h2>
+<article>
+<p><span class="lang-zh">這兩者都是「共享一份基礎定義，再各自加東西」的組合機制，比 Reference 更偏向「同資料庫內的模板」，屬於進階主題，這裡只建立概念。</span><span class="lang-en">這兩者都是「共享一份基礎定義，再各自加東西」的組合機制，比 Reference 更偏向「同資料庫內的模板」，屬於進階主題，這裡只建立概念。</span></p>
+<p><span class="lang-zh"><strong>&lt;code&gt;class&lt;/code&gt; + &lt;code&gt;inherits&lt;/code&gt;：</strong></span><span class="lang-en"><strong>&lt;code&gt;class&lt;/code&gt; + &lt;code&gt;inherits&lt;/code&gt;：</strong></span></p>
+<pre><code class="language-usda">class &quot;ColumnBase&quot;
+{
+    custom string userProperties:revitCategory = &quot;StructuralColumn&quot;
+    double3 xformOp:translate = (0, 0, 0)
+    uniform token[] xformOpOrder = [&quot;xformOp:translate&quot;]
+}
+
+def Xform &quot;Column_01&quot; (
+    inherits = &lt;/ColumnBase&gt;
+)
+{
+}</code></pre>
+<p><span class="lang-zh"><code>Column_01</code> 會繼承 <code>ColumnBase</code> 目前和<strong>未來</strong>新增的屬性（<code>inherits</code> 是活的連結，改基礎類別會影響所有繼承者）。</span><span class="lang-en"><code>Column_01</code> 會繼承 <code>ColumnBase</code> 目前和<strong>未來</strong>新增的屬性（<code>inherits</code> 是活的連結，改基礎類別會影響所有繼承者）。</span></p>
+<p><span class="lang-zh"><strong>&lt;code&gt;specializes&lt;/code&gt;：</strong></span><span class="lang-en"><strong>&lt;code&gt;specializes&lt;/code&gt;：</strong></span></p>
+<pre><code class="language-usda">def Xform &quot;Column_01_Special&quot; (
+    specializes = &lt;/ColumnBase&gt;
+)
+{
+    custom double userProperties:widthCm = 80
+}</code></pre>
+<p><span class="lang-zh"><code>specializes</code> 語意上接近「這是基礎類型的一個特化版本」，強度規則與 <code>inherits</code> 不同（<code>specializes</code> 通常更弱，容易被其他更強的 Composition arc 覆寫）。實務上先記住：<code>inherits</code>／<code>specializes</code> 都是「共享並隨基礎變動」的機制，跟 Reference「引入一份獨立資產」的語意不同即可，強度細節留給之後深入 Composition 時再學。</span><span class="lang-en"><code>specializes</code> 語意上接近「這是基礎類型的一個特化版本」，強度規則與 <code>inherits</code> 不同（<code>specializes</code> 通常更弱，容易被其他更強的 Composition arc 覆寫）。實務上先記住：<code>inherits</code>／<code>specializes</code> 都是「共享並隨基礎變動」的機制，跟 Reference「引入一份獨立資產」的語意不同即可，強度細節留給之後深入 Composition 時再學。</span></p>
+</article>
+</section>
+<section id="usda-18">
+<h2><span class="lang-zh">18. Variant Set</span><span class="lang-en">18. Variant Set</span></h2>
+<article>
+<p><span class="lang-zh"><strong>Variant Set</strong> 儲存一組互斥方案，用 <code>variantSet</code> 區塊定義內容，用 <code>variants</code> metadata 選擇目前生效的方案：</span><span class="lang-en"><strong>Variant Set</strong> 儲存一組互斥方案，用 <code>variantSet</code> 區塊定義內容，用 <code>variants</code> metadata 選擇目前生效的方案：</span></p>
+<pre><code class="language-usda">def Xform &quot;AHU_01&quot; (
+    variants = {
+        string capacity = &quot;standard&quot;
+    }
+    prepend variantSets = &quot;capacity&quot;
+)
+{
+    variantSet &quot;capacity&quot; = {
+        &quot;standard&quot; {
+            custom double userProperties:airFlow = 8500
+        }
+        &quot;high&quot; {
+            custom double userProperties:airFlow = 12000
+        }
+    }
+}</code></pre>
+<ul><li><span class="lang-zh"><code>prepend variantSets = &quot;capacity&quot;</code> 宣告這個 Prim 有一個名叫 <code>capacity</code> 的 Variant Set。</span><span class="lang-en"><code>prepend variantSets = &quot;capacity&quot;</code> 宣告這個 Prim 有一個名叫 <code>capacity</code> 的 Variant Set。</span></li><li><span class="lang-zh"><code>variantSet &quot;capacity&quot; = { &quot;標籤&quot; { ... } ... }</code> 定義每個選項底下要疊加什麼內容。</span><span class="lang-en"><code>variantSet &quot;capacity&quot; = { &quot;標籤&quot; { ... } ... }</code> 定義每個選項底下要疊加什麼內容。</span></li><li><span class="lang-zh"><code>variants = { string capacity = &quot;standard&quot; }</code> 是目前選中的方案。</span><span class="lang-en"><code>variants = { string capacity = &quot;standard&quot; }</code> 是目前選中的方案。</span></li></ul>
+<p><span class="lang-zh"><strong>BIM 情境範例：</strong> 柱子斷面規格選項（例如標準／加強斷面）：</span><span class="lang-en"><strong>BIM 情境範例：</strong> 柱子斷面規格選項（例如標準／加強斷面）：</span></p>
+<pre><code class="language-usda">def Xform &quot;Column_02&quot; (
+    variants = {
+        string section = &quot;standard&quot;
+    }
+    prepend variantSets = &quot;section&quot;
+)
+{
+    double3 xformOp:translate = (5, 0, 1.5)
+    uniform token[] xformOpOrder = [&quot;xformOp:translate&quot;]
+
+    variantSet &quot;section&quot; = {
+        &quot;standard&quot; {
+            def Cube &quot;Geometry&quot;
+            {
+                double size = 1
+                float3 xformOp:scale = (0.6, 0.6, 3.0)
+                uniform token[] xformOpOrder = [&quot;xformOp:scale&quot;]
+            }
+        }
+        &quot;reinforced&quot; {
+            def Cube &quot;Geometry&quot;
+            {
+                double size = 1
+                float3 xformOp:scale = (0.8, 0.8, 3.0)
+                uniform token[] xformOpOrder = [&quot;xformOp:scale&quot;]
+            }
+        }
+    }
+}</code></pre>
+<div class="callout callout-open"><h3><span class="lang-zh">提示：</span><span class="lang-en">Tip: </span></h3><p><span class="lang-zh">Variant Set 一次只能選一個方案，且可以同時替換屬性、幾何、甚至整個子階層——很適合表達「同一個柱位，兩種斷面設計互斥選一」這類 BIM 設計選項。</span><span class="lang-en">Variant Set 一次只能選一個方案，且可以同時替換屬性、幾何、甚至整個子階層——很適合表達「同一個柱位，兩種斷面設計互斥選一」這類 BIM 設計選項。</span></p></div>
+</article>
+</section>
+<section id="usda-19">
+<h2><span class="lang-zh">19. Time Samples</span><span class="lang-en">19. Time Samples</span></h2>
+<article>
+<p><span class="lang-zh">Attribute 除了單一預設值，也可以有<strong>隨時間變化</strong>的一系列數值，用 <code>.timeSamples</code> 語法：</span><span class="lang-en">Attribute 除了單一預設值，也可以有<strong>隨時間變化</strong>的一系列數值，用 <code>.timeSamples</code> 語法：</span></p>
+<pre><code class="language-usda">def Xform &quot;Sensor_01&quot;
+{
+    custom double userProperties:temperature.timeSamples = {
+        0: 20.5,
+        24: 21.0,
+        48: 23.5,
+    }
+}</code></pre>
+<ul><li><span class="lang-zh">左邊的整數是 time code（配合 Layer metadata 的 <code>timeCodesPerSecond</code> 換算成秒）。</span><span class="lang-en">左邊的整數是 time code（配合 Layer metadata 的 <code>timeCodesPerSecond</code> 換算成秒）。</span></li><li><span class="lang-zh">右邊是該時間點的值。</span><span class="lang-en">右邊是該時間點的值。</span></li><li><span class="lang-zh">沒有精確落在取樣點上的時間，會依插值規則（通常線性）計算。</span><span class="lang-en">沒有精確落在取樣點上的時間，會依插值規則（通常線性）計算。</span></li></ul>
+<div class="callout callout-open"><h3><span class="lang-zh">提示：</span><span class="lang-en">Tip: </span></h3><p><span class="lang-zh">這對數位孿生特別實用：同一個 <code>temperature</code> 或 <code>installationStatus</code> 屬性可以重播歷史狀態，而不必為每個時間點另外建立 Prim。</span><span class="lang-en">這對數位孿生特別實用：同一個 <code>temperature</code> 或 <code>installationStatus</code> 屬性可以重播歷史狀態，而不必為每個時間點另外建立 Prim。</span></p></div>
+</article>
+</section>
+<section id="usda-20">
+<h2><span class="lang-zh">20. List Editing（prepend／append／delete／reorder／explicit）</span><span class="lang-en">20. List Editing（prepend／append／delete／reorder／explicit）</span></h2>
+<article>
+<p><span class="lang-zh"><code>references</code>、<code>payload</code>、<code>variantSets</code>、<code>apiSchemas</code>、<code>subLayers</code> 這類「清單型」欄位，在 USD 裡是用 <strong>ListOp（list-editing operation）</strong> 合成的，<strong>不是</strong>單純把值插進這一層的陣列。</span><span class="lang-en"><code>references</code>、<code>payload</code>、<code>variantSets</code>、<code>apiSchemas</code>、<code>subLayers</code> 這類「清單型」欄位，在 USD 裡是用 <strong>ListOp（list-editing operation）</strong> 合成的，<strong>不是</strong>單純把值插進這一層的陣列。</span></p>
+<pre><code class="language-usda">def Xform &quot;Foo&quot; (
+    prepend apiSchemas = [&quot;CollectionAPI&quot;]
+    prepend references = @./a.usda@
+    append references = @./b.usda@
+    delete references = @./old.usda@
+    reorder references = [@./b.usda@, @./a.usda@]
+)
+{
+}</code></pre>
+<table><thead><tr><th><span class="lang-zh">操作</span><span class="lang-en">操作</span></th><th><span class="lang-zh">意義</span><span class="lang-en">意義</span></th></tr></thead><tbody><tr><td><span class="lang-zh"><code>prepend</code></span><span class="lang-en"><code>prepend</code></span></td><td><span class="lang-zh">把值加到<strong>合成後清單的最前面</strong>（相對於更弱層的既有值）</span><span class="lang-en">把值加到<strong>合成後清單的最前面</strong>（相對於更弱層的既有值）</span></td></tr><tr><td><span class="lang-zh"><code>append</code></span><span class="lang-en"><code>append</code></span></td><td><span class="lang-zh">把值加到<strong>合成後清單的最後面</strong></span><span class="lang-en">把值加到<strong>合成後清單的最後面</strong></span></td></tr><tr><td><span class="lang-zh"><code>delete</code></span><span class="lang-en"><code>delete</code></span></td><td><span class="lang-zh">從合成後的清單中移除指定值</span><span class="lang-en">從合成後的清單中移除指定值</span></td></tr><tr><td><span class="lang-zh"><code>reorder</code></span><span class="lang-en"><code>reorder</code></span></td><td><span class="lang-zh">重新排列合成後清單裡既有的項目順序</span><span class="lang-en">重新排列合成後清單裡既有的項目順序</span></td></tr><tr><td><span class="lang-zh">直接 <code>=</code>（explicit）</span><span class="lang-en">直接 <code>=</code>（explicit）</span></td><td><span class="lang-zh"><strong>整份取代</strong>，之後不再與更弱層的清單合成</span><span class="lang-en"><strong>整份取代</strong>，之後不再與更弱層的清單合成</span></td></tr></tbody></table>
+<div class="callout callout-rebuild"><h3><span class="lang-zh">警告：</span><span class="lang-en">Warning: </span></h3><p><span class="lang-zh"><code>prepend</code>／<code>append</code> 是對「跨所有 Layer 合成後的清單」做加減，不是「把值塞進這個檔案自己的陣列」這麼簡單。同一欄位可以在不同強度的 Layer 分別 <code>prepend</code>／<code>append</code>／<code>delete</code>，最終結果由 Composition 規則決定順序，不能只看單一檔案裡寫的那幾行就以為是最終清單。若某一層用了 explicit <code>=</code>，會直接蓋掉所有更弱層對同一欄位的清單編輯操作。</span><span class="lang-en"><code>prepend</code>／<code>append</code> 是對「跨所有 Layer 合成後的清單」做加減，不是「把值塞進這個檔案自己的陣列」這麼簡單。同一欄位可以在不同強度的 Layer 分別 <code>prepend</code>／<code>append</code>／<code>delete</code>，最終結果由 Composition 規則決定順序，不能只看單一檔案裡寫的那幾行就以為是最終清單。若某一層用了 explicit <code>=</code>，會直接蓋掉所有更弱層對同一欄位的清單編輯操作。</span></p></div>
+</article>
+</section>
+<section id="usda-21">
+<h2><span class="lang-zh">21. BIM 自訂 Attribute</span><span class="lang-en">21. BIM custom attributes</span></h2>
+<article>
+<p><span class="lang-zh">OpenUSD 本身不知道什麼是「梁」「柱」「Revit Category」——這些都要靠<strong>自訂 Attribute</strong>（<code>custom</code>）表達。常見的教學型命名慣例，會用一個前綴當作命名空間：</span><span class="lang-en">OpenUSD 本身不知道什麼是「梁」「柱」「Revit Category」——這些都要靠<strong>自訂 Attribute</strong>（<code>custom</code>）表達。常見的教學型命名慣例，會用一個前綴當作命名空間：</span></p>
+<pre><code class="language-usda">custom string bim:category = &quot;Structural Columns&quot;
+custom string bim:family = &quot;Rectangular Concrete Column&quot;
+custom string bim:type = &quot;600x600&quot;
+custom string bim:level = &quot;1F&quot;
+custom string bim:elementId = &quot;12345&quot;
+custom string revit:category = &quot;StructuralColumn&quot;
+custom int64 revit:elementId = 123456
+custom string source:file = &quot;1F_building-columns.json&quot;
+custom string source:system = &quot;CadToBuilding&quot;</code></pre>
+<p><span class="lang-zh">以上 <code>bim:</code>／<code>revit:</code>／<code>source:</code> 只是<strong>示範命名慣例</strong>，適合小型 PoC 與教學筆記。OpenUSD 不會特別檢查或理解這些前綴，也不會自動具備完整 BIM 語意。</span><span class="lang-en">以上 <code>bim:</code>／<code>revit:</code>／<code>source:</code> 只是<strong>示範命名慣例</strong>，適合小型 PoC 與教學筆記。OpenUSD 不會特別檢查或理解這些前綴，也不會自動具備完整 BIM 語意。</span></p>
+<h3><span class="lang-zh">本專案實際使用的命名空間：`userProperties:`</span><span class="lang-en">本專案實際使用的命名空間：`userProperties:`</span></h3>
+<p><span class="lang-zh"><code>convert2usd</code> 實際輸出使用的是 <code>userProperties:</code> 前綴，這是 USD 社群慣用、給「非正式 Schema 自訂屬性」的命名空間。以柱子轉換為例（節錄自 <code>column_usd/converter.py</code> 實際寫入的屬性）：</span><span class="lang-en"><code>convert2usd</code> 實際輸出使用的是 <code>userProperties:</code> 前綴，這是 USD 社群慣用、給「非正式 Schema 自訂屬性」的命名空間。以柱子轉換為例（節錄自 <code>column_usd/converter.py</code> 實際寫入的屬性）：</span></p>
+<pre><code class="language-usda">custom string userProperties:sourceId = &quot;COLUMN-0001&quot;
+custom string userProperties:columnMark = &quot;C26&quot;
+custom string userProperties:sourceHandle = &quot;544AD&quot;
+custom string userProperties:sourceLayer = &quot;COLUMN4&quot;
+custom string userProperties:sourceEntityType = &quot;Polyline2d&quot;
+custom string userProperties:baseLevel = &quot;1F&quot;
+custom string userProperties:topLevel = &quot;2F&quot;
+custom string userProperties:revitCategory = &quot;StructuralColumn&quot;
+custom string userProperties:comments = &quot;C26(120x100)&quot;
+custom string userProperties:sourceUnit = &quot;cm&quot;
+custom double userProperties:widthCm = 120
+custom double userProperties:depthCm = 100
+custom double userProperties:baseOffsetCm = 0
+custom double userProperties:topOffsetCm = 0
+custom double userProperties:bottomZCm = 30
+custom double userProperties:topZCm = 390
+custom double userProperties:effectiveHeightCm = 360
+custom string userProperties:heightSource = &quot;nextFloor&quot;
+custom double userProperties:rotationDegree = 0</code></pre>
+<p><span class="lang-zh">觀察重點：</span><span class="lang-en">觀察重點：</span></p>
+<ul><li><span class="lang-zh">幾何用的長度（<code>xformOp:translate</code>、<code>xformOp:scale</code>）一律是<strong>公尺</strong>；而 <code>*Cm</code> 結尾的自訂屬性（<code>widthCm</code>、<code>bottomZCm</code>……）刻意保留<strong>來源的公分數值</strong>，方便回頭核對來源資料，兩者並存不衝突。</span><span class="lang-en">幾何用的長度（<code>xformOp:translate</code>、<code>xformOp:scale</code>）一律是<strong>公尺</strong>；而 <code>*Cm</code> 結尾的自訂屬性（<code>widthCm</code>、<code>bottomZCm</code>……）刻意保留<strong>來源的公分數值</strong>，方便回頭核對來源資料，兩者並存不衝突。</span></li><li><span class="lang-zh"><code>sourceId</code>、<code>sourceHandle</code>、<code>sourceLayer</code> 之類屬性，讓每個 Prim 都能追溯回原始 CAD／Revit 資料，這對除錯與資料稽核很重要。</span><span class="lang-en"><code>sourceId</code>、<code>sourceHandle</code>、<code>sourceLayer</code> 之類屬性，讓每個 Prim 都能追溯回原始 CAD／Revit 資料，這對除錯與資料稽核很重要。</span></li></ul>
+<div class="callout callout-rebuild"><h3><span class="lang-zh">警告：</span><span class="lang-en">Warning: </span></h3><p><span class="lang-zh">自訂 Attribute（<code>custom</code>）不等於正式 <strong>Schema</strong>。OpenUSD 核心、通用檢視器（例如泛用的 Hydra viewport）看到 <code>userProperties:revitCategory = &quot;StructuralColumn&quot;</code> 時，只會把它當成一個普通的字串屬性——它<strong>不會</strong>自動觸發任何「這是結構柱」的邏輯、碰撞設定或渲染規則。要讓工具真正「理解」BIM 語意，得靠正式的 Typed Schema／API Schema（例如 <code>UsdPhysics.CollisionAPI</code>），或是消費端程式自己讀 <code>userProperties:*</code> 並據此做事。目前 <code>convert2usd</code> 停留在「寫入可稽核的自訂屬性」階段，尚未綁定任何正式 Schema。</span><span class="lang-en">自訂 Attribute（<code>custom</code>）不等於正式 <strong>Schema</strong>。OpenUSD 核心、通用檢視器（例如泛用的 Hydra viewport）看到 <code>userProperties:revitCategory = &quot;StructuralColumn&quot;</code> 時，只會把它當成一個普通的字串屬性——它<strong>不會</strong>自動觸發任何「這是結構柱」的邏輯、碰撞設定或渲染規則。要讓工具真正「理解」BIM 語意，得靠正式的 Typed Schema／API Schema（例如 <code>UsdPhysics.CollisionAPI</code>），或是消費端程式自己讀 <code>userProperties:*</code> 並據此做事。目前 <code>convert2usd</code> 停留在「寫入可稽核的自訂屬性」階段，尚未綁定任何正式 Schema。</span></p></div>
+</article>
+</section>
+<section id="usda-22">
+<h2><span class="lang-zh">22. 完整 BIM USDA 範例</span><span class="lang-en">22. Full BIM USDA example</span></h2>
+<article>
+<p><span class="lang-zh">下面把前面各節串成一個完整、語法正確的 BIM 場景，包含 <code>Building</code>／<code>Level_01</code>／柱／梁／材質／變換／Relationship／自訂屬性／<code>displayColor</code>。</span><span class="lang-en">下面把前面各節串成一個完整、語法正確的 BIM 場景，包含 <code>Building</code>／<code>Level_01</code>／柱／梁／材質／變換／Relationship／自訂屬性／<code>displayColor</code>。</span></p>
+<div class="callout callout-rebuild"><h3><span class="lang-zh">注意：</span><span class="lang-en">Note: </span></h3><p><span class="lang-zh">材質綁定（<code>Material</code>／<code>rel material:binding</code>）目前是<strong>教學範例</strong>，用來示範 USDA 語法；本專案 <code>convert2usd</code> 目前尚未實際產生材質或 Relationship。實際輸出請以第 21 節列出的柱子片段為準。</span><span class="lang-en">材質綁定（<code>Material</code>／<code>rel material:binding</code>）目前是<strong>教學範例</strong>，用來示範 USDA 語法；本專案 <code>convert2usd</code> 目前尚未實際產生材質或 Relationship。實際輸出請以第 21 節列出的柱子片段為準。</span></p></div>
+<pre><code class="language-usda">#usda 1.0
+(
+    defaultPrim = &quot;Building&quot;
+    metersPerUnit = 1
+    upAxis = &quot;Z&quot;
+)
+
+def Xform &quot;Building&quot;
+{
+    def Scope &quot;Materials&quot;
+    {
+        def Material &quot;Concrete&quot;
+        {
+            color3f inputs:diffuseColor = (0.7, 0.7, 0.7)
+        }
+    }
+
+    def Scope &quot;Levels&quot;
+    {
+        def Xform &quot;Level_01&quot;
+        {
+            custom string userProperties:levelName = &quot;1F&quot;
+
+            def Scope &quot;Columns&quot;
+            {
+                def Xform &quot;Column_01&quot;
+                {
+                    custom string userProperties:sourceId = &quot;COLUMN-0001&quot;
+                    custom string userProperties:revitCategory = &quot;StructuralColumn&quot;
+                    custom double userProperties:widthCm = 60
+                    custom double userProperties:depthCm = 60
+                    custom double userProperties:bottomZCm = 0
+                    custom double userProperties:topZCm = 300
+                    rel material:binding = &lt;/Building/Materials/Concrete&gt;
+                    double3 xformOp:translate = (0, 0, 1.5)
+                    uniform token[] xformOpOrder = [&quot;xformOp:translate&quot;]
+
+                    def Cube &quot;Geometry&quot;
+                    {
+                        double size = 1
+                        color3f[] primvars:displayColor = [(0.6, 0.6, 0.65)] (
+                            interpolation = &quot;constant&quot;
+                        )
+                        float3 xformOp:scale = (0.6, 0.6, 3.0)
+                        uniform token[] xformOpOrder = [&quot;xformOp:scale&quot;]
+                    }
+                }
+            }
+
+            def Scope &quot;Beams&quot;
+            {
+                def Xform &quot;Beam_01&quot;
+                {
+                    custom string userProperties:sourceId = &quot;BEAM-0001&quot;
+                    custom string userProperties:revitCategory = &quot;StructuralFraming&quot;
+                    custom double userProperties:widthCm = 30
+                    custom double userProperties:depthCm = 50
+                    rel material:binding = &lt;/Building/Materials/Concrete&gt;
+                    rel userProperties:restsOn = &lt;/Building/Levels/Level_01/Columns/Column_01&gt;
+                    double3 xformOp:translate = (3, 0, 3.25)
+                    float xformOp:rotateZ = 0
+                    uniform token[] xformOpOrder = [&quot;xformOp:translate&quot;, &quot;xformOp:rotateZ&quot;]
+
+                    def Cube &quot;Geometry&quot;
+                    {
+                        double size = 1
+                        color3f[] primvars:displayColor = [(0.6, 0.6, 0.65)] (
+                            interpolation = &quot;constant&quot;
+                        )
+                        float3 xformOp:scale = (3.0, 0.3, 0.5)
+                        uniform token[] xformOpOrder = [&quot;xformOp:scale&quot;]
+                    }
+                }
+            }
+        }
+    }
+}</code></pre>
+<p><span class="lang-zh"><strong>場景樹：</strong></span><span class="lang-en"><strong>場景樹：</strong></span></p>
+<pre><code class="language-text">/Building
+/Building/Materials
+/Building/Materials/Concrete
+/Building/Levels
+/Building/Levels/Level_01
+/Building/Levels/Level_01/Columns
+/Building/Levels/Level_01/Columns/Column_01
+/Building/Levels/Level_01/Columns/Column_01/Geometry
+/Building/Levels/Level_01/Beams
+/Building/Levels/Level_01/Beams/Beam_01
+/Building/Levels/Level_01/Beams/Beam_01/Geometry</code></pre>
+<p><span class="lang-zh"><strong>逐段說明：</strong></span><span class="lang-en"><strong>逐段說明：</strong></span></p>
+<table><thead><tr><th><span class="lang-zh">區塊</span><span class="lang-en">區塊</span></th><th><span class="lang-zh">說明</span><span class="lang-en">說明</span></th></tr></thead><tbody><tr><td><span class="lang-zh">Layer metadata</span><span class="lang-en">Layer metadata</span></td><td><span class="lang-zh"><code>defaultPrim = &quot;Building&quot;</code>、公尺單位、Z-up</span><span class="lang-en"><code>defaultPrim = &quot;Building&quot;</code>、公尺單位、Z-up</span></td></tr><tr><td><span class="lang-zh"><code>Materials/Concrete</code></span><span class="lang-en"><code>Materials/Concrete</code></span></td><td><span class="lang-zh">一個最簡化的 <code>Material</code>，供柱、梁綁定</span><span class="lang-en">一個最簡化的 <code>Material</code>，供柱、梁綁定</span></td></tr><tr><td><span class="lang-zh"><code>Levels/Level_01</code></span><span class="lang-en"><code>Levels/Level_01</code></span></td><td><span class="lang-zh">樓層群組，自訂屬性記錄樓層名稱</span><span class="lang-en">樓層群組，自訂屬性記錄樓層名稱</span></td></tr><tr><td><span class="lang-zh"><code>Columns/Column_01</code></span><span class="lang-en"><code>Columns/Column_01</code></span></td><td><span class="lang-zh"><code>Xform</code> 承載變換與自訂屬性；子 <code>Cube</code> 承載幾何（<code>size=1</code> + <code>scale</code>，見第 9 節）</span><span class="lang-en"><code>Xform</code> 承載變換與自訂屬性；子 <code>Cube</code> 承載幾何（<code>size=1</code> + <code>scale</code>，見第 9 節）</span></td></tr><tr><td><span class="lang-zh"><code>Column_01</code> 的 <code>translate.z = 1.5</code></span><span class="lang-en"><code>Column_01</code> 的 <code>translate.z = 1.5</code></span></td><td><span class="lang-zh">依第 9 節公式，讓 3 公尺高柱子底部落在 <code>Z = 0</code></span><span class="lang-en">依第 9 節公式，讓 3 公尺高柱子底部落在 <code>Z = 0</code></span></td></tr><tr><td><span class="lang-zh"><code>Beams/Beam_01</code></span><span class="lang-en"><code>Beams/Beam_01</code></span></td><td><span class="lang-zh">同樣 <code>Xform</code> + 子 <code>Cube</code> 結構；<code>rotateZ</code> 預留旋轉需求；<code>rel userProperties:restsOn</code> 示範 Relationship 指回柱子</span><span class="lang-en">同樣 <code>Xform</code> + 子 <code>Cube</code> 結構；<code>rotateZ</code> 預留旋轉需求；<code>rel userProperties:restsOn</code> 示範 Relationship 指回柱子</span></td></tr><tr><td><span class="lang-zh"><code>rel material:binding</code></span><span class="lang-en"><code>rel material:binding</code></span></td><td><span class="lang-zh">柱、梁都綁同一個 <code>Concrete</code> 材質（Relationship，不是 Attribute）</span><span class="lang-en">柱、梁都綁同一個 <code>Concrete</code> 材質（Relationship，不是 Attribute）</span></td></tr><tr><td><span class="lang-zh"><code>primvars:displayColor</code></span><span class="lang-en"><code>primvars:displayColor</code></span></td><td><span class="lang-zh">每個 <code>Cube</code> 各自宣告顯示色，<code>constant</code> 插值</span><span class="lang-en">每個 <code>Cube</code> 各自宣告顯示色，<code>constant</code> 插值</span></td></tr></tbody></table>
+</article>
+</section>
+<section id="usda-23">
+<h2><span class="lang-zh">23. USDA 閱讀順序（建議 12 步）</span><span class="lang-en">23. USDA 閱讀順序（建議 12 步）</span></h2>
+<article>
+<p><span class="lang-zh">拿到一份不熟悉的 USDA 檔案時，建議依下列順序讀，而不是從頭逐行硬看：</span><span class="lang-en">拿到一份不熟悉的 USDA 檔案時，建議依下列順序讀，而不是從頭逐行硬看：</span></p>
+<ol><li><span class="lang-zh">確認第一行是 <code>#usda 1.0</code>。</span><span class="lang-en">確認第一行是 <code>#usda 1.0</code>。</span></li><li><span class="lang-zh">讀 Layer metadata 括號：<code>defaultPrim</code>、<code>metersPerUnit</code>、<code>upAxis</code>。</span><span class="lang-en">讀 Layer metadata 括號：<code>defaultPrim</code>、<code>metersPerUnit</code>、<code>upAxis</code>。</span></li><li><span class="lang-zh">檢查是否有 <code>subLayers</code>，記下疊層順序（越前面越強）。</span><span class="lang-en">檢查是否有 <code>subLayers</code>，記下疊層順序（越前面越強）。</span></li><li><span class="lang-zh">找到 <code>defaultPrim</code> 指向的根層 Prim，從那裡開始。</span><span class="lang-en">找到 <code>defaultPrim</code> 指向的根層 Prim，從那裡開始。</span></li><li><span class="lang-zh">看每個 Prim 的宣告關鍵字與型別：<code>def</code>／<code>over</code>／<code>class</code>，<code>Xform</code>／<code>Mesh</code>／<code>Cube</code>…</span><span class="lang-en">看每個 Prim 的宣告關鍵字與型別：<code>def</code>／<code>over</code>／<code>class</code>，<code>Xform</code>／<code>Mesh</code>／<code>Cube</code>…</span></li><li><span class="lang-zh">看 Prim metadata：<code>kind</code>、<code>active</code>、<code>references</code>、<code>payload</code>、<code>variantSets</code>。</span><span class="lang-en">看 Prim metadata：<code>kind</code>、<code>active</code>、<code>references</code>、<code>payload</code>、<code>variantSets</code>。</span></li><li><span class="lang-zh">看變換屬性：<code>xformOp:*</code> 有哪些，<code>xformOpOrder</code> 的實際順序。</span><span class="lang-en">看變換屬性：<code>xformOp:*</code> 有哪些，<code>xformOpOrder</code> 的實際順序。</span></li><li><span class="lang-zh">看幾何相關屬性：<code>Cube</code> 的 <code>size</code>／<code>scale</code>，或 <code>Mesh</code> 的 <code>points</code>／<code>faceVertexCounts</code>／<code>faceVertexIndices</code>。</span><span class="lang-en">看幾何相關屬性：<code>Cube</code> 的 <code>size</code>／<code>scale</code>，或 <code>Mesh</code> 的 <code>points</code>／<code>faceVertexCounts</code>／<code>faceVertexIndices</code>。</span></li><li><span class="lang-zh">看 Primvar：<code>primvars:displayColor</code> 等視覺化資料及其 <code>interpolation</code>。</span><span class="lang-en">看 Primvar：<code>primvars:displayColor</code> 等視覺化資料及其 <code>interpolation</code>。</span></li><li><span class="lang-zh">看自訂屬性：<code>custom</code> 開頭、或 <code>userProperties:*</code>／專案自訂命名空間。</span><span class="lang-en">看自訂屬性：<code>custom</code> 開頭、或 <code>userProperties:*</code>／專案自訂命名空間。</span></li><li><span class="lang-zh">看 Relationship：<code>rel</code> 開頭的欄位，指向哪些路徑。</span><span class="lang-en">看 Relationship：<code>rel</code> 開頭的欄位，指向哪些路徑。</span></li><li><span class="lang-zh">對每個子 Prim 重複步驟 5–11，直到走完整棵樹。</span><span class="lang-en">對每個子 Prim 重複步驟 5–11，直到走完整棵樹。</span></li></ol>
+</article>
+</section>
+<section id="usda-24">
+<h2><span class="lang-zh">24. 常見錯誤</span><span class="lang-en">24. Common mistakes</span></h2>
+<article>
+<ul><li><span class="lang-zh">忘記把 <code>#usda 1.0</code> 放在檔案最開頭，或前面多了空行／空白。</span><span class="lang-en">忘記把 <code>#usda 1.0</code> 放在檔案最開頭，或前面多了空行／空白。</span></li><li><span class="lang-zh"><code>defaultPrim</code> 指到不存在、或不是根層的 Prim 名稱。</span><span class="lang-en"><code>defaultPrim</code> 指到不存在、或不是根層的 Prim 名稱。</span></li><li><span class="lang-zh">只改了 <code>metersPerUnit</code>，卻沒有同步換算幾何數值本身（見第 4 節警告）。</span><span class="lang-en">只改了 <code>metersPerUnit</code>，卻沒有同步換算幾何數值本身（見第 4 節警告）。</span></li><li><span class="lang-zh"><code>Cube</code> 的 <code>scale</code> 誤填成目標尺寸的一半（例如把 <code>0.6</code> 誤寫成 <code>0.3</code>，見第 9 節）。</span><span class="lang-en"><code>Cube</code> 的 <code>scale</code> 誤填成目標尺寸的一半（例如把 <code>0.6</code> 誤寫成 <code>0.3</code>，見第 9 節）。</span></li><li><span class="lang-zh">忘記寫 <code>xformOpOrder</code>，或裡面的順序和實際要的變換順序不一致。</span><span class="lang-en">忘記寫 <code>xformOpOrder</code>，或裡面的順序和實際要的變換順序不一致。</span></li><li><span class="lang-zh"><code>Mesh</code> 的 <code>faceVertexCounts</code> 總和跟 <code>faceVertexIndices</code> 長度不一致，或索引超出 <code>points</code> 範圍。</span><span class="lang-en"><code>Mesh</code> 的 <code>faceVertexCounts</code> 總和跟 <code>faceVertexIndices</code> 長度不一致，或索引超出 <code>points</code> 範圍。</span></li><li><span class="lang-zh">大括號 <code>{}</code>、小括號 <code>()</code>、中括號 <code>[]</code> 沒有配對，通常會讓整份檔案解析失敗。</span><span class="lang-en">大括號 <code>{}</code>、小括號 <code>()</code>、中括號 <code>[]</code> 沒有配對，通常會讓整份檔案解析失敗。</span></li><li><span class="lang-zh">把 <code>prepend</code>／<code>append</code> 當成「插入這個檔案自己的陣列」，忽略了它其實是跨 Layer 的 ListOp 合成語意（見第 20 節）。</span><span class="lang-en">把 <code>prepend</code>／<code>append</code> 當成「插入這個檔案自己的陣列」，忽略了它其實是跨 Layer 的 ListOp 合成語意（見第 20 節）。</span></li><li><span class="lang-zh"><code>token</code> 與 <code>string</code> 混用不一致：枚舉值（方向、插值方式等）建議一律用 <code>token</code>。</span><span class="lang-en"><code>token</code> 與 <code>string</code> 混用不一致：枚舉值（方向、插值方式等）建議一律用 <code>token</code>。</span></li><li><span class="lang-zh"><code>references</code>／<code>payload</code>／<code>subLayers</code> 忘記用 <code>@...@</code> 包住檔案路徑，寫成一般 <code>&quot;...&quot;</code> 字串。</span><span class="lang-en"><code>references</code>／<code>payload</code>／<code>subLayers</code> 忘記用 <code>@...@</code> 包住檔案路徑，寫成一般 <code>&quot;...&quot;</code> 字串。</span></li><li><span class="lang-zh">Relationship 或 <code>inherits</code>／<code>specializes</code> 的目標忘記用 <code>&lt;...&gt;</code> 包住 Prim Path，或路徑沒有以 <code>/</code> 開頭。</span><span class="lang-en">Relationship 或 <code>inherits</code>／<code>specializes</code> 的目標忘記用 <code>&lt;...&gt;</code> 包住 Prim Path，或路徑沒有以 <code>/</code> 開頭。</span></li><li><span class="lang-zh">把自訂屬性當成正式 Schema 用，誤以為隨便寫 <code>bim:xxx</code> 或 <code>revit:xxx</code>，其他工具就會自動理解其語意（見第 21 節警告）。</span><span class="lang-en">把自訂屬性當成正式 Schema 用，誤以為隨便寫 <code>bim:xxx</code> 或 <code>revit:xxx</code>，其他工具就會自動理解其語意（見第 21 節警告）。</span></li><li><span class="lang-zh">Variant 選擇（<code>variants = { string setName = &quot;...&quot; }</code>）裡的字串打錯字，實際上悄悄 fallback 到該 Variant Set 的預設選項，卻沒有任何錯誤訊息。</span><span class="lang-en">Variant 選擇（<code>variants = { string setName = &quot;...&quot; }</code>）裡的字串打錯字，實際上悄悄 fallback 到該 Variant Set 的預設選項，卻沒有任何錯誤訊息。</span></li><li><span class="lang-zh">Time Samples 的 key 打成字串而不是數字（time code 必須是數值）。</span><span class="lang-en">Time Samples 的 key 打成字串而不是數字（time code 必須是數值）。</span></li></ul>
+</article>
+</section>
+<section id="usda-25">
+<h2><span class="lang-zh">25. 驗證方法</span><span class="lang-en">25. Validation</span></h2>
+<article>
+<p><span class="lang-zh">寫完或修改 USDA 後，最基本的驗證是用 <code>pxr</code> 開啟一次，確認語法正確、Prim 都在：</span><span class="lang-en">寫完或修改 USDA 後，最基本的驗證是用 <code>pxr</code> 開啟一次，確認語法正確、Prim 都在：</span></p>
+<pre><code class="language-python">from pxr import Usd
+
+stage = Usd.Stage.Open(&quot;example.usda&quot;)
+if stage is None:
+    raise RuntimeError(&quot;Stage failed to open; check syntax errors.&quot;)
+
+for prim in stage.Traverse():
+    print(prim.GetPath(), prim.GetTypeName())</code></pre>
+<p><span class="lang-zh"><code>Usd.Stage.Open()</code> 回傳 <code>None</code>（或丟例外，視版本而定）幾乎都代表語法有誤——最常見就是括號不對稱、<code>#usda 1.0</code> 位置錯誤、或引用了不存在的檔案／Prim。</span><span class="lang-en"><code>Usd.Stage.Open()</code> 回傳 <code>None</code>（或丟例外，視版本而定）幾乎都代表語法有誤——最常見就是括號不對稱、<code>#usda 1.0</code> 位置錯誤、或引用了不存在的檔案／Prim。</span></p>
+<p><span class="lang-zh">進一步檢查特定屬性是否寫對，可以直接查詢：</span><span class="lang-en">進一步檢查特定屬性是否寫對，可以直接查詢：</span></p>
+<pre><code class="language-python">prim = stage.GetPrimAtPath(&quot;/Building/Levels/Level_01/Columns/Column_01&quot;)
+if not prim.IsValid():
+    raise RuntimeError(&quot;Column_01 not found in the composed Stage.&quot;)
+
+geometry = stage.GetPrimAtPath(f&quot;{prim.GetPath()}/Geometry&quot;)
+scale_attr = geometry.GetAttribute(&quot;xformOp:scale&quot;)
+print(&quot;scale:&quot;, scale_attr.Get())</code></pre>
+<p><span class="lang-zh">本專案 <code>convert2usd</code> 的每個轉換函式（<code>convert_columns</code>、<code>convert_slabs</code>……）在存檔後都會<strong>重新開啟一次</strong>輸出的 Stage，逐一核對預期的 Prim 與屬性是否存在，核對數量不對就視為轉換失敗——這是同一套「寫完就重新開啟驗證」原則的實際應用，值得在手寫 USDA 時參考。</span><span class="lang-en">本專案 <code>convert2usd</code> 的每個轉換函式（<code>convert_columns</code>、<code>convert_slabs</code>……）在存檔後都會<strong>重新開啟一次</strong>輸出的 Stage，逐一核對預期的 Prim 與屬性是否存在，核對數量不對就視為轉換失敗——這是同一套「寫完就重新開啟驗證」原則的實際應用，值得在手寫 USDA 時參考。</span></p>
+</article>
+</section>
+<section id="usda-26">
+<h2><span class="lang-zh">26. 結尾：快速參考</span><span class="lang-en">26. Quick reference</span></h2>
+<article>
+<h3><span class="lang-zh">語法速查</span><span class="lang-en">語法速查</span></h3>
+<table><thead><tr><th><span class="lang-zh">語法</span><span class="lang-en">語法</span></th><th><span class="lang-zh">用途</span><span class="lang-en">用途</span></th></tr></thead><tbody><tr><td><span class="lang-zh"><code>#usda 1.0</code></span><span class="lang-en"><code>#usda 1.0</code></span></td><td><span class="lang-zh">檔案格式宣告，必須是第一行</span><span class="lang-en">檔案格式宣告，必須是第一行</span></td></tr><tr><td><span class="lang-zh"><code>( ... )</code> 緊接檔案宣告後</span><span class="lang-en"><code>( ... )</code> 緊接檔案宣告後</span></td><td><span class="lang-zh">Layer metadata</span><span class="lang-en">Layer metadata</span></td></tr><tr><td><span class="lang-zh"><code>def Type &quot;Name&quot; { }</code></span><span class="lang-en"><code>def Type &quot;Name&quot; { }</code></span></td><td><span class="lang-zh">定義 Prim</span><span class="lang-en">定義 Prim</span></td></tr><tr><td><span class="lang-zh"><code>over &quot;Name&quot; { }</code></span><span class="lang-en"><code>over &quot;Name&quot; { }</code></span></td><td><span class="lang-zh">覆寫既有 Prim</span><span class="lang-en">覆寫既有 Prim</span></td></tr><tr><td><span class="lang-zh"><code>class &quot;Name&quot; { }</code></span><span class="lang-en"><code>class &quot;Name&quot; { }</code></span></td><td><span class="lang-zh">定義抽象基礎類別</span><span class="lang-en">定義抽象基礎類別</span></td></tr><tr><td><span class="lang-zh"><code>( ... )</code> 緊接 <code>def</code>／屬性後</span><span class="lang-en"><code>( ... )</code> 緊接 <code>def</code>／屬性後</span></td><td><span class="lang-zh">Prim metadata／Attribute metadata</span><span class="lang-en">Prim metadata／Attribute metadata</span></td></tr><tr><td><span class="lang-zh"><code>custom &lt;type&gt; &lt;name&gt; = &lt;value&gt;</code></span><span class="lang-en"><code>custom &lt;type&gt; &lt;name&gt; = &lt;value&gt;</code></span></td><td><span class="lang-zh">自訂（非 Schema）屬性</span><span class="lang-en">自訂（非 Schema）屬性</span></td></tr><tr><td><span class="lang-zh"><code>rel &lt;name&gt; = &lt;path&gt;</code></span><span class="lang-en"><code>rel &lt;name&gt; = &lt;path&gt;</code></span></td><td><span class="lang-zh">Relationship</span><span class="lang-en">Relationship</span></td></tr><tr><td><span class="lang-zh"><code>&lt;name&gt;.timeSamples = { code: value, ... }</code></span><span class="lang-en"><code>&lt;name&gt;.timeSamples = { code: value, ... }</code></span></td><td><span class="lang-zh">時序資料</span><span class="lang-en">時序資料</span></td></tr><tr><td><span class="lang-zh"><code>variantSet &quot;name&quot; = { &quot;label&quot; { ... } }</code></span><span class="lang-en"><code>variantSet &quot;name&quot; = { &quot;label&quot; { ... } }</code></span></td><td><span class="lang-zh">定義 Variant Set 內容</span><span class="lang-en">定義 Variant Set 內容</span></td></tr><tr><td><span class="lang-zh"><code>prepend</code> / <code>append</code> / <code>delete</code> / <code>reorder</code></span><span class="lang-en"><code>prepend</code> / <code>append</code> / <code>delete</code> / <code>reorder</code></span></td><td><span class="lang-zh">ListOp 清單編輯</span><span class="lang-en">ListOp 清單編輯</span></td></tr></tbody></table>
+<h3><span class="lang-zh">型別速查</span><span class="lang-en">型別速查</span></h3>
+<table><thead><tr><th><span class="lang-zh">型別</span><span class="lang-en">型別</span></th><th><span class="lang-zh">範例</span><span class="lang-en">範例</span></th></tr></thead><tbody><tr><td><span class="lang-zh"><code>bool</code> / <code>int</code> / <code>double</code></span><span class="lang-en"><code>bool</code> / <code>int</code> / <code>double</code></span></td><td><span class="lang-zh"><code>bool active = true</code></span><span class="lang-en"><code>bool active = true</code></span></td></tr><tr><td><span class="lang-zh"><code>string</code></span><span class="lang-en"><code>string</code></span></td><td><span class="lang-zh"><code>string comments = &quot;C26(120x100)&quot;</code></span><span class="lang-en"><code>string comments = &quot;C26(120x100)&quot;</code></span></td></tr><tr><td><span class="lang-zh"><code>token</code></span><span class="lang-en"><code>token</code></span></td><td><span class="lang-zh"><code>uniform token upAxis = &quot;Z&quot;</code></span><span class="lang-en"><code>uniform token upAxis = &quot;Z&quot;</code></span></td></tr><tr><td><span class="lang-zh"><code>asset</code></span><span class="lang-en"><code>asset</code></span></td><td><span class="lang-zh"><code>asset path = @./a.usda@</code></span><span class="lang-en"><code>asset path = @./a.usda@</code></span></td></tr><tr><td><span class="lang-zh"><code>double3</code> / <code>float3</code></span><span class="lang-en"><code>double3</code> / <code>float3</code></span></td><td><span class="lang-zh"><code>double3 xformOp:translate = (0, 0, 1.5)</code></span><span class="lang-en"><code>double3 xformOp:translate = (0, 0, 1.5)</code></span></td></tr><tr><td><span class="lang-zh"><code>color3f[]</code></span><span class="lang-en"><code>color3f[]</code></span></td><td><span class="lang-zh"><code>color3f[] primvars:displayColor = [(0.6, 0.6, 0.65)]</code></span><span class="lang-en"><code>color3f[] primvars:displayColor = [(0.6, 0.6, 0.65)]</code></span></td></tr><tr><td><span class="lang-zh"><code>int[]</code></span><span class="lang-en"><code>int[]</code></span></td><td><span class="lang-zh"><code>int[] faceVertexCounts = [3, 3, 3]</code></span><span class="lang-en"><code>int[] faceVertexCounts = [3, 3, 3]</code></span></td></tr></tbody></table>
+<h3><span class="lang-zh">符號速查</span><span class="lang-en">符號速查</span></h3>
+<table><thead><tr><th><span class="lang-zh">符號</span><span class="lang-en">符號</span></th><th><span class="lang-zh">用途</span><span class="lang-en">用途</span></th></tr></thead><tbody><tr><td><span class="lang-zh"><code>&quot;...&quot;</code></span><span class="lang-en"><code>&quot;...&quot;</code></span></td><td><span class="lang-zh">一般字串常值</span><span class="lang-en">一般字串常值</span></td></tr><tr><td><span class="lang-zh"><code>&lt;...&gt;</code></span><span class="lang-en"><code>&lt;...&gt;</code></span></td><td><span class="lang-zh">Prim Path／Property Path（Relationship、<code>inherits</code>、<code>specializes</code> 目標）</span><span class="lang-en">Prim Path／Property Path（Relationship、<code>inherits</code>、<code>specializes</code> 目標）</span></td></tr><tr><td><span class="lang-zh"><code>@...@</code></span><span class="lang-en"><code>@...@</code></span></td><td><span class="lang-zh">Asset Path（<code>references</code>、<code>payload</code>、<code>subLayers</code>）</span><span class="lang-en">Asset Path（<code>references</code>、<code>payload</code>、<code>subLayers</code>）</span></td></tr><tr><td><span class="lang-zh"><code>( ... )</code></span><span class="lang-en"><code>( ... )</code></span></td><td><span class="lang-zh">Metadata 區塊（Layer／Prim／Attribute 皆可）</span><span class="lang-en">Metadata 區塊（Layer／Prim／Attribute 皆可）</span></td></tr><tr><td><span class="lang-zh"><code>{ ... }</code></span><span class="lang-en"><code>{ ... }</code></span></td><td><span class="lang-zh">Prim 的屬性與子 Prim 主體</span><span class="lang-en">Prim 的屬性與子 Prim 主體</span></td></tr><tr><td><span class="lang-zh"><code>[ ... ]</code></span><span class="lang-en"><code>[ ... ]</code></span></td><td><span class="lang-zh">陣列值或清單</span><span class="lang-en">陣列值或清單</span></td></tr></tbody></table>
+<h3><span class="lang-zh">驗證檢查清單</span><span class="lang-en">驗證檢查清單</span></h3>
+<ul><li><span class="lang-zh">[ ] 第一行是 <code>#usda 1.0</code>，前面沒有空行。</span><span class="lang-en">[ ] 第一行是 <code>#usda 1.0</code>，前面沒有空行。</span></li><li><span class="lang-zh">[ ] <code>defaultPrim</code> 指向真實存在的根層 Prim。</span><span class="lang-en">[ ] <code>defaultPrim</code> 指向真實存在的根層 Prim。</span></li><li><span class="lang-zh">[ ] 所有大／小／中括號配對正確。</span><span class="lang-en">[ ] 所有大／小／中括號配對正確。</span></li><li><span class="lang-zh">[ ] <code>metersPerUnit</code> 與實際幾何數值的單位一致。</span><span class="lang-en">[ ] <code>metersPerUnit</code> 與實際幾何數值的單位一致。</span></li><li><span class="lang-zh">[ ] <code>Cube</code> 的 <code>scale</code> 就是最終邊長（<code>size = 1</code> 時），不是邊長的一半。</span><span class="lang-en">[ ] <code>Cube</code> 的 <code>scale</code> 就是最終邊長（<code>size = 1</code> 時），不是邊長的一半。</span></li><li><span class="lang-zh">[ ] 每個有變換的 Prim 都有對應且順序正確的 <code>xformOpOrder</code>。</span><span class="lang-en">[ ] 每個有變換的 Prim 都有對應且順序正確的 <code>xformOpOrder</code>。</span></li><li><span class="lang-zh">[ ] <code>Mesh</code> 的 <code>faceVertexCounts</code>／<code>faceVertexIndices</code>／<code>points</code> 三者互相對得上。</span><span class="lang-en">[ ] <code>Mesh</code> 的 <code>faceVertexCounts</code>／<code>faceVertexIndices</code>／<code>points</code> 三者互相對得上。</span></li><li><span class="lang-zh">[ ] Asset Path 用 <code>@...@</code>，Prim Path 用 <code>&lt;...&gt;</code>，一般文字用 <code>&quot;...&quot;</code>。</span><span class="lang-en">[ ] Asset Path 用 <code>@...@</code>，Prim Path 用 <code>&lt;...&gt;</code>，一般文字用 <code>&quot;...&quot;</code>。</span></li><li><span class="lang-zh">[ ] 用 <code>Usd.Stage.Open()</code> 實際開啟一次，<code>Traverse()</code> 檢查 Prim 都在。</span><span class="lang-en">[ ] 用 <code>Usd.Stage.Open()</code> 實際開啟一次，<code>Traverse()</code> 檢查 Prim 都在。</span></li></ul>
+<p><span class="lang-zh">更完整的 USDA／USDC／USD／USDZ 格式比較與 Omniverse 載入行為，請回到 <a href="./02_OpenUSD-Formats-and-Omniverse-Loading.html">02_OpenUSD-Formats-and-Omniverse-Loading.html</a> 繼續閱讀。</span><span class="lang-en">更完整的 USDA／USDC／USD／USDZ 格式比較與 Omniverse 載入行為，請回到 <a href="./02_OpenUSD-Formats-and-Omniverse-Loading.html">02_OpenUSD-Formats-and-Omniverse-Loading.html</a> 繼續閱讀。</span></p>
+</article>
+</section>
+    </main>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p><span class="lang-zh">專案根目錄：</span><span class="lang-en">Project root:</span> <code>202_Omniverse</code></p>
+    <p><span class="lang-zh">下一份／相關筆記：</span><span class="lang-en">Related note: </span><a href="02_OpenUSD-Formats-and-Omniverse-Loading.html">02_OpenUSD-Formats-and-Omniverse-Loading</a></p>
+    <p><span class="lang-zh">離線自包含技術文件 · 無外部 CSS／JS／字型／圖片</span><span class="lang-en">Offline self-contained technical doc · No external CSS / JS / fonts / images</span></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var themeToggle = document.getElementById("theme-toggle");
+  var menuToggle = document.getElementById("menu-toggle");
+  var tocMobile = document.getElementById("toc-mobile");
+  var langZh = document.getElementById("lang-zh");
+  var langEn = document.getElementById("lang-en");
+  var dark = root.getAttribute("data-theme") !== "light";
+  var lang = root.getAttribute("data-lang") === "en" ? "en" : "zh";
+
+  function applyTheme() {
+    if (!themeToggle) return;
+    var lightLabel = themeToggle.querySelector(".lang-zh");
+    var lightLabelEn = themeToggle.querySelector(".lang-en");
+    if (dark) {
+      root.setAttribute("data-theme", "dark");
+      themeToggle.setAttribute("aria-pressed", "true");
+      if (lightLabel) lightLabel.textContent = "淺色主題";
+      if (lightLabelEn) lightLabelEn.textContent = "Light theme";
+    } else {
+      root.setAttribute("data-theme", "light");
+      themeToggle.setAttribute("aria-pressed", "false");
+      if (lightLabel) lightLabel.textContent = "深色主題";
+      if (lightLabelEn) lightLabelEn.textContent = "Dark theme";
+    }
+  }
+
+  function applyLang() {
+    root.setAttribute("data-lang", lang);
+    root.setAttribute("lang", lang === "en" ? "en" : "zh-Hant");
+    if (langZh) {
+      langZh.classList.toggle("is-active", lang === "zh");
+      langZh.setAttribute("aria-pressed", lang === "zh" ? "true" : "false");
+    }
+    if (langEn) {
+      langEn.classList.toggle("is-active", lang === "en");
+      langEn.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+    }
+  }
+
+  applyLang();
+
+  if (langZh) {
+    langZh.addEventListener("click", function () {
+      lang = "zh";
+      applyLang();
+    });
+  }
+
+  if (langEn) {
+    langEn.addEventListener("click", function () {
+      lang = "en";
+      applyLang();
+    });
+  }
+
+  if (themeToggle) {
+    applyTheme();
+    themeToggle.addEventListener("click", function () {
+      dark = !dark;
+      applyTheme();
+    });
+  }
+
+  if (menuToggle && tocMobile) {
+    menuToggle.addEventListener("click", function () {
+      var open = tocMobile.hasAttribute("hidden") === false;
+      if (open) {
+        tocMobile.setAttribute("hidden", "");
+        menuToggle.setAttribute("aria-expanded", "false");
+      } else {
+        tocMobile.removeAttribute("hidden");
+        menuToggle.setAttribute("aria-expanded", "true");
+      }
+    });
+
+    tocMobile.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        tocMobile.setAttribute("hidden", "");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+  }
+})();
+
+</script>
+</body>
+</html>

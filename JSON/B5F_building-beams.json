@@ -1,0 +1,4807 @@
+{
+  "schemaVersion": "1.1",
+  "unit": "cm",
+  "source": {
+    "application": "CadToBuilding.CadExchangeToBuildingHost",
+    "drawingName": "PLAN",
+    "exportedAt": "2026-07-08T00:37:38Z"
+  },
+  "coordinateReference": {
+    "originType": "GridIntersection",
+    "horizontalGrid": "1",
+    "verticalGrid": "A",
+    "originX": 10620.172,
+    "originY": 4742.0959999999995,
+    "unit": "cm",
+    "startXRule": "rawStartX - originX",
+    "startYRule": "rawStartY - originY",
+    "endXRule": "rawEndX - originX",
+    "endYRule": "rawEndY - originY"
+  },
+  "floor": {
+    "name": "B5F",
+    "sourceLayer": "FLOOR",
+    "frameHandle": "378490",
+    "textHandle": "37848F",
+    "boundingBox": {
+      "minX": 9612.6460000000006,
+      "minY": -428.20600000000002,
+      "maxX": 13438.413,
+      "maxY": 5325.6000000000004
+    }
+  },
+  "beamTextFrameExtraction": {
+    "sourceLayer": "FLOOR-BEAM-TEXT",
+    "floorName": "B5F",
+    "foundFrames": 1,
+    "foundTexts": 10,
+    "foundRows": 5,
+    "rows": [
+      {
+        "rowIndex": 1,
+        "anchorY": 353.42000000000002,
+        "combinedText": "\u6A13\u7248\u539A\u5EA6 | 20 cm",
+        "items": [
+          {
+            "frameHandle": "3D1C1",
+            "textHandle": "3D1BB",
+            "rawText": "\u6A13\u7248\u539A\u5EA6",
+            "position": {
+              "x": 11331.861999999999,
+              "y": 353.42000000000002
+            }
+          },
+          {
+            "frameHandle": "3D1C1",
+            "textHandle": "3D1BC",
+            "rawText": "20 cm",
+            "position": {
+              "x": 11923.299999999999,
+              "y": 353.42000000000002
+            }
+          }
+        ]
+      },
+      {
+        "rowIndex": 2,
+        "anchorY": 262.27100000000002,
+        "combinedText": "\u5730\u6881(FG\u6216FB\u958B\u982D\u8005) | 120 x 300 cm",
+        "items": [
+          {
+            "frameHandle": "3D1C1",
+            "textHandle": "3D1BA",
+            "rawText": "\u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+            "position": {
+              "x": 11331.159,
+              "y": 261.12099999999998
+            }
+          },
+          {
+            "frameHandle": "3D1C1",
+            "textHandle": "2A903E",
+            "rawText": "120 x 300 cm",
+            "position": {
+              "x": 11704.967000000001,
+              "y": 263.42000000000002
+            }
+          }
+        ]
+      },
+      {
+        "rowIndex": 3,
+        "anchorY": 171.27099999999999,
+        "combinedText": "\u908A\u5730\u6881(FWB\u958B\u982D\u8005) | 70 x 300 cm",
+        "items": [
+          {
+            "frameHandle": "3D1C1",
+            "textHandle": "3D1B8",
+            "rawText": "\u908A\u5730\u6881(FWB\u958B\u982D\u8005)",
+            "position": {
+              "x": 11331.159,
+              "y": 169.12100000000001
+            }
+          },
+          {
+            "frameHandle": "3D1C1",
+            "textHandle": "3D1B6",
+            "rawText": "70 x 300 cm",
+            "position": {
+              "x": 11731.634,
+              "y": 173.41999999999999
+            }
+          }
+        ]
+      },
+      {
+        "rowIndex": 4,
+        "anchorY": 79.271000000000001,
+        "combinedText": "\u5C0F\u5730\u6881(Fb\u958B\u982D\u8005) | 80 x 300 cm",
+        "items": [
+          {
+            "frameHandle": "3D1C1",
+            "textHandle": "3D1B9",
+            "rawText": "\u5C0F\u5730\u6881(Fb\u958B\u982D\u8005)",
+            "position": {
+              "x": 11331.159,
+              "y": 75.120999999999995
+            }
+          },
+          {
+            "frameHandle": "3D1C1",
+            "textHandle": "2A903F",
+            "rawText": "80 x 300 cm",
+            "position": {
+              "x": 11731.634,
+              "y": 83.420000000000002
+            }
+          }
+        ]
+      },
+      {
+        "rowIndex": 5,
+        "anchorY": -11.680999999999999,
+        "combinedText": "\u8ECA\u9053\u908A\u6881(DB\u958B\u982D\u8005) | 40 x 75 cm",
+        "items": [
+          {
+            "frameHandle": "3D1C1",
+            "textHandle": "C2352",
+            "rawText": "\u8ECA\u9053\u908A\u6881(DB\u958B\u982D\u8005)",
+            "position": {
+              "x": 11331.159,
+              "y": -12.83
+            }
+          },
+          {
+            "frameHandle": "3D1C1",
+            "textHandle": "C2353",
+            "rawText": "40 x 75 cm",
+            "position": {
+              "x": 11759.933000000001,
+              "y": -10.532
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "beamSizeRules": [
+    {
+      "prefixes": [
+        "FG",
+        "FB"
+      ],
+      "description": "\u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+      "width": 120,
+      "depth": 300,
+      "unit": "cm",
+      "sourceRowIndex": 2,
+      "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)"
+    },
+    {
+      "prefixes": [
+        "FWB"
+      ],
+      "description": "\u908A\u5730\u6881(FWB\u958B\u982D\u8005)",
+      "width": 70,
+      "depth": 300,
+      "unit": "cm",
+      "sourceRowIndex": 3,
+      "sourceText": "70 x 300 cm | \u908A\u5730\u6881(FWB\u958B\u982D\u8005)"
+    },
+    {
+      "prefixes": [
+        "Fb"
+      ],
+      "description": "\u5C0F\u5730\u6881(Fb\u958B\u982D\u8005)",
+      "width": 80,
+      "depth": 300,
+      "unit": "cm",
+      "sourceRowIndex": 4,
+      "sourceText": "80 x 300 cm | \u5C0F\u5730\u6881(Fb\u958B\u982D\u8005)"
+    },
+    {
+      "prefixes": [
+        "DB"
+      ],
+      "description": "\u8ECA\u9053\u908A\u6881(DB\u958B\u982D\u8005)",
+      "width": 40,
+      "depth": 75,
+      "unit": "cm",
+      "sourceRowIndex": 5,
+      "sourceText": "40 x 75 cm | \u8ECA\u9053\u908A\u6881(DB\u958B\u982D\u8005)"
+    }
+  ],
+  "elements": [
+    {
+      "type": "Beam",
+      "id": "BEAM-0001",
+      "name": "ERROR",
+      "sourceHandle": "203E01\u002B203E02",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1855.366,
+        "startY": -64.141999999999996,
+        "endX": 2330.444,
+        "endY": -539.22000000000003,
+        "width": 40,
+        "depth": 100,
+        "rotationDegree": 135
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "ERROR",
+        "comments": "ERROR"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 12475.538,
+          "y": 4677.9539999999997
+        },
+        "rawEnd": {
+          "x": 12950.616,
+          "y": 4202.8760000000002
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 12473.111000000001,
+          "minY": 4202.5529999999999,
+          "maxX": 12964.758,
+          "maxY": 4692.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 1852.9390000000001,
+          "minY": -539.54300000000001,
+          "maxX": 2344.5859999999998,
+          "maxY": -50
+        },
+        "beamMark": "ERROR",
+        "beamMarkText": "ERROR",
+        "markSourceHandle": "",
+        "markSourceLayer": "",
+        "markRawPoint": {
+          "x": 0,
+          "y": 0
+        },
+        "markAnchorPoint": {
+          "x": 0,
+          "y": 0
+        },
+        "markInsertionPoint": {
+          "x": 0,
+          "y": 0
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 40,
+          "depth": 100,
+          "unit": "cm",
+          "source": "DefaultBeamDepth",
+          "sourceText": "",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 40,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0002",
+      "name": "FWB",
+      "sourceHandle": "2A9056#0\u002B2A905F#0",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1965,
+        "startY": -2750,
+        "endX": 1965,
+        "endY": -1986.3579999999999,
+        "width": 70,
+        "depth": 300,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FWB",
+        "comments": "FWB"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 12585.172,
+          "y": 1992.096
+        },
+        "rawEnd": {
+          "x": 12585.172,
+          "y": 2755.7379999999998
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 12550.172,
+          "minY": 1992.096,
+          "maxX": 12620.172,
+          "maxY": 2785.2460000000001
+        },
+        "relativeBoundingBox": {
+          "minX": 1930,
+          "minY": -2750,
+          "maxX": 2000,
+          "maxY": -1956.8510000000001
+        },
+        "beamMark": "FWB",
+        "beamMarkText": "FWB",
+        "markSourceHandle": "2A912D",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 12582.474,
+          "y": 2165.6579999999999
+        },
+        "markAnchorPoint": {
+          "x": 12582.474,
+          "y": 2165.6579999999999
+        },
+        "markInsertionPoint": {
+          "x": 12597.474,
+          "y": 2125.6579999999999
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 70,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "70 x 300 cm | \u908A\u5730\u6881(FWB\u958B\u982D\u8005)",
+          "matchedPrefix": "FWB",
+          "sourceRowIndex": 3
+        },
+        "originalScannedGeometry": {
+          "width": 70,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0003",
+      "name": "FWB",
+      "sourceHandle": "2A9056#1\u002B2A905F#1",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1954.4380000000001,
+        "startY": -1981.9059999999999,
+        "endX": 2130.627,
+        "endY": -1810.0550000000001,
+        "width": 70,
+        "depth": 300,
+        "rotationDegree": 44.286000000000001
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FWB",
+        "comments": "FWB"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 12574.610000000001,
+          "y": 2760.1900000000001
+        },
+        "rawEnd": {
+          "x": 12750.799000000001,
+          "y": 2932.0410000000002
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 12550.172,
+          "minY": 2755.7379999999998,
+          "maxX": 12754.846,
+          "maxY": 2957.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1930,
+          "minY": -1986.3579999999999,
+          "maxX": 2134.674,
+          "maxY": -1785
+        },
+        "beamMark": "FWB",
+        "beamMarkText": "FWB",
+        "markSourceHandle": "2A906E",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 12668.938,
+          "y": 2860.7449999999999
+        },
+        "markAnchorPoint": {
+          "x": 12668.938,
+          "y": 2860.7449999999999
+        },
+        "markInsertionPoint": {
+          "x": 12654.718000000001,
+          "y": 2820.4609999999998
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 70,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "70 x 300 cm | \u908A\u5730\u6881(FWB\u958B\u982D\u8005)",
+          "matchedPrefix": "FWB",
+          "sourceRowIndex": 3
+        },
+        "originalScannedGeometry": {
+          "width": 70,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0004",
+      "name": "ERROR",
+      "sourceHandle": "2A9056#2\u002B2A905F#2",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 2134.674,
+        "startY": -1820,
+        "endX": 2384.9989999999998,
+        "endY": -1820,
+        "width": 70,
+        "depth": 100,
+        "rotationDegree": 180
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "ERROR",
+        "comments": "ERROR"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 12754.846,
+          "y": 2922.096
+        },
+        "rawEnd": {
+          "x": 13005.171,
+          "y": 2922.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 12726.360000000001,
+          "minY": 2887.096,
+          "maxX": 13005.171,
+          "maxY": 2957.096
+        },
+        "relativeBoundingBox": {
+          "minX": 2106.1880000000001,
+          "minY": -1855,
+          "maxX": 2384.9989999999998,
+          "maxY": -1785
+        },
+        "beamMark": "ERROR",
+        "beamMarkText": "ERROR",
+        "markSourceHandle": "",
+        "markSourceLayer": "",
+        "markRawPoint": {
+          "x": 0,
+          "y": 0
+        },
+        "markAnchorPoint": {
+          "x": 0,
+          "y": 0
+        },
+        "markInsertionPoint": {
+          "x": 0,
+          "y": 0
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 70,
+          "depth": 100,
+          "unit": "cm",
+          "source": "DefaultBeamDepth",
+          "sourceText": "",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 70,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0005",
+      "name": "FWB",
+      "sourceHandle": "2A9056#3\u002B2A905F#3",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 2349.9940000000001,
+        "startY": -1500,
+        "endX": 2349.9989999999998,
+        "endY": -1855,
+        "width": 70,
+        "depth": 300,
+        "rotationDegree": 90.001000000000005
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FWB",
+        "comments": "FWB"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 12970.165999999999,
+          "y": 3242.096
+        },
+        "rawEnd": {
+          "x": 12970.171,
+          "y": 2887.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 12935.165999999999,
+          "minY": 2887.096,
+          "maxX": 13005.171,
+          "maxY": 3242.096
+        },
+        "relativeBoundingBox": {
+          "minX": 2314.9940000000001,
+          "minY": -1855,
+          "maxX": 2384.9989999999998,
+          "maxY": -1500
+        },
+        "beamMark": "FWB",
+        "beamMarkText": "FWB",
+        "markSourceHandle": "2A913C",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 12966.266,
+          "y": 3048.1060000000002
+        },
+        "markAnchorPoint": {
+          "x": 12966.266,
+          "y": 3048.1060000000002
+        },
+        "markInsertionPoint": {
+          "x": 12981.266,
+          "y": 3008.1060000000002
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 70,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "70 x 300 cm | \u908A\u5730\u6881(FWB\u958B\u982D\u8005)",
+          "matchedPrefix": "FWB",
+          "sourceRowIndex": 3
+        },
+        "originalScannedGeometry": {
+          "width": 70,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0006",
+      "name": "FWB1",
+      "sourceHandle": "2A9057#0\u002B2A9060#0",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 2349.9859999999999,
+        "startY": -900,
+        "endX": 2349.9929999999999,
+        "endY": -1400,
+        "width": 70,
+        "depth": 280,
+        "rotationDegree": 90.001000000000005
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FWB1",
+        "comments": "FWB1(70x280)(FL-20)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 12970.157999999999,
+          "y": 3842.096
+        },
+        "rawEnd": {
+          "x": 12970.165000000001,
+          "y": 3342.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 12935.157999999999,
+          "minY": 3342.096,
+          "maxX": 13005.165000000001,
+          "maxY": 3842.096
+        },
+        "relativeBoundingBox": {
+          "minX": 2314.9870000000001,
+          "minY": -1400,
+          "maxX": 2384.9929999999999,
+          "maxY": -900
+        },
+        "beamMark": "FWB1",
+        "beamMarkText": "FWB1(70x280)(FL-20)",
+        "markSourceHandle": "2A912C",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 12967.361000000001,
+          "y": 3598.886
+        },
+        "markAnchorPoint": {
+          "x": 12967.361000000001,
+          "y": 3598.886
+        },
+        "markInsertionPoint": {
+          "x": 12980.218000000001,
+          "y": 3351.7429999999999
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 70,
+          "depth": 280,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "FWB1(70x280)(FL-20)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 70,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0007",
+      "name": "FWB",
+      "sourceHandle": "2A9058\u002B2A9062#1\u002B2A9062#2@markSplit1",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": -285,
+        "startY": -85,
+        "endX": 0,
+        "endY": -85,
+        "width": 70,
+        "depth": 300,
+        "rotationDegree": 180
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FWB",
+        "comments": "FWB"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 10335.172,
+          "y": 4657.0959999999995
+        },
+        "rawEnd": {
+          "x": 10620.172,
+          "y": 4657.0959999999995
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 10335.172,
+          "minY": 4622.0959999999995,
+          "maxX": 10620.172,
+          "maxY": 4692.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": -285,
+          "minY": -120,
+          "maxX": 0,
+          "maxY": -50
+        },
+        "beamMark": "FWB",
+        "beamMarkText": "FWB",
+        "markSourceHandle": "2A9067",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 10475.909,
+          "y": 4660.4139999999998
+        },
+        "markAnchorPoint": {
+          "x": 10475.909,
+          "y": 4660.4139999999998
+        },
+        "markInsertionPoint": {
+          "x": 10435.909,
+          "y": 4645.4139999999998
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 70,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "70 x 300 cm | \u908A\u5730\u6881(FWB\u958B\u982D\u8005)",
+          "matchedPrefix": "FWB",
+          "sourceRowIndex": 3
+        },
+        "originalScannedGeometry": {
+          "width": 70,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0008",
+      "name": "DB4",
+      "sourceHandle": "2A9058\u002B2A9062#1\u002B2A9062#2@markSplit2",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 0,
+        "startY": -85,
+        "endX": 145,
+        "endY": -85,
+        "width": 40,
+        "depth": 75,
+        "rotationDegree": 180
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "DB4",
+        "comments": "DB4"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 10620.172,
+          "y": 4657.0959999999995
+        },
+        "rawEnd": {
+          "x": 10765.172,
+          "y": 4657.0959999999995
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 10620.172,
+          "minY": 4622.0959999999995,
+          "maxX": 10765.172,
+          "maxY": 4692.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 0,
+          "minY": -120,
+          "maxX": 145,
+          "maxY": -50
+        },
+        "beamMark": "DB4",
+        "beamMarkText": "DB4",
+        "markSourceHandle": "",
+        "markSourceLayer": "",
+        "markRawPoint": {
+          "x": 0,
+          "y": 0
+        },
+        "markAnchorPoint": {
+          "x": 0,
+          "y": 0
+        },
+        "markInsertionPoint": {
+          "x": 0,
+          "y": 0
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "GridContinuationInherited",
+        "inheritedFromBeamHandles": "2A9058\u002B2A9062#1\u002B2A9062#2@markSplit4",
+        "inheritedBeamMark": "DB4",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 40,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "40 x 75 cm | \u8ECA\u9053\u908A\u6881(DB\u958B\u982D\u8005)",
+          "matchedPrefix": "DB",
+          "sourceRowIndex": 5
+        },
+        "originalScannedGeometry": {
+          "width": 70,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0009",
+      "name": "FWB",
+      "sourceHandle": "2A9058\u002B2A9062#1\u002B2A9062#2@markSplit3",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 145,
+        "startY": -85,
+        "endX": 1015,
+        "endY": -85,
+        "width": 70,
+        "depth": 300,
+        "rotationDegree": 180
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FWB",
+        "comments": "FWB"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 10765.172,
+          "y": 4657.0959999999995
+        },
+        "rawEnd": {
+          "x": 11635.172,
+          "y": 4657.0959999999995
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 10765.172,
+          "minY": 4622.0959999999995,
+          "maxX": 11635.172,
+          "maxY": 4692.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 145,
+          "minY": -120,
+          "maxX": 1015,
+          "maxY": -50
+        },
+        "beamMark": "FWB",
+        "beamMarkText": "FWB",
+        "markSourceHandle": "2A9054",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 11235.172,
+          "y": 4660.4139999999998
+        },
+        "markAnchorPoint": {
+          "x": 11235.172,
+          "y": 4660.4139999999998
+        },
+        "markInsertionPoint": {
+          "x": 11195.172,
+          "y": 4645.4139999999998
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 70,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "70 x 300 cm | \u908A\u5730\u6881(FWB\u958B\u982D\u8005)",
+          "matchedPrefix": "FWB",
+          "sourceRowIndex": 3
+        },
+        "originalScannedGeometry": {
+          "width": 70,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0010",
+      "name": "DB4",
+      "sourceHandle": "2A9058\u002B2A9062#1\u002B2A9062#2@markSplit4",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1015,
+        "startY": -85,
+        "endX": 1630,
+        "endY": -85,
+        "width": 40,
+        "depth": 75,
+        "rotationDegree": 180
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "DB4",
+        "comments": "DB4"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 11635.172,
+          "y": 4657.0959999999995
+        },
+        "rawEnd": {
+          "x": 12250.172,
+          "y": 4657.0959999999995
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 11635.172,
+          "minY": 4622.0959999999995,
+          "maxX": 12250.172,
+          "maxY": 4692.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 1015,
+          "minY": -120,
+          "maxX": 1630,
+          "maxY": -50
+        },
+        "beamMark": "DB4",
+        "beamMarkText": "DB4",
+        "markSourceHandle": "C2355",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 11960.241,
+          "y": 4673.8770000000004
+        },
+        "markAnchorPoint": {
+          "x": 11960.241,
+          "y": 4673.8770000000004
+        },
+        "markInsertionPoint": {
+          "x": 11919.527,
+          "y": 4658.8770000000004
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 40,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "40 x 75 cm | \u8ECA\u9053\u908A\u6881(DB\u958B\u982D\u8005)",
+          "matchedPrefix": "DB",
+          "sourceRowIndex": 5
+        },
+        "originalScannedGeometry": {
+          "width": 70,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0011",
+      "name": "ERROR",
+      "sourceHandle": "2A9058\u002B2A9062#1\u002B2A9062#2@markSplit5",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1630,
+        "startY": -85,
+        "endX": 1876.2239999999999,
+        "endY": -85,
+        "width": 70,
+        "depth": 100,
+        "rotationDegree": 180
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "ERROR",
+        "comments": "ERROR"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 12250.172,
+          "y": 4657.0959999999995
+        },
+        "rawEnd": {
+          "x": 12496.396000000001,
+          "y": 4657.0959999999995
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 12250.172,
+          "minY": 4622.0959999999995,
+          "maxX": 12496.396000000001,
+          "maxY": 4692.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 1630,
+          "minY": -120,
+          "maxX": 1876.2239999999999,
+          "maxY": -50
+        },
+        "beamMark": "ERROR",
+        "beamMarkText": "ERROR",
+        "markSourceHandle": "",
+        "markSourceLayer": "",
+        "markRawPoint": {
+          "x": 0,
+          "y": 0
+        },
+        "markAnchorPoint": {
+          "x": 0,
+          "y": 0
+        },
+        "markInsertionPoint": {
+          "x": 0,
+          "y": 0
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 70,
+          "depth": 100,
+          "unit": "cm",
+          "source": "DefaultBeamDepth",
+          "sourceText": "",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 70,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0012",
+      "name": "FWB",
+      "sourceHandle": "2A9058\u002B2A9062#1\u002B2A9062#2@markSplit6",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1876.2239999999999,
+        "startY": -85,
+        "endX": 2345.3939999999998,
+        "endY": -85,
+        "width": 70,
+        "depth": 300,
+        "rotationDegree": 180
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FWB",
+        "comments": "FWB"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 12496.396000000001,
+          "y": 4657.0959999999995
+        },
+        "rawEnd": {
+          "x": 12965.566000000001,
+          "y": 4657.0959999999995
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 12496.396000000001,
+          "minY": 4622.0959999999995,
+          "maxX": 12965.566000000001,
+          "maxY": 4692.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 1876.2239999999999,
+          "minY": -120,
+          "maxX": 2345.3939999999998,
+          "maxY": -50
+        },
+        "beamMark": "FWB",
+        "beamMarkText": "FWB",
+        "markSourceHandle": "2A90DE",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 12646.860000000001,
+          "y": 4660.4139999999998
+        },
+        "markAnchorPoint": {
+          "x": 12646.860000000001,
+          "y": 4660.4139999999998
+        },
+        "markInsertionPoint": {
+          "x": 12606.860000000001,
+          "y": 4645.4139999999998
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 70,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "70 x 300 cm | \u908A\u5730\u6881(FWB\u958B\u982D\u8005)",
+          "matchedPrefix": "FWB",
+          "sourceRowIndex": 3
+        },
+        "originalScannedGeometry": {
+          "width": 70,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0013",
+      "name": "FWB",
+      "sourceHandle": "2A9059#0\u002BC2354#0",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 964.51499999999999,
+        "startY": -105,
+        "endX": 1852.9390000000001,
+        "endY": -105,
+        "width": 70,
+        "depth": 300,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FWB",
+        "comments": "FWB"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 11584.687,
+          "y": 4637.0959999999995
+        },
+        "rawEnd": {
+          "x": 12473.111000000001,
+          "y": 4637.0959999999995
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 11584.687,
+          "minY": 4622.0959999999995,
+          "maxX": 12473.111000000001,
+          "maxY": 4652.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 964.51499999999999,
+          "minY": -120,
+          "maxX": 1852.9390000000001,
+          "maxY": -90
+        },
+        "beamMark": "FWB",
+        "beamMarkText": "FWB",
+        "markSourceHandle": "2A90DD",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 11959.315000000001,
+          "y": 4598.8919999999998
+        },
+        "markAnchorPoint": {
+          "x": 11959.315000000001,
+          "y": 4598.8919999999998
+        },
+        "markInsertionPoint": {
+          "x": 11919.315000000001,
+          "y": 4583.8919999999998
+        },
+        "markDistance": 23.204000000000001,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 70,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "70 x 300 cm | \u908A\u5730\u6881(FWB\u958B\u982D\u8005)",
+          "matchedPrefix": "FWB",
+          "sourceRowIndex": 3
+        },
+        "originalScannedGeometry": {
+          "width": 30,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0014",
+      "name": "FWB",
+      "sourceHandle": "2A905D#0\u002B2A9062#3@markSplit1",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": -250,
+        "startY": -2750,
+        "endX": -250,
+        "endY": -2300,
+        "width": 70,
+        "depth": 300,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FWB",
+        "comments": "FWB"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 10370.172,
+          "y": 1992.096
+        },
+        "rawEnd": {
+          "x": 10370.172,
+          "y": 2442.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 10335.172,
+          "minY": 1992.096,
+          "maxX": 10405.172,
+          "maxY": 2442.096
+        },
+        "relativeBoundingBox": {
+          "minX": -285,
+          "minY": -2750,
+          "maxX": -215,
+          "maxY": -2300
+        },
+        "beamMark": "FWB",
+        "beamMarkText": "FWB",
+        "markSourceHandle": "2A9131",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 10370.172,
+          "y": 2167.7109999999998
+        },
+        "markAnchorPoint": {
+          "x": 10370.172,
+          "y": 2167.7109999999998
+        },
+        "markInsertionPoint": {
+          "x": 10385.172,
+          "y": 2127.7109999999998
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 70,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "70 x 300 cm | \u908A\u5730\u6881(FWB\u958B\u982D\u8005)",
+          "matchedPrefix": "FWB",
+          "sourceRowIndex": 3
+        },
+        "originalScannedGeometry": {
+          "width": 70,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0015",
+      "name": "FWB",
+      "sourceHandle": "2A905D#0\u002B2A9062#3@markSplit2",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": -250,
+        "startY": -2300,
+        "endX": -250,
+        "endY": -1450,
+        "width": 70,
+        "depth": 300,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FWB",
+        "comments": "FWB"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 10370.172,
+          "y": 2442.096
+        },
+        "rawEnd": {
+          "x": 10370.172,
+          "y": 3292.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 10335.172,
+          "minY": 2442.096,
+          "maxX": 10405.172,
+          "maxY": 3292.096
+        },
+        "relativeBoundingBox": {
+          "minX": -285,
+          "minY": -2300,
+          "maxX": -215,
+          "maxY": -1450
+        },
+        "beamMark": "FWB",
+        "beamMarkText": "FWB",
+        "markSourceHandle": "2A9130",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 10370.172,
+          "y": 2932.8240000000001
+        },
+        "markAnchorPoint": {
+          "x": 10370.172,
+          "y": 2932.8240000000001
+        },
+        "markInsertionPoint": {
+          "x": 10385.172,
+          "y": 2892.8240000000001
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 70,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "70 x 300 cm | \u908A\u5730\u6881(FWB\u958B\u982D\u8005)",
+          "matchedPrefix": "FWB",
+          "sourceRowIndex": 3
+        },
+        "originalScannedGeometry": {
+          "width": 70,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0016",
+      "name": "FWB",
+      "sourceHandle": "2A905D#0\u002B2A9062#3@markSplit3",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": -250,
+        "startY": -1450,
+        "endX": -250,
+        "endY": -850,
+        "width": 70,
+        "depth": 300,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FWB",
+        "comments": "FWB"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 10370.172,
+          "y": 3292.096
+        },
+        "rawEnd": {
+          "x": 10370.172,
+          "y": 3892.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 10335.172,
+          "minY": 3292.096,
+          "maxX": 10405.172,
+          "maxY": 3892.096
+        },
+        "relativeBoundingBox": {
+          "minX": -285,
+          "minY": -1450,
+          "maxX": -215,
+          "maxY": -850
+        },
+        "beamMark": "FWB",
+        "beamMarkText": "FWB",
+        "markSourceHandle": "2A912F",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 10370.172,
+          "y": 3578.2689999999998
+        },
+        "markAnchorPoint": {
+          "x": 10370.172,
+          "y": 3578.2689999999998
+        },
+        "markInsertionPoint": {
+          "x": 10385.172,
+          "y": 3538.2689999999998
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 70,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "70 x 300 cm | \u908A\u5730\u6881(FWB\u958B\u982D\u8005)",
+          "matchedPrefix": "FWB",
+          "sourceRowIndex": 3
+        },
+        "originalScannedGeometry": {
+          "width": 70,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0017",
+      "name": "FWB",
+      "sourceHandle": "2A905D#0\u002B2A9062#3@markSplit4",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": -250,
+        "startY": -850,
+        "endX": -250,
+        "endY": -50,
+        "width": 70,
+        "depth": 300,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FWB",
+        "comments": "FWB"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 10370.172,
+          "y": 3892.096
+        },
+        "rawEnd": {
+          "x": 10370.172,
+          "y": 4692.0959999999995
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 10335.172,
+          "minY": 3892.096,
+          "maxX": 10405.172,
+          "maxY": 4692.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": -285,
+          "minY": -850,
+          "maxX": -215,
+          "maxY": -50
+        },
+        "beamMark": "FWB",
+        "beamMarkText": "FWB",
+        "markSourceHandle": "2A912E",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 10370.172,
+          "y": 4299.7259999999997
+        },
+        "markAnchorPoint": {
+          "x": 10370.172,
+          "y": 4299.7259999999997
+        },
+        "markInsertionPoint": {
+          "x": 10385.172,
+          "y": 4259.7259999999997
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 70,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "70 x 300 cm | \u908A\u5730\u6881(FWB\u958B\u982D\u8005)",
+          "matchedPrefix": "FWB",
+          "sourceRowIndex": 3
+        },
+        "originalScannedGeometry": {
+          "width": 70,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0018",
+      "name": "FWB1",
+      "sourceHandle": "2A9062#0\u002B2A90B1",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 2310.4479999999999,
+        "startY": -51.941000000000003,
+        "endX": 2350.0540000000001,
+        "endY": -764.85599999999999,
+        "width": 70,
+        "depth": 280,
+        "rotationDegree": 93.180000000000007
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FWB1",
+        "comments": "FWB1(70x280)(FL-20)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 12930.619000000001,
+          "y": 4690.1549999999997
+        },
+        "rawEnd": {
+          "x": 12970.226000000001,
+          "y": 3977.241
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 12899.346,
+          "minY": 3977.239,
+          "maxX": 13005.172,
+          "maxY": 4692.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 2279.1750000000002,
+          "minY": -764.85699999999997,
+          "maxX": 2385,
+          "maxY": -50
+        },
+        "beamMark": "FWB1",
+        "beamMarkText": "FWB1(70x280)(FL-20)",
+        "markSourceHandle": "2A912B",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 12951.832,
+          "y": 4428.9139999999998
+        },
+        "markAnchorPoint": {
+          "x": 12951.832,
+          "y": 4428.9139999999998
+        },
+        "markInsertionPoint": {
+          "x": 12978.379000000001,
+          "y": 4182.8649999999998
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 70,
+          "depth": 280,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "FWB1(70x280)(FL-20)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 70,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0019",
+      "name": "Fb2",
+      "sourceHandle": "2A9063\u002B2A9065",
+      "sourceLayer": "BEAM",
+      "geometry": {
+        "startX": 1900,
+        "startY": -790,
+        "endX": 1900,
+        "endY": -120,
+        "width": 80,
+        "depth": 300,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "Fb2",
+        "comments": "Fb2-2"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 12520.172,
+          "y": 3952.096
+        },
+        "rawEnd": {
+          "x": 12520.172,
+          "y": 4622.0959999999995
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 12480.172,
+          "minY": 3952.096,
+          "maxX": 12560.172,
+          "maxY": 4622.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 1860,
+          "minY": -790,
+          "maxX": 1940,
+          "maxY": -120
+        },
+        "beamMark": "Fb2",
+        "beamMarkText": "Fb2-2",
+        "markSourceHandle": "2A906C",
+        "markSourceLayer": "b-TEXT",
+        "markRawPoint": {
+          "x": 12532.892,
+          "y": 4287.0959999999995
+        },
+        "markAnchorPoint": {
+          "x": 12532.892,
+          "y": 4287.0959999999995
+        },
+        "markInsertionPoint": {
+          "x": 12547.892,
+          "y": 4217.8109999999997
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 80,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "80 x 300 cm | \u5C0F\u5730\u6881(Fb\u958B\u982D\u8005)",
+          "matchedPrefix": "Fb",
+          "sourceRowIndex": 4
+        },
+        "originalScannedGeometry": {
+          "width": 80,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0020",
+      "name": "Fb2",
+      "sourceHandle": "2A9064\u002B2A9066",
+      "sourceLayer": "BEAM",
+      "geometry": {
+        "startX": 1900,
+        "startY": -1395.001,
+        "endX": 1900,
+        "endY": -910,
+        "width": 80,
+        "depth": 300,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "Fb2",
+        "comments": "Fb2-1"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 12520.172,
+          "y": 3347.0949999999998
+        },
+        "rawEnd": {
+          "x": 12520.172,
+          "y": 3832.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 12480.172,
+          "minY": 3347.0949999999998,
+          "maxX": 12560.172,
+          "maxY": 3832.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1860,
+          "minY": -1395.001,
+          "maxX": 1940,
+          "maxY": -910
+        },
+        "beamMark": "Fb2",
+        "beamMarkText": "Fb2-1",
+        "markSourceHandle": "2A906D",
+        "markSourceLayer": "b-TEXT",
+        "markRawPoint": {
+          "x": 12520.135,
+          "y": 3592.096
+        },
+        "markAnchorPoint": {
+          "x": 12520.135,
+          "y": 3592.096
+        },
+        "markInsertionPoint": {
+          "x": 12535.135,
+          "y": 3529.239
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 80,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "80 x 300 cm | \u5C0F\u5730\u6881(Fb\u958B\u982D\u8005)",
+          "matchedPrefix": "Fb",
+          "sourceRowIndex": 4
+        },
+        "originalScannedGeometry": {
+          "width": 80,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0021",
+      "name": "Fb1",
+      "sourceHandle": "2A906F\u002B2A9072",
+      "sourceLayer": "BEAM",
+      "geometry": {
+        "startX": 507.5,
+        "startY": -2240,
+        "endX": 507.5,
+        "endY": -1510,
+        "width": 80,
+        "depth": 300,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "Fb1",
+        "comments": "Fb1-1"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 11127.672,
+          "y": 2502.096
+        },
+        "rawEnd": {
+          "x": 11127.672,
+          "y": 3232.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 11087.672,
+          "minY": 2502.096,
+          "maxX": 11167.672,
+          "maxY": 3232.096
+        },
+        "relativeBoundingBox": {
+          "minX": 467.5,
+          "minY": -2240,
+          "maxX": 547.5,
+          "maxY": -1510
+        },
+        "beamMark": "Fb1",
+        "beamMarkText": "Fb1-1",
+        "markSourceHandle": "2A9077",
+        "markSourceLayer": "b-TEXT",
+        "markRawPoint": {
+          "x": 11142.672,
+          "y": 2877.096
+        },
+        "markAnchorPoint": {
+          "x": 11142.672,
+          "y": 2877.096
+        },
+        "markInsertionPoint": {
+          "x": 11157.672,
+          "y": 2817.096
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 80,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "80 x 300 cm | \u5C0F\u5730\u6881(Fb\u958B\u982D\u8005)",
+          "matchedPrefix": "Fb",
+          "sourceRowIndex": 4
+        },
+        "originalScannedGeometry": {
+          "width": 80,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0022",
+      "name": "Fb1",
+      "sourceHandle": "2A9070\u002B2A9073",
+      "sourceLayer": "BEAM",
+      "geometry": {
+        "startX": 507.5,
+        "startY": -1390,
+        "endX": 507.5,
+        "endY": -910,
+        "width": 80,
+        "depth": 300,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "Fb1",
+        "comments": "Fb1-2"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 11127.672,
+          "y": 3352.096
+        },
+        "rawEnd": {
+          "x": 11127.672,
+          "y": 3832.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 11087.672,
+          "minY": 3352.096,
+          "maxX": 11167.672,
+          "maxY": 3832.096
+        },
+        "relativeBoundingBox": {
+          "minX": 467.5,
+          "minY": -1390,
+          "maxX": 547.5,
+          "maxY": -910
+        },
+        "beamMark": "Fb1",
+        "beamMarkText": "Fb1-2",
+        "markSourceHandle": "2A9076",
+        "markSourceLayer": "b-TEXT",
+        "markRawPoint": {
+          "x": 11142.672,
+          "y": 3592.096
+        },
+        "markAnchorPoint": {
+          "x": 11142.672,
+          "y": 3592.096
+        },
+        "markInsertionPoint": {
+          "x": 11157.672,
+          "y": 3525.6680000000001
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 80,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "80 x 300 cm | \u5C0F\u5730\u6881(Fb\u958B\u982D\u8005)",
+          "matchedPrefix": "Fb",
+          "sourceRowIndex": 4
+        },
+        "originalScannedGeometry": {
+          "width": 80,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0023",
+      "name": "FG2",
+      "sourceHandle": "2A907C\u002B2A9080",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": -285,
+        "startY": -850,
+        "endX": -60,
+        "endY": -850,
+        "width": 120,
+        "depth": 300,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FG2",
+        "comments": "FG2-1"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 10335.172,
+          "y": 3892.096
+        },
+        "rawEnd": {
+          "x": 10560.172,
+          "y": 3892.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 10335.172,
+          "minY": 3832.096,
+          "maxX": 10560.172,
+          "maxY": 3952.096
+        },
+        "relativeBoundingBox": {
+          "minX": -285,
+          "minY": -910,
+          "maxX": -60,
+          "maxY": -790
+        },
+        "beamMark": "FG2",
+        "beamMarkText": "FG2-1",
+        "markSourceHandle": "2A9069",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 10476.516,
+          "y": 3975.3069999999998
+        },
+        "markAnchorPoint": {
+          "x": 10476.516,
+          "y": 3975.3069999999998
+        },
+        "markInsertionPoint": {
+          "x": 10412.23,
+          "y": 3960.3069999999998
+        },
+        "markDistance": 23.210999999999999,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+          "matchedPrefix": "FG",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0024",
+      "name": "FG2",
+      "sourceHandle": "2A907D\u002B2A9082",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 60,
+        "startY": -850,
+        "endX": 955,
+        "endY": -850,
+        "width": 120,
+        "depth": 300,
+        "rotationDegree": 180
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FG2",
+        "comments": "FG2-2"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 10680.172,
+          "y": 3892.096
+        },
+        "rawEnd": {
+          "x": 11575.172,
+          "y": 3892.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 10680.172,
+          "minY": 3832.096,
+          "maxX": 11575.172,
+          "maxY": 3952.096
+        },
+        "relativeBoundingBox": {
+          "minX": 60,
+          "minY": -910,
+          "maxX": 955,
+          "maxY": -790
+        },
+        "beamMark": "FG2",
+        "beamMarkText": "FG2-2",
+        "markSourceHandle": "2A904D",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 11187.672,
+          "y": 3857.096
+        },
+        "markAnchorPoint": {
+          "x": 11187.672,
+          "y": 3857.096
+        },
+        "markInsertionPoint": {
+          "x": 11116.958000000001,
+          "y": 3842.096
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+          "matchedPrefix": "FG",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0025",
+      "name": "FG2",
+      "sourceHandle": "2A907E\u002B2A9081",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1075,
+        "startY": -850,
+        "endX": 1570,
+        "endY": -850,
+        "width": 120,
+        "depth": 300,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FG2",
+        "comments": "FG2-3"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 11695.172,
+          "y": 3892.096
+        },
+        "rawEnd": {
+          "x": 12190.172,
+          "y": 3892.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 11695.172,
+          "minY": 3832.096,
+          "maxX": 12190.172,
+          "maxY": 3952.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1075,
+          "minY": -910,
+          "maxX": 1570,
+          "maxY": -790
+        },
+        "beamMark": "FG2",
+        "beamMarkText": "FG2-3",
+        "markSourceHandle": "2A904C",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 11930.172,
+          "y": 3857.096
+        },
+        "markAnchorPoint": {
+          "x": 11930.172,
+          "y": 3857.096
+        },
+        "markInsertionPoint": {
+          "x": 11859.458000000001,
+          "y": 3842.096
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+          "matchedPrefix": "FG",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0026",
+      "name": "FG2",
+      "sourceHandle": "2A907F\u002B2A9083",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1690,
+        "startY": -850,
+        "endX": 2385,
+        "endY": -850,
+        "width": 120,
+        "depth": 280,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FG2",
+        "comments": "FG2-4(120x280)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 12310.172,
+          "y": 3892.096
+        },
+        "rawEnd": {
+          "x": 13005.172,
+          "y": 3892.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 12310.172,
+          "minY": 3832.096,
+          "maxX": 13005.172,
+          "maxY": 3952.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1690,
+          "minY": -910,
+          "maxX": 2385,
+          "maxY": -790
+        },
+        "beamMark": "FG2",
+        "beamMarkText": "FG2-4(120x280)",
+        "markSourceHandle": "2A90B0",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 12765.457,
+          "y": 3915.25
+        },
+        "markAnchorPoint": {
+          "x": 12765.457,
+          "y": 3915.25
+        },
+        "markInsertionPoint": {
+          "x": 12580.457,
+          "y": 3902.393
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 280,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "FG2-4(120x280)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0027",
+      "name": "FG3",
+      "sourceHandle": "2A9084\u002B2A9088",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": -285,
+        "startY": -1450,
+        "endX": -60,
+        "endY": -1450,
+        "width": 120,
+        "depth": 300,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FG3",
+        "comments": "FG3-1"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 10335.172,
+          "y": 3292.096
+        },
+        "rawEnd": {
+          "x": 10560.172,
+          "y": 3292.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 10335.172,
+          "minY": 3232.096,
+          "maxX": 10560.172,
+          "maxY": 3352.096
+        },
+        "relativeBoundingBox": {
+          "minX": -285,
+          "minY": -1510,
+          "maxX": -60,
+          "maxY": -1390
+        },
+        "beamMark": "FG3",
+        "beamMarkText": "FG3-1",
+        "markSourceHandle": "2A906A",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 10469.66,
+          "y": 3374.9879999999998
+        },
+        "markAnchorPoint": {
+          "x": 10469.66,
+          "y": 3374.9879999999998
+        },
+        "markInsertionPoint": {
+          "x": 10405.374,
+          "y": 3359.9879999999998
+        },
+        "markDistance": 22.891999999999999,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+          "matchedPrefix": "FG",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0028",
+      "name": "FG3",
+      "sourceHandle": "2A9085\u002B2A9089",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 60,
+        "startY": -1450,
+        "endX": 955,
+        "endY": -1450,
+        "width": 120,
+        "depth": 300,
+        "rotationDegree": 180
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FG3",
+        "comments": "FG3-2"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 10680.172,
+          "y": 3292.096
+        },
+        "rawEnd": {
+          "x": 11575.172,
+          "y": 3292.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 10680.172,
+          "minY": 3232.096,
+          "maxX": 11575.172,
+          "maxY": 3352.096
+        },
+        "relativeBoundingBox": {
+          "minX": 60,
+          "minY": -1510,
+          "maxX": 955,
+          "maxY": -1390
+        },
+        "beamMark": "FG3",
+        "beamMarkText": "FG3-2",
+        "markSourceHandle": "2A904F",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 11187.672,
+          "y": 3257.096
+        },
+        "markAnchorPoint": {
+          "x": 11187.672,
+          "y": 3257.096
+        },
+        "markInsertionPoint": {
+          "x": 11116.958000000001,
+          "y": 3242.096
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+          "matchedPrefix": "FG",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0029",
+      "name": "FG3",
+      "sourceHandle": "2A9086\u002B2A908A",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1075,
+        "startY": -1450,
+        "endX": 1610,
+        "endY": -1450,
+        "width": 120,
+        "depth": 300,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FG3",
+        "comments": "FG3-3"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 11695.172,
+          "y": 3292.096
+        },
+        "rawEnd": {
+          "x": 12230.172,
+          "y": 3292.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 11695.172,
+          "minY": 3232.096,
+          "maxX": 12230.172,
+          "maxY": 3352.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1075,
+          "minY": -1510,
+          "maxX": 1610,
+          "maxY": -1390
+        },
+        "beamMark": "FG3",
+        "beamMarkText": "FG3-3",
+        "markSourceHandle": "2A9050",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 11987.672,
+          "y": 3257.096
+        },
+        "markAnchorPoint": {
+          "x": 11987.672,
+          "y": 3257.096
+        },
+        "markInsertionPoint": {
+          "x": 11916.958000000001,
+          "y": 3242.096
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+          "matchedPrefix": "FG",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0030",
+      "name": "FG3",
+      "sourceHandle": "2A9087\u002B2A908B",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1690,
+        "startY": -1455.001,
+        "endX": 2384.9929999999999,
+        "endY": -1455.001,
+        "width": 120,
+        "depth": 300,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FG3",
+        "comments": "FG3-4"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 12310.172,
+          "y": 3287.0949999999998
+        },
+        "rawEnd": {
+          "x": 13005.165000000001,
+          "y": 3287.0949999999998
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 12310.172,
+          "minY": 3227.0949999999998,
+          "maxX": 13005.172,
+          "maxY": 3347.0949999999998
+        },
+        "relativeBoundingBox": {
+          "minX": 1690,
+          "minY": -1515.001,
+          "maxX": 2385,
+          "maxY": -1395.001
+        },
+        "beamMark": "FG3",
+        "beamMarkText": "FG3-4",
+        "markSourceHandle": "2A9051",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 12642.679,
+          "y": 3278.0929999999998
+        },
+        "markAnchorPoint": {
+          "x": 12642.679,
+          "y": 3278.0929999999998
+        },
+        "markInsertionPoint": {
+          "x": 12571.251,
+          "y": 3263.0929999999998
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+          "matchedPrefix": "FG",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0031",
+      "name": "FG5",
+      "sourceHandle": "2A908C\u002B2A9090@markSplit1",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": -255,
+        "startY": -2825,
+        "endX": 0,
+        "endY": -2825,
+        "width": 150,
+        "depth": 300,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FG5",
+        "comments": "FG5-1(150x300)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 10365.172,
+          "y": 1917.096
+        },
+        "rawEnd": {
+          "x": 10620.172,
+          "y": 1917.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 10365.172,
+          "minY": 1842.096,
+          "maxX": 10620.172,
+          "maxY": 1992.096
+        },
+        "relativeBoundingBox": {
+          "minX": -255,
+          "minY": -2900,
+          "maxX": 0,
+          "maxY": -2750
+        },
+        "beamMark": "FG5",
+        "beamMarkText": "FG5-1(150x300)",
+        "markSourceHandle": "2A907B",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 10456.406000000001,
+          "y": 1942.3309999999999
+        },
+        "markAnchorPoint": {
+          "x": 10456.406000000001,
+          "y": 1942.3309999999999
+        },
+        "markInsertionPoint": {
+          "x": 10274.263000000001,
+          "y": 1929.4739999999999
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 150,
+          "depth": 300,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "FG5-1(150x300)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 150,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0032",
+      "name": "FG5",
+      "sourceHandle": "2A908C\u002B2A9090@markSplit2",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 0,
+        "startY": -2825,
+        "endX": 1012.5,
+        "endY": -2825,
+        "width": 150,
+        "depth": 300,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FG5",
+        "comments": "FG5-2(150x300)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 10620.172,
+          "y": 1917.096
+        },
+        "rawEnd": {
+          "x": 11632.672,
+          "y": 1917.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 10620.172,
+          "minY": 1842.096,
+          "maxX": 11632.672,
+          "maxY": 1992.096
+        },
+        "relativeBoundingBox": {
+          "minX": 0,
+          "minY": -2900,
+          "maxX": 1012.5,
+          "maxY": -2750
+        },
+        "beamMark": "FG5",
+        "beamMarkText": "FG5-2(150x300)",
+        "markSourceHandle": "2A9078",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 11019.936,
+          "y": 1927.269
+        },
+        "markAnchorPoint": {
+          "x": 11019.936,
+          "y": 1927.269
+        },
+        "markInsertionPoint": {
+          "x": 10834.936,
+          "y": 1914.412
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 150,
+          "depth": 300,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "FG5-2(150x300)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 150,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0033",
+      "name": "FG5",
+      "sourceHandle": "2A908C\u002B2A9090@markSplit3",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1012.5,
+        "startY": -2825,
+        "endX": 1682.5,
+        "endY": -2825,
+        "width": 150,
+        "depth": 300,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FG5",
+        "comments": "FG5-3(150x300)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 11632.672,
+          "y": 1917.096
+        },
+        "rawEnd": {
+          "x": 12302.672,
+          "y": 1917.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 11632.672,
+          "minY": 1842.096,
+          "maxX": 12302.672,
+          "maxY": 1992.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1012.5,
+          "minY": -2900,
+          "maxX": 1682.5,
+          "maxY": -2750
+        },
+        "beamMark": "FG5",
+        "beamMarkText": "FG5-3(150x300)",
+        "markSourceHandle": "2A9079",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 12000.487999999999,
+          "y": 1945.0350000000001
+        },
+        "markAnchorPoint": {
+          "x": 12000.487999999999,
+          "y": 1945.0350000000001
+        },
+        "markInsertionPoint": {
+          "x": 11815.487999999999,
+          "y": 1932.1780000000001
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 150,
+          "depth": 300,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "FG5-3(150x300)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 150,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0034",
+      "name": "FG5",
+      "sourceHandle": "2A908C\u002B2A9090@markSplit4",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1682.5,
+        "startY": -2825,
+        "endX": 1985,
+        "endY": -2825,
+        "width": 150,
+        "depth": 300,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FG5",
+        "comments": "FG5-4(150x300)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 12302.672,
+          "y": 1917.096
+        },
+        "rawEnd": {
+          "x": 12605.172,
+          "y": 1917.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 12302.672,
+          "minY": 1842.096,
+          "maxX": 12605.172,
+          "maxY": 1992.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1682.5,
+          "minY": -2900,
+          "maxX": 1985,
+          "maxY": -2750
+        },
+        "beamMark": "FG5",
+        "beamMarkText": "FG5-4(150x300)",
+        "markSourceHandle": "2A907A",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 12487.486000000001,
+          "y": 1947.4480000000001
+        },
+        "markAnchorPoint": {
+          "x": 12487.486000000001,
+          "y": 1947.4480000000001
+        },
+        "markInsertionPoint": {
+          "x": 12302.486000000001,
+          "y": 1934.5909999999999
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 150,
+          "depth": 300,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "FG5-4(150x300)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 150,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0035",
+      "name": "FBA",
+      "sourceHandle": "2A9091\u002B2A9092",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": -10,
+        "startY": -2750,
+        "endX": -10,
+        "endY": -2360,
+        "width": 120,
+        "depth": 300,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FBA",
+        "comments": "FBA-2"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 10610.172,
+          "y": 1992.096
+        },
+        "rawEnd": {
+          "x": 10610.172,
+          "y": 2382.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 10550.172,
+          "minY": 1992.096,
+          "maxX": 10670.172,
+          "maxY": 2382.096
+        },
+        "relativeBoundingBox": {
+          "minX": -70,
+          "minY": -2750,
+          "maxX": 50,
+          "maxY": -2360
+        },
+        "beamMark": "FBA",
+        "beamMarkText": "FBA-2",
+        "markSourceHandle": "2A912A",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 10586.209000000001,
+          "y": 2180.0250000000001
+        },
+        "markAnchorPoint": {
+          "x": 10586.209000000001,
+          "y": 2180.0250000000001
+        },
+        "markInsertionPoint": {
+          "x": 10601.209000000001,
+          "y": 2107.8829999999998
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+          "matchedPrefix": "FB",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0036",
+      "name": "FG4",
+      "sourceHandle": "2A9093\u002B2A9097",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": -285,
+        "startY": -2300,
+        "endX": -60,
+        "endY": -2300,
+        "width": 120,
+        "depth": 300,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FG4",
+        "comments": "FG4-1"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 10335.172,
+          "y": 2442.096
+        },
+        "rawEnd": {
+          "x": 10560.172,
+          "y": 2442.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 10335.172,
+          "minY": 2382.096,
+          "maxX": 10560.172,
+          "maxY": 2502.096
+        },
+        "relativeBoundingBox": {
+          "minX": -285,
+          "minY": -2360,
+          "maxX": -60,
+          "maxY": -2240
+        },
+        "beamMark": "FG4",
+        "beamMarkText": "FG4-1",
+        "markSourceHandle": "2A904E",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 10437.459999999999,
+          "y": 2404.8000000000002
+        },
+        "markAnchorPoint": {
+          "x": 10437.459999999999,
+          "y": 2404.8000000000002
+        },
+        "markInsertionPoint": {
+          "x": 10373.174000000001,
+          "y": 2389.8000000000002
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+          "matchedPrefix": "FG",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0037",
+      "name": "FG4",
+      "sourceHandle": "2A9094\u002B2A9098",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 50,
+        "startY": -2300,
+        "endX": 955,
+        "endY": -2300,
+        "width": 120,
+        "depth": 300,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FG4",
+        "comments": "FG4-2"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 10670.172,
+          "y": 2442.096
+        },
+        "rawEnd": {
+          "x": 11575.172,
+          "y": 2442.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 10670.172,
+          "minY": 2382.096,
+          "maxX": 11575.172,
+          "maxY": 2502.096
+        },
+        "relativeBoundingBox": {
+          "minX": 50,
+          "minY": -2360,
+          "maxX": 955,
+          "maxY": -2240
+        },
+        "beamMark": "FG4",
+        "beamMarkText": "FG4-2",
+        "markSourceHandle": "2A906B",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 11112.672,
+          "y": 2427.096
+        },
+        "markAnchorPoint": {
+          "x": 11112.672,
+          "y": 2427.096
+        },
+        "markInsertionPoint": {
+          "x": 11041.958000000001,
+          "y": 2412.096
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+          "matchedPrefix": "FG",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0038",
+      "name": "FG4",
+      "sourceHandle": "2A9095\u002B2A9099",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1075,
+        "startY": -2300,
+        "endX": 1610,
+        "endY": -2300,
+        "width": 120,
+        "depth": 300,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FG4",
+        "comments": "FG4-3"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 11695.172,
+          "y": 2442.096
+        },
+        "rawEnd": {
+          "x": 12230.172,
+          "y": 2442.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 11695.172,
+          "minY": 2382.096,
+          "maxX": 12230.172,
+          "maxY": 2502.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1075,
+          "minY": -2360,
+          "maxX": 1610,
+          "maxY": -2240
+        },
+        "beamMark": "FG4",
+        "beamMarkText": "FG4-3",
+        "markSourceHandle": "2A9053",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 11930.767,
+          "y": 2427.096
+        },
+        "markAnchorPoint": {
+          "x": 11930.767,
+          "y": 2427.096
+        },
+        "markInsertionPoint": {
+          "x": 11860.052,
+          "y": 2412.096
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+          "matchedPrefix": "FG",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0039",
+      "name": "FG4",
+      "sourceHandle": "2A9096\u002B2A909A",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1730,
+        "startY": -2300,
+        "endX": 2000,
+        "endY": -2300,
+        "width": 120,
+        "depth": 300,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FG4",
+        "comments": "FG4-4"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 12350.172,
+          "y": 2442.096
+        },
+        "rawEnd": {
+          "x": 12620.172,
+          "y": 2442.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 12350.172,
+          "minY": 2382.096,
+          "maxX": 12620.172,
+          "maxY": 2502.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1730,
+          "minY": -2360,
+          "maxX": 2000,
+          "maxY": -2240
+        },
+        "beamMark": "FG4",
+        "beamMarkText": "FG4-4",
+        "markSourceHandle": "2A9052",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 12462.672,
+          "y": 2427.096
+        },
+        "markAnchorPoint": {
+          "x": 12462.672,
+          "y": 2427.096
+        },
+        "markInsertionPoint": {
+          "x": 12391.243,
+          "y": 2412.096
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+          "matchedPrefix": "FG",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0040",
+      "name": "FBB",
+      "sourceHandle": "2A909B\u002B2A909F",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1015,
+        "startY": -790,
+        "endX": 1015,
+        "endY": -50,
+        "width": 120,
+        "depth": 300,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FBB",
+        "comments": "FBB-5"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 11635.172,
+          "y": 3952.096
+        },
+        "rawEnd": {
+          "x": 11635.172,
+          "y": 4692.0959999999995
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 11575.172,
+          "minY": 3952.096,
+          "maxX": 11695.172,
+          "maxY": 4692.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 955,
+          "minY": -790,
+          "maxX": 1075,
+          "maxY": -50
+        },
+        "beamMark": "FBB",
+        "beamMarkText": "FBB-5",
+        "markSourceHandle": "2A9133",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 11670.172,
+          "y": 4395.8670000000002
+        },
+        "markAnchorPoint": {
+          "x": 11670.172,
+          "y": 4395.8670000000002
+        },
+        "markInsertionPoint": {
+          "x": 11685.172,
+          "y": 4324.4380000000001
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+          "matchedPrefix": "FB",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0041",
+      "name": "FBB",
+      "sourceHandle": "2A909C\u002B2A90A0",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1015,
+        "startY": -1390,
+        "endX": 1015,
+        "endY": -910,
+        "width": 120,
+        "depth": 300,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FBB",
+        "comments": "FBB-4"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 11635.172,
+          "y": 3352.096
+        },
+        "rawEnd": {
+          "x": 11635.172,
+          "y": 3832.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 11575.172,
+          "minY": 3352.096,
+          "maxX": 11695.172,
+          "maxY": 3832.096
+        },
+        "relativeBoundingBox": {
+          "minX": 955,
+          "minY": -1390,
+          "maxX": 1075,
+          "maxY": -910
+        },
+        "beamMark": "FBB",
+        "beamMarkText": "FBB-4",
+        "markSourceHandle": "2A9137",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 11670.172,
+          "y": 3592.096
+        },
+        "markAnchorPoint": {
+          "x": 11670.172,
+          "y": 3592.096
+        },
+        "markInsertionPoint": {
+          "x": 11685.172,
+          "y": 3519.9540000000002
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+          "matchedPrefix": "FB",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0042",
+      "name": "FBB",
+      "sourceHandle": "2A909D\u002B2A90A1",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1015,
+        "startY": -2240,
+        "endX": 1015,
+        "endY": -1510,
+        "width": 120,
+        "depth": 300,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FBB",
+        "comments": "FBB-3"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 11635.172,
+          "y": 2502.096
+        },
+        "rawEnd": {
+          "x": 11635.172,
+          "y": 3232.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 11575.172,
+          "minY": 2502.096,
+          "maxX": 11695.172,
+          "maxY": 3232.096
+        },
+        "relativeBoundingBox": {
+          "minX": 955,
+          "minY": -2240,
+          "maxX": 1075,
+          "maxY": -1510
+        },
+        "beamMark": "FBB",
+        "beamMarkText": "FBB-3",
+        "markSourceHandle": "2A9135",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 11670.172,
+          "y": 2877.096
+        },
+        "markAnchorPoint": {
+          "x": 11670.172,
+          "y": 2877.096
+        },
+        "markInsertionPoint": {
+          "x": 11685.172,
+          "y": 2805.6680000000001
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+          "matchedPrefix": "FB",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0043",
+      "name": "FBB",
+      "sourceHandle": "2A909E\u002B2A90A2",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1015,
+        "startY": -2750,
+        "endX": 1015,
+        "endY": -2360,
+        "width": 120,
+        "depth": 300,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FBB",
+        "comments": "FBB-2"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 11635.172,
+          "y": 1992.096
+        },
+        "rawEnd": {
+          "x": 11635.172,
+          "y": 2382.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 11575.172,
+          "minY": 1992.096,
+          "maxX": 11695.172,
+          "maxY": 2382.096
+        },
+        "relativeBoundingBox": {
+          "minX": 955,
+          "minY": -2750,
+          "maxX": 1075,
+          "maxY": -2360
+        },
+        "beamMark": "FBB",
+        "beamMarkText": "FBB-2",
+        "markSourceHandle": "2A9129",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 11669.371999999999,
+          "y": 2172.096
+        },
+        "markAnchorPoint": {
+          "x": 11669.371999999999,
+          "y": 2172.096
+        },
+        "markInsertionPoint": {
+          "x": 11684.371999999999,
+          "y": 2100.6680000000001
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+          "matchedPrefix": "FB",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0044",
+      "name": "FBC",
+      "sourceHandle": "2A90A3\u002B2A90A4@markSplit1",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1630,
+        "startY": -1395.001,
+        "endX": 1630,
+        "endY": -850,
+        "width": 120,
+        "depth": 300,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FBC",
+        "comments": "FBC-4"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 12250.172,
+          "y": 3347.0949999999998
+        },
+        "rawEnd": {
+          "x": 12250.172,
+          "y": 3892.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 12190.172,
+          "minY": 3347.0949999999998,
+          "maxX": 12310.172,
+          "maxY": 3892.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1570,
+          "minY": -1395.001,
+          "maxX": 1690,
+          "maxY": -850
+        },
+        "beamMark": "FBC",
+        "beamMarkText": "FBC-4",
+        "markSourceHandle": "2A9138",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 12285.172,
+          "y": 3592.096
+        },
+        "markAnchorPoint": {
+          "x": 12285.172,
+          "y": 3592.096
+        },
+        "markInsertionPoint": {
+          "x": 12300.172,
+          "y": 3519.9540000000002
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+          "matchedPrefix": "FB",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0045",
+      "name": "FBC",
+      "sourceHandle": "2A90A3\u002B2A90A4@markSplit2",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1630,
+        "startY": -850,
+        "endX": 1630,
+        "endY": -50,
+        "width": 120,
+        "depth": 300,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FBC",
+        "comments": "FBC-5"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 12250.172,
+          "y": 3892.096
+        },
+        "rawEnd": {
+          "x": 12250.172,
+          "y": 4692.0959999999995
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 12190.172,
+          "minY": 3892.096,
+          "maxX": 12310.172,
+          "maxY": 4692.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 1570,
+          "minY": -850,
+          "maxX": 1690,
+          "maxY": -50
+        },
+        "beamMark": "FBC",
+        "beamMarkText": "FBC-5",
+        "markSourceHandle": "2A9134",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 12285.172,
+          "y": 4366.8909999999996
+        },
+        "markAnchorPoint": {
+          "x": 12285.172,
+          "y": 4366.8909999999996
+        },
+        "markInsertionPoint": {
+          "x": 12300.172,
+          "y": 4295.4629999999997
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+          "matchedPrefix": "FB",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0046",
+      "name": "FBC",
+      "sourceHandle": "2A90A6\u002B2A90A8",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1670,
+        "startY": -2750,
+        "endX": 1670,
+        "endY": -2360,
+        "width": 120,
+        "depth": 300,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FBC",
+        "comments": "FBC-2"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 12290.172,
+          "y": 1992.096
+        },
+        "rawEnd": {
+          "x": 12290.172,
+          "y": 2382.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 12230.172,
+          "minY": 1992.096,
+          "maxX": 12350.172,
+          "maxY": 2382.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1610,
+          "minY": -2750,
+          "maxX": 1730,
+          "maxY": -2360
+        },
+        "beamMark": "FBC",
+        "beamMarkText": "FBC-2",
+        "markSourceHandle": "2A9132",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 12324.371999999999,
+          "y": 2172.096
+        },
+        "markAnchorPoint": {
+          "x": 12324.371999999999,
+          "y": 2172.096
+        },
+        "markInsertionPoint": {
+          "x": 12339.371999999999,
+          "y": 2100.6680000000001
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+          "matchedPrefix": "FB",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0047",
+      "name": "FBC",
+      "sourceHandle": "2A90A7\u002B2A90A9",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1670,
+        "startY": -2240,
+        "endX": 1670,
+        "endY": -1510,
+        "width": 120,
+        "depth": 300,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FBC",
+        "comments": "FBC-3"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 12290.172,
+          "y": 2502.096
+        },
+        "rawEnd": {
+          "x": 12290.172,
+          "y": 3232.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 12230.172,
+          "minY": 2502.096,
+          "maxX": 12350.172,
+          "maxY": 3232.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1610,
+          "minY": -2240,
+          "maxX": 1730,
+          "maxY": -1510
+        },
+        "beamMark": "FBC",
+        "beamMarkText": "FBC-3",
+        "markSourceHandle": "2A9136",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 12322.114,
+          "y": 3059.8690000000001
+        },
+        "markAnchorPoint": {
+          "x": 12322.114,
+          "y": 3059.8690000000001
+        },
+        "markInsertionPoint": {
+          "x": 12337.114,
+          "y": 2988.4409999999998
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+          "matchedPrefix": "FB",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0048",
+      "name": "FBA",
+      "sourceHandle": "2A90AA\u002B2A90AD",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 0,
+        "startY": -2240,
+        "endX": 0,
+        "endY": -1510,
+        "width": 120,
+        "depth": 300,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FBA",
+        "comments": "FBA-3"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 10620.172,
+          "y": 2502.096
+        },
+        "rawEnd": {
+          "x": 10620.172,
+          "y": 3232.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 10560.172,
+          "minY": 2502.096,
+          "maxX": 10680.172,
+          "maxY": 3232.096
+        },
+        "relativeBoundingBox": {
+          "minX": -60,
+          "minY": -2240,
+          "maxX": 60,
+          "maxY": -1510
+        },
+        "beamMark": "FBA",
+        "beamMarkText": "FBA-3",
+        "markSourceHandle": "2A9139",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 10655.172,
+          "y": 2877.096
+        },
+        "markAnchorPoint": {
+          "x": 10655.172,
+          "y": 2877.096
+        },
+        "markInsertionPoint": {
+          "x": 10670.172,
+          "y": 2804.9540000000002
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+          "matchedPrefix": "FB",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0049",
+      "name": "FBA",
+      "sourceHandle": "2A90AB\u002B2A90AE",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 0,
+        "startY": -1390,
+        "endX": 0,
+        "endY": -910,
+        "width": 120,
+        "depth": 300,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FBA",
+        "comments": "FBA-4"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 10620.172,
+          "y": 3352.096
+        },
+        "rawEnd": {
+          "x": 10620.172,
+          "y": 3832.096
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 10560.172,
+          "minY": 3352.096,
+          "maxX": 10680.172,
+          "maxY": 3832.096
+        },
+        "relativeBoundingBox": {
+          "minX": -60,
+          "minY": -1390,
+          "maxX": 60,
+          "maxY": -910
+        },
+        "beamMark": "FBA",
+        "beamMarkText": "FBA-4",
+        "markSourceHandle": "2A913A",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 10655.172,
+          "y": 3592.096
+        },
+        "markAnchorPoint": {
+          "x": 10655.172,
+          "y": 3592.096
+        },
+        "markInsertionPoint": {
+          "x": 10670.172,
+          "y": 3519.239
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+          "matchedPrefix": "FB",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0050",
+      "name": "FBA",
+      "sourceHandle": "2A90AC\u002B2A90AF",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 0,
+        "startY": -790,
+        "endX": 0,
+        "endY": -50,
+        "width": 120,
+        "depth": 300,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "FBA",
+        "comments": "FBA-5"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 10620.172,
+          "y": 3952.096
+        },
+        "rawEnd": {
+          "x": 10620.172,
+          "y": 4692.0959999999995
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 10560.172,
+          "minY": 3952.096,
+          "maxX": 10680.172,
+          "maxY": 4692.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": -60,
+          "minY": -790,
+          "maxX": 60,
+          "maxY": -50
+        },
+        "beamMark": "FBA",
+        "beamMarkText": "FBA-5",
+        "markSourceHandle": "2A913B",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 10655.172,
+          "y": 4322.0959999999995
+        },
+        "markAnchorPoint": {
+          "x": 10655.172,
+          "y": 4322.0959999999995
+        },
+        "markInsertionPoint": {
+          "x": 10670.172,
+          "y": 4249.9539999999997
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 120,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "120 x 300 cm | \u5730\u6881(FG\u6216FB\u958B\u982D\u8005)",
+          "matchedPrefix": "FB",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 120,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0051",
+      "name": "Fb1",
+      "sourceHandle": "2A91C2\u002B2A91C3",
+      "sourceLayer": "BEAM",
+      "geometry": {
+        "startX": 507.5,
+        "startY": -790,
+        "endX": 507.5,
+        "endY": -120,
+        "width": 80,
+        "depth": 300,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B5F",
+        "baseOffset": 0,
+        "floorName": "B5F",
+        "mark": "Fb1",
+        "comments": "Fb1-3"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 11127.672,
+          "y": 3952.096
+        },
+        "rawEnd": {
+          "x": 11127.672,
+          "y": 4622.0959999999995
+        },
+        "origin": {
+          "x": 10620.172,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 11087.672,
+          "minY": 3952.096,
+          "maxX": 11167.672,
+          "maxY": 4622.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 467.5,
+          "minY": -790,
+          "maxX": 547.5,
+          "maxY": -120
+        },
+        "beamMark": "Fb1",
+        "beamMarkText": "Fb1-3",
+        "markSourceHandle": "2A9075",
+        "markSourceLayer": "b-TEXT",
+        "markRawPoint": {
+          "x": 11142.672,
+          "y": 4287.0959999999995
+        },
+        "markAnchorPoint": {
+          "x": 11142.672,
+          "y": 4287.0959999999995
+        },
+        "markInsertionPoint": {
+          "x": 11157.672,
+          "y": 4220.6679999999997
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 80,
+          "depth": 300,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "80 x 300 cm | \u5C0F\u5730\u6881(Fb\u958B\u982D\u8005)",
+          "matchedPrefix": "Fb",
+          "sourceRowIndex": 4
+        },
+        "originalScannedGeometry": {
+          "width": 80,
+          "depth": 60
+        }
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "handle": "2A9055#0",
+      "layer": "GIRDER",
+      "reason": "Beam boundary segment was not paired."
+    },
+    {
+      "handle": "2A905A#0",
+      "layer": "GIRDER",
+      "reason": "Beam boundary segment was not paired."
+    },
+    {
+      "handle": "2A905B#0",
+      "layer": "GIRDER",
+      "reason": "Beam boundary segment was not paired."
+    },
+    {
+      "handle": "2A905B#1",
+      "layer": "GIRDER",
+      "reason": "Beam boundary segment was not paired."
+    },
+    {
+      "handle": "2A905C#0",
+      "layer": "GIRDER",
+      "reason": "Beam boundary segment was not paired."
+    },
+    {
+      "handle": "2A905E#0",
+      "layer": "GIRDER",
+      "reason": "Beam boundary segment was not paired."
+    },
+    {
+      "handle": "2A9061#0",
+      "layer": "GIRDER",
+      "reason": "Beam boundary segment was not paired."
+    },
+    {
+      "handle": "2A908D",
+      "layer": "GIRDER",
+      "reason": "Beam boundary segment was not paired."
+    },
+    {
+      "handle": "2A908E",
+      "layer": "GIRDER",
+      "reason": "Beam boundary segment was not paired."
+    },
+    {
+      "handle": "2A908F",
+      "layer": "GIRDER",
+      "reason": "Beam boundary segment was not paired."
+    },
+    {
+      "handle": "2A90A5",
+      "layer": "GIRDER",
+      "reason": "Beam boundary segment was not paired."
+    },
+    {
+      "handle": "2A90B2",
+      "layer": "GIRDER",
+      "reason": "Beam boundary segment was not paired."
+    }
+  ]
+}

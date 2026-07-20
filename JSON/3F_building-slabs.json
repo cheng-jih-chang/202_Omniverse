@@ -1,0 +1,3631 @@
+{
+  "schemaVersion": "1.0",
+  "unit": "cm",
+  "source": {
+    "application": "CadToBuilding.CadExchangeToBuildingHost",
+    "drawingName": "PLAN",
+    "exportedAt": "2026-07-08T00:38:05Z"
+  },
+  "coordinateReference": {
+    "originType": "GridIntersection",
+    "horizontalGrid": "1",
+    "verticalGrid": "A",
+    "originX": 74180.101999999999,
+    "originY": 4742.0959999999995,
+    "unit": "cm",
+    "boundaryXRule": "rawX - originX",
+    "boundaryYRule": "rawY - originY"
+  },
+  "floor": {
+    "name": "3F",
+    "sourceLayer": "FLOOR",
+    "frameHandle": "37834C",
+    "textHandle": "37835C",
+    "boundingBox": {
+      "minX": 73172.576000000001,
+      "minY": -428.20600000000002,
+      "maxX": 76998.343999999997,
+      "maxY": 5325.6000000000004
+    }
+  },
+  "slabTextFrameExtraction": {
+    "sourceLayer": "FLOOR-BEAM-TEXT",
+    "floorName": "3F",
+    "foundFrames": 1,
+    "foundTexts": 12,
+    "foundRows": 6,
+    "rows": [
+      {
+        "rowIndex": 1,
+        "anchorY": 415.08800000000002,
+        "combinedText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+        "items": [
+          {
+            "frameHandle": "3783DB",
+            "textHandle": "3783E5",
+            "rawText": "\u6A13\u7248\u539A\u5EA6",
+            "position": {
+              "x": 74957.078999999998,
+              "y": 415.08800000000002
+            }
+          },
+          {
+            "frameHandle": "3783DB",
+            "textHandle": "3783EA",
+            "rawText": "15 cm",
+            "position": {
+              "x": 75549.387000000002,
+              "y": 415.08800000000002
+            }
+          }
+        ]
+      },
+      {
+        "rowIndex": 2,
+        "anchorY": 323.93900000000002,
+        "combinedText": "\u5927\u6881(G\u6216CG\u958B\u982D\u8005) | 80 x 100 cm",
+        "items": [
+          {
+            "frameHandle": "3783DB",
+            "textHandle": "3783E3",
+            "rawText": "\u5927\u6881(G\u6216CG\u958B\u982D\u8005)",
+            "position": {
+              "x": 74955.614000000001,
+              "y": 322.79000000000002
+            }
+          },
+          {
+            "frameHandle": "3783DB",
+            "textHandle": "3783E8",
+            "rawText": "80 x 100 cm",
+            "position": {
+              "x": 75357.721000000005,
+              "y": 325.08800000000002
+            }
+          }
+        ]
+      },
+      {
+        "rowIndex": 3,
+        "anchorY": 233.93899999999999,
+        "combinedText": "\u5927\u6881(B\u6216CB\u958B\u982D\u8005) | 80 x 100 cm",
+        "items": [
+          {
+            "frameHandle": "3783DB",
+            "textHandle": "3783ED",
+            "rawText": "\u5927\u6881(B\u6216CB\u958B\u982D\u8005)",
+            "position": {
+              "x": 74955.614000000001,
+              "y": 232.78999999999999
+            }
+          },
+          {
+            "frameHandle": "3783DB",
+            "textHandle": "3783EE",
+            "rawText": "80 x 100 cm",
+            "position": {
+              "x": 75357.721000000005,
+              "y": 235.08799999999999
+            }
+          }
+        ]
+      },
+      {
+        "rowIndex": 4,
+        "anchorY": 143.93899999999999,
+        "combinedText": "\u5C0F\u6881(b\u6216cb\u958B\u982D\u8005) | 35 x 75 cm",
+        "items": [
+          {
+            "frameHandle": "3783DB",
+            "textHandle": "3783E6",
+            "rawText": "\u5C0F\u6881(b\u6216cb\u958B\u982D\u8005)",
+            "position": {
+              "x": 74955.614000000001,
+              "y": 142.78999999999999
+            }
+          },
+          {
+            "frameHandle": "3783DB",
+            "textHandle": "3783E7",
+            "rawText": "35 x 75 cm",
+            "position": {
+              "x": 75384.387000000002,
+              "y": 145.08799999999999
+            }
+          }
+        ]
+      },
+      {
+        "rowIndex": 5,
+        "anchorY": 54.192,
+        "combinedText": "\u5C0F\u6881(k\u6216ck\u958B\u982D\u8005) | 30 x 60 cm",
+        "items": [
+          {
+            "frameHandle": "3783DB",
+            "textHandle": "3783F0",
+            "rawText": "\u5C0F\u6881(k\u6216ck\u958B\u982D\u8005)",
+            "position": {
+              "x": 74958.607000000004,
+              "y": 50.231000000000002
+            }
+          },
+          {
+            "frameHandle": "3783DB",
+            "textHandle": "3783F1",
+            "rawText": "30 x 60 cm",
+            "position": {
+              "x": 75389.514999999999,
+              "y": 58.154000000000003
+            }
+          }
+        ]
+      },
+      {
+        "rowIndex": 6,
+        "anchorY": -36.061,
+        "combinedText": "\u5C0F\u6881(g\u6216cg\u958B\u982D\u8005) | 25 x 50 cm",
+        "items": [
+          {
+            "frameHandle": "3783DB",
+            "textHandle": "3783DA",
+            "rawText": "\u5C0F\u6881(g\u6216cg\u958B\u982D\u8005)",
+            "position": {
+              "x": 74955.614000000001,
+              "y": -37.210000000000001
+            }
+          },
+          {
+            "frameHandle": "3783DB",
+            "textHandle": "3783E4",
+            "rawText": "25 x 50 cm",
+            "position": {
+              "x": 75384.387000000002,
+              "y": -34.911999999999999
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "slabThicknessRules": [
+    {
+      "target": "Default",
+      "thickness": 15,
+      "unit": "cm",
+      "sourceRowIndex": 1,
+      "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm"
+    }
+  ],
+  "elements": [
+    {
+      "type": "Slab",
+      "id": "SLAB-0001",
+      "name": "S1a",
+      "sourceHandle": "661F2",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 50,
+            "y": -2330
+          },
+          {
+            "x": 50,
+            "y": -2475
+          },
+          {
+            "x": 965,
+            "y": -2475
+          },
+          {
+            "x": 965,
+            "y": -2330
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S1a",
+        "comments": "S1a"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "5545A",
+          "1CA930",
+          "55462",
+          "27EE44"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "BEAM"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 132674.978,
+        "area": 132674.978,
+        "boundaryPointCount": 4,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0002",
+      "name": "S1",
+      "sourceHandle": "6624E",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 1640,
+            "y": -1656.3
+          },
+          {
+            "x": 1640,
+            "y": -1500
+          },
+          {
+            "x": 1620,
+            "y": -1500
+          },
+          {
+            "x": 1600,
+            "y": -1500
+          },
+          {
+            "x": 1600,
+            "y": -1490
+          },
+          {
+            "x": 1090,
+            "y": -1490
+          },
+          {
+            "x": 1075,
+            "y": -1495
+          },
+          {
+            "x": 1065,
+            "y": -1495
+          },
+          {
+            "x": 1065,
+            "y": -1656.3
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S1",
+        "comments": "S1"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55468",
+          "555BA",
+          "206A5C",
+          "210587",
+          "206A87",
+          "555C1",
+          "1F07DE",
+          "660A8"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "COLUMN4",
+          "COLUMN6",
+          "BEAM"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 95135.010999999999,
+        "area": 95135.010999999999,
+        "boundaryPointCount": 9,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0003",
+      "name": "CS3a",
+      "sourceHandle": "66255",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 1185,
+            "y": -895
+          },
+          {
+            "x": 1155,
+            "y": -895
+          },
+          {
+            "x": 1155,
+            "y": -1255
+          },
+          {
+            "x": 1155,
+            "y": -1322.5
+          },
+          {
+            "x": 1155,
+            "y": -1332.5
+          },
+          {
+            "x": 1155,
+            "y": -1400
+          },
+          {
+            "x": 1075,
+            "y": -1405
+          },
+          {
+            "x": 1090,
+            "y": -1410
+          },
+          {
+            "x": 1600,
+            "y": -1410
+          },
+          {
+            "x": 1600,
+            "y": -1400
+          },
+          {
+            "x": 1620,
+            "y": -1400
+          },
+          {
+            "x": 1620,
+            "y": -1130
+          },
+          {
+            "x": 1595,
+            "y": -1130
+          },
+          {
+            "x": 1595,
+            "y": -1080
+          },
+          {
+            "x": 1620,
+            "y": -1080
+          },
+          {
+            "x": 1620,
+            "y": -900
+          },
+          {
+            "x": 1600,
+            "y": -895
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "CS3a",
+        "comments": "CS3a"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55446",
+          "662DA",
+          "1522ED",
+          "206A87",
+          "5544C",
+          "206A5C",
+          "1CE1D8",
+          "1332E5",
+          "206A44"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "BEAM",
+          "SIDELINE",
+          "COLUMN6"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 238537.45999999999,
+        "area": 238537.45999999999,
+        "boundaryPointCount": 17,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0004",
+      "name": "S2",
+      "sourceHandle": "66295",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 1075,
+            "y": -815
+          },
+          {
+            "x": 1600,
+            "y": -815
+          },
+          {
+            "x": 1600,
+            "y": -800
+          },
+          {
+            "x": 1620,
+            "y": -800
+          },
+          {
+            "x": 1620,
+            "y": -545
+          },
+          {
+            "x": 1045,
+            "y": -545
+          },
+          {
+            "x": 1045,
+            "y": -805
+          },
+          {
+            "x": 1054.8219999999999,
+            "y": -805
+          },
+          {
+            "x": 1065,
+            "y": -805
+          },
+          {
+            "x": 1075,
+            "y": -805
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S2",
+        "comments": "S2"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55447",
+          "206A44",
+          "55495",
+          "660C3",
+          "55494",
+          "133295",
+          "206A7B"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "COLUMN6",
+          "BEAM",
+          "COLUMN4"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 154649.98999999999,
+        "area": 154649.98999999999,
+        "boundaryPointCount": 10,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0005",
+      "name": "S1a",
+      "sourceHandle": "662DC",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 1155,
+            "y": -895
+          },
+          {
+            "x": 1075,
+            "y": -895
+          },
+          {
+            "x": 1065,
+            "y": -895
+          },
+          {
+            "x": 1050,
+            "y": -895
+          },
+          {
+            "x": 1050,
+            "y": -1255
+          },
+          {
+            "x": 1155,
+            "y": -1255
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S1a",
+        "comments": "S1a"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55446",
+          "206A7B",
+          "133295",
+          "55470",
+          "1522DF",
+          "662DA"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "COLUMN6",
+          "COLUMN4",
+          "SIDELINE",
+          "BEAM"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 37799.999000000003,
+        "area": 37799.999000000003,
+        "boundaryPointCount": 6,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0006",
+      "name": "CS3a",
+      "sourceHandle": "662F2",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 1720,
+            "y": -2012.5
+          },
+          {
+            "x": 1720,
+            "y": -2190
+          },
+          {
+            "x": 1720,
+            "y": -2205
+          },
+          {
+            "x": 1905,
+            "y": -2205
+          },
+          {
+            "x": 1905,
+            "y": -1937.5
+          },
+          {
+            "x": 1890,
+            "y": -1937.5
+          },
+          {
+            "x": 1890,
+            "y": -2012.5
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "CS3a",
+        "comments": "CS3a"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55469",
+          "5561E",
+          "206B5C",
+          "11EBB5",
+          "17337C"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "COLUMN4",
+          "SIDELINE",
+          "BEAM"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 36737.517,
+        "area": 36737.517,
+        "boundaryPointCount": 7,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0007",
+      "name": "CS3a",
+      "sourceHandle": "662F9",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 1720,
+            "y": -2740
+          },
+          {
+            "x": 1740,
+            "y": -2740
+          },
+          {
+            "x": 1740,
+            "y": -2725
+          },
+          {
+            "x": 1905,
+            "y": -2725
+          },
+          {
+            "x": 1905,
+            "y": -2535
+          },
+          {
+            "x": 1720,
+            "y": -2535
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "CS3a",
+        "comments": "CS3a"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55625",
+          "206B5C",
+          "17337D",
+          "1F07E1"
+        ],
+        "boundarySourceLayers": [
+          "COLUMN4",
+          "SIDELINE",
+          "BEAM",
+          "GIRDER"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 35450.004000000001,
+        "area": 35450.004000000001,
+        "boundaryPointCount": 6,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0008",
+      "name": "CS3a",
+      "sourceHandle": "66311",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 946,
+            "y": -3615
+          },
+          {
+            "x": 777.5,
+            "y": -3615
+          },
+          {
+            "x": 777.5,
+            "y": -3770
+          },
+          {
+            "x": 970,
+            "y": -3770
+          },
+          {
+            "x": 970,
+            "y": -3690
+          },
+          {
+            "x": 955,
+            "y": -3690
+          },
+          {
+            "x": 955,
+            "y": -3755
+          },
+          {
+            "x": 930,
+            "y": -3755
+          },
+          {
+            "x": 930,
+            "y": -3685
+          },
+          {
+            "x": 955,
+            "y": -3685
+          },
+          {
+            "x": 955,
+            "y": -3624
+          },
+          {
+            "x": 946,
+            "y": -3624
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "CS3a",
+        "comments": "CS3a"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "5548D",
+          "17337F",
+          "206B5C",
+          "55607",
+          "2A97D9",
+          "2C00DD"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "BEAM",
+          "SIDELINE",
+          "COLUMN4"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 26881.503000000001,
+        "area": 26881.503000000001,
+        "boundaryPointCount": 12,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0009",
+      "name": "S1",
+      "sourceHandle": "C3A5F",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 1065,
+            "y": -2740
+          },
+          {
+            "x": 1625,
+            "y": -2740.0010000000002
+          },
+          {
+            "x": 1630,
+            "y": -2740
+          },
+          {
+            "x": 1630,
+            "y": -2573
+          },
+          {
+            "x": 1065,
+            "y": -2573
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S1",
+        "comments": "S1"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55457",
+          "55625",
+          "55466",
+          "1CA932",
+          "2114F6"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "COLUMN4",
+          "BEAM"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 94355.195999999996,
+        "area": 94355.195999999996,
+        "boundaryPointCount": 5,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0010",
+      "name": "CS3a",
+      "sourceHandle": "11EBE5",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 2135,
+            "y": -1500
+          },
+          {
+            "x": 1942.5,
+            "y": -1500
+          },
+          {
+            "x": 1942.5,
+            "y": -1695
+          },
+          {
+            "x": 2135,
+            "y": -1695
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "CS3a",
+        "comments": "CS3a"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "5544B",
+          "206B5C",
+          "17334E"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "SIDELINE",
+          "BEAM"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 37537.508000000002,
+        "area": 37537.508000000002,
+        "boundaryPointCount": 4,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0011",
+      "name": "S1a",
+      "sourceHandle": "1333FC",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 740,
+            "y": -2740
+          },
+          {
+            "x": 965,
+            "y": -2740
+          },
+          {
+            "x": 965,
+            "y": -2505
+          },
+          {
+            "x": 740,
+            "y": -2505
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S1a",
+        "comments": "S1a"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55454",
+          "55462",
+          "660CD",
+          "133392"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "BEAM",
+          "SIDELINE"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 52875.044000000002,
+        "area": 52875.044000000002,
+        "boundaryPointCount": 4,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0012",
+      "name": "S1",
+      "sourceHandle": "133B8E",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 2345,
+            "y": -900
+          },
+          {
+            "x": 2145,
+            "y": -900
+          },
+          {
+            "x": 2145,
+            "y": -1420
+          },
+          {
+            "x": 2350,
+            "y": -1420
+          },
+          {
+            "x": 2350,
+            "y": -900
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S1",
+        "comments": "S1"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55444",
+          "F9087",
+          "2114F5",
+          "55472",
+          "555AC"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "BEAM",
+          "COLUMN4"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 106599.99000000001,
+        "area": 106599.99000000001,
+        "boundaryPointCount": 5,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0013",
+      "name": "S2",
+      "sourceHandle": "1CA97E",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 955,
+            "y": -50
+          },
+          {
+            "x": 205,
+            "y": -50
+          },
+          {
+            "x": 185,
+            "y": -50
+          },
+          {
+            "x": 155,
+            "y": -50
+          },
+          {
+            "x": 155,
+            "y": -305
+          },
+          {
+            "x": 955,
+            "y": -305
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S2",
+        "comments": "S2"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "5543E",
+          "206A08",
+          "555A5",
+          "11EB93",
+          "660BE",
+          "55493"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "COLUMN6",
+          "COLUMN4",
+          "BEAM"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 203999.967,
+        "area": 203999.967,
+        "boundaryPointCount": 6,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0014",
+      "name": "S65",
+      "sourceHandle": "1CA99C",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 1590,
+            "y": -50
+          },
+          {
+            "x": 1075,
+            "y": -50
+          },
+          {
+            "x": 1055,
+            "y": -50
+          },
+          {
+            "x": 1045,
+            "y": -50
+          },
+          {
+            "x": 1045,
+            "y": -515
+          },
+          {
+            "x": 1620,
+            "y": -515
+          },
+          {
+            "x": 1620,
+            "y": -50
+          },
+          {
+            "x": 1610,
+            "y": -50
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S65",
+        "comments": "S65"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55440",
+          "206A20",
+          "5559E",
+          "55494",
+          "660B9",
+          "55495",
+          "55597",
+          "206A1A"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "COLUMN6",
+          "COLUMN4",
+          "BEAM"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 267374.95299999998,
+        "area": 267374.95299999998,
+        "boundaryPointCount": 8,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0015",
+      "name": "S3",
+      "sourceHandle": "1CA9AB",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 2325,
+            "y": -50
+          },
+          {
+            "x": 1710,
+            "y": -50
+          },
+          {
+            "x": 1710,
+            "y": -385
+          },
+          {
+            "x": 2345,
+            "y": -385
+          },
+          {
+            "x": 2345,
+            "y": -50
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S3",
+        "comments": "S3"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55442",
+          "55496",
+          "660B8",
+          "55498",
+          "206A0E"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "BEAM",
+          "COLUMN6"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 212725.016,
+        "area": 212725.016,
+        "boundaryPointCount": 5,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0016",
+      "name": "S53",
+      "sourceHandle": "1CA9B2",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 1710,
+            "y": -415
+          },
+          {
+            "x": 1710,
+            "y": -800
+          },
+          {
+            "x": 1720,
+            "y": -800
+          },
+          {
+            "x": 1720,
+            "y": -780
+          },
+          {
+            "x": 1750,
+            "y": -780
+          },
+          {
+            "x": 1750,
+            "y": -820
+          },
+          {
+            "x": 2345,
+            "y": -820
+          },
+          {
+            "x": 2345,
+            "y": -800
+          },
+          {
+            "x": 2345,
+            "y": -415
+          },
+          {
+            "x": 2250,
+            "y": -415
+          },
+          {
+            "x": 2250,
+            "y": -450
+          },
+          {
+            "x": 2195,
+            "y": -450
+          },
+          {
+            "x": 2195,
+            "y": -415
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S53",
+        "comments": "S53"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55496",
+          "555C8",
+          "11BC8B",
+          "1F07DD",
+          "555AC",
+          "55498",
+          "1CA975",
+          "13326B"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "COLUMN4",
+          "SIDELINE",
+          "BEAM"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 253850.07000000001,
+        "area": 253850.07000000001,
+        "boundaryPointCount": 13,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0017",
+      "name": "S64",
+      "sourceHandle": "1CA9E7",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 1065,
+            "y": -2190
+          },
+          {
+            "x": 1625,
+            "y": -2190
+          },
+          {
+            "x": 1640,
+            "y": -2190
+          },
+          {
+            "x": 1640,
+            "y": -1686.3
+          },
+          {
+            "x": 1218,
+            "y": -1686.3
+          },
+          {
+            "x": 1218,
+            "y": -1726.3
+          },
+          {
+            "x": 1168,
+            "y": -1726.3
+          },
+          {
+            "x": 1168,
+            "y": -1686.3
+          },
+          {
+            "x": 1065,
+            "y": -1686.3
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S64",
+        "comments": "S64"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55453",
+          "5561E",
+          "55468",
+          "660AA",
+          "1332C9",
+          "1F07DE"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "COLUMN4",
+          "BEAM",
+          "SIDELINE"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 287627.47499999998,
+        "area": 287627.47499999998,
+        "boundaryPointCount": 9,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0018",
+      "name": "S1",
+      "sourceHandle": "1CA9F6",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 965,
+            "y": -3015
+          },
+          {
+            "x": 965,
+            "y": -2860
+          },
+          {
+            "x": 965,
+            "y": -2840
+          },
+          {
+            "x": 50,
+            "y": -2840
+          },
+          {
+            "x": 50,
+            "y": -3015
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S1",
+        "comments": "S1"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55464",
+          "206A56",
+          "1F07DF",
+          "2114F7",
+          "660C8"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "COLUMN6",
+          "BEAM"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 160124.93299999999,
+        "area": 160124.93299999999,
+        "boundaryPointCount": 5,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0019",
+      "name": "S2",
+      "sourceHandle": "1CA9FD",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 965,
+            "y": -3310
+          },
+          {
+            "x": 965,
+            "y": -3050
+          },
+          {
+            "x": 570,
+            "y": -3050
+          },
+          {
+            "x": 570,
+            "y": -3134.5
+          },
+          {
+            "x": 545,
+            "y": -3134.5
+          },
+          {
+            "x": 545,
+            "y": -3050
+          },
+          {
+            "x": 50,
+            "y": -3050
+          },
+          {
+            "x": 50,
+            "y": -3310
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S2",
+        "comments": "S2"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55464",
+          "660C9",
+          "1333F4",
+          "2114F7",
+          "1CA92B"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "BEAM",
+          "SIDELINE"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 235787.49600000001,
+        "area": 235787.49600000001,
+        "boundaryPointCount": 8,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0020",
+      "name": "S1",
+      "sourceHandle": "1CAA04",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 965,
+            "y": -3520
+          },
+          {
+            "x": 965,
+            "y": -3345
+          },
+          {
+            "x": 50,
+            "y": -3345
+          },
+          {
+            "x": 50,
+            "y": -3520
+          },
+          {
+            "x": 955,
+            "y": -3520
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S1",
+        "comments": "S1"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55464",
+          "1CA92C",
+          "2114F7",
+          "5548C",
+          "55607"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "BEAM",
+          "COLUMN4"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 160125,
+        "area": 160125,
+        "boundaryPointCount": 5,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0021",
+      "name": "S1",
+      "sourceHandle": "1CE1AA",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 155,
+            "y": -815
+          },
+          {
+            "x": 250,
+            "y": -815
+          },
+          {
+            "x": 250,
+            "y": -585
+          },
+          {
+            "x": 225,
+            "y": -585
+          },
+          {
+            "x": 225,
+            "y": -505
+          },
+          {
+            "x": 250,
+            "y": -505
+          },
+          {
+            "x": 250,
+            "y": -340
+          },
+          {
+            "x": 155,
+            "y": -340
+          },
+          {
+            "x": 155,
+            "y": -810
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S1",
+        "comments": "S1"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55449",
+          "1CA978",
+          "133233",
+          "660C1",
+          "11EB93",
+          "555D6"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "BEAM",
+          "SIDELINE",
+          "COLUMN4"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 43125.008999999998,
+        "area": 43125.008999999998,
+        "boundaryPointCount": 9,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0022",
+      "name": "S63",
+      "sourceHandle": "1CE1B1",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 280,
+            "y": -815
+          },
+          {
+            "x": 940,
+            "y": -815
+          },
+          {
+            "x": 940,
+            "y": -805
+          },
+          {
+            "x": 955,
+            "y": -805
+          },
+          {
+            "x": 955,
+            "y": -340
+          },
+          {
+            "x": 280,
+            "y": -340
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S63",
+        "comments": "S63"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55449",
+          "206A7B",
+          "55493",
+          "660C1",
+          "1CA979"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "COLUMN6",
+          "BEAM"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 320475,
+        "area": 320475,
+        "boundaryPointCount": 6,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0023",
+      "name": "S1",
+      "sourceHandle": "1CE1BA",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 270,
+            "y": -895
+          },
+          {
+            "x": 155,
+            "y": -895
+          },
+          {
+            "x": 155,
+            "y": -900
+          },
+          {
+            "x": 50,
+            "y": -900
+          },
+          {
+            "x": 50,
+            "y": -1410
+          },
+          {
+            "x": 270,
+            "y": -1410
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S1",
+        "comments": "S1"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55448",
+          "555D6",
+          "F6DFE",
+          "5544E",
+          "1CA964"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "COLUMN4",
+          "BEAM"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 112774.993,
+        "area": 112774.993,
+        "boundaryPointCount": 6,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0024",
+      "name": "S1",
+      "sourceHandle": "1CE225",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 50,
+            "y": -1755
+          },
+          {
+            "x": 50,
+            "y": -1975
+          },
+          {
+            "x": 645,
+            "y": -1975
+          },
+          {
+            "x": 645,
+            "y": -1755
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S1",
+        "comments": "S1"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "F6DFD",
+          "1CE252",
+          "1CE223",
+          "1CE21A"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "BEAM"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 130899.96799999999,
+        "area": 130899.96799999999,
+        "boundaryPointCount": 4,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0025",
+      "name": "S1",
+      "sourceHandle": "1CE236",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 965,
+            "y": -1720
+          },
+          {
+            "x": 965,
+            "y": -1495
+          },
+          {
+            "x": 955,
+            "y": -1495
+          },
+          {
+            "x": 50,
+            "y": -1490
+          },
+          {
+            "x": 50,
+            "y": -1500
+          },
+          {
+            "x": 50,
+            "y": -1720
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S1",
+        "comments": "S1"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55460",
+          "206A87",
+          "210588",
+          "A4987",
+          "F6DFD",
+          "1CE251"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "COLUMN6",
+          "COLUMN4",
+          "BEAM"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 208137.53400000001,
+        "area": 208137.53400000001,
+        "boundaryPointCount": 6,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0026",
+      "name": "S1a",
+      "sourceHandle": "1CE23D",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 965,
+            "y": -1975
+          },
+          {
+            "x": 965,
+            "y": -1755
+          },
+          {
+            "x": 670,
+            "y": -1755
+          },
+          {
+            "x": 670,
+            "y": -1925
+          },
+          {
+            "x": 700,
+            "y": -1925
+          },
+          {
+            "x": 700,
+            "y": -1975
+          },
+          {
+            "x": 715,
+            "y": -1975
+          },
+          {
+            "x": 715,
+            "y": -1920
+          },
+          {
+            "x": 745,
+            "y": -1920
+          },
+          {
+            "x": 745,
+            "y": -1975
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S1a",
+        "comments": "S1a"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55460",
+          "1CE21A",
+          "1CE222",
+          "F6CD8",
+          "1CE252",
+          "F6CCA"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "BEAM",
+          "SIDELINE"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 61750,
+        "area": 61750,
+        "boundaryPointCount": 10,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0027",
+      "name": "S1a",
+      "sourceHandle": "1CE23E",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 696,
+            "y": -2260
+          },
+          {
+            "x": 965,
+            "y": -2260
+          },
+          {
+            "x": 965,
+            "y": -2190
+          },
+          {
+            "x": 965,
+            "y": -2010
+          },
+          {
+            "x": 745,
+            "y": -2010
+          },
+          {
+            "x": 745,
+            "y": -2155
+          },
+          {
+            "x": 696,
+            "y": -2155
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S1a",
+        "comments": "S1a"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55450",
+          "555F2",
+          "55460",
+          "1CE21C",
+          "F6E1C",
+          "1CE21F"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "COLUMN4",
+          "BEAM",
+          "SIDELINE"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 60144.991999999998,
+        "area": 60144.991999999998,
+        "boundaryPointCount": 7,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0028",
+      "name": "S54",
+      "sourceHandle": "206B45",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 1640,
+            "y": -3255
+          },
+          {
+            "x": 1640,
+            "y": -2860
+          },
+          {
+            "x": 1625,
+            "y": -2860
+          },
+          {
+            "x": 1625,
+            "y": -2840
+          },
+          {
+            "x": 1065,
+            "y": -2840.0010000000002
+          },
+          {
+            "x": 1065,
+            "y": -2860
+          },
+          {
+            "x": 1065,
+            "y": -3255
+          },
+          {
+            "x": 1180,
+            "y": -3255
+          },
+          {
+            "x": 1180,
+            "y": -3172.8049999999998
+          },
+          {
+            "x": 1210,
+            "y": -3172.8049999999998
+          },
+          {
+            "x": 1210,
+            "y": -3255
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S54",
+        "comments": "S54"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "5546A",
+          "206A50",
+          "1F07E0",
+          "206A56",
+          "1F07E2",
+          "660EF",
+          "206B3F"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "COLUMN6",
+          "BEAM",
+          "SIDELINE"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 235858.946,
+        "area": 235858.946,
+        "boundaryPointCount": 11,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0029",
+      "name": "S3",
+      "sourceHandle": "206B4D",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 1640,
+            "y": -3570
+          },
+          {
+            "x": 1640,
+            "y": -3285
+          },
+          {
+            "x": 1065,
+            "y": -3285
+          },
+          {
+            "x": 1065,
+            "y": -3520
+          },
+          {
+            "x": 1065,
+            "y": -3590
+          },
+          {
+            "x": 1550,
+            "y": -3590
+          },
+          {
+            "x": 1550,
+            "y": -3570
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S3",
+        "comments": "S3"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "5546A",
+          "1CA92F",
+          "1F07E2",
+          "55607",
+          "5548F",
+          "211506"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "BEAM",
+          "COLUMN4",
+          "COLUMN6"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 173574.97,
+        "area": 173574.97,
+        "boundaryPointCount": 7,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0030",
+      "name": "S3",
+      "sourceHandle": "206D3F",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 1720,
+            "y": -2860
+          },
+          {
+            "x": 1720,
+            "y": -3570
+          },
+          {
+            "x": 1720,
+            "y": -3600
+          },
+          {
+            "x": 2040,
+            "y": -3600
+          },
+          {
+            "x": 2040,
+            "y": -3055
+          },
+          {
+            "x": 1970,
+            "y": -3055
+          },
+          {
+            "x": 1970,
+            "y": -3030
+          },
+          {
+            "x": 2040,
+            "y": -3030
+          },
+          {
+            "x": 2040,
+            "y": -2840
+          },
+          {
+            "x": 1740,
+            "y": -2840
+          },
+          {
+            "x": 1740,
+            "y": -2860
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S3",
+        "comments": "S3"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "5546B",
+          "211506",
+          "66099",
+          "660EB",
+          "2A999A",
+          "66095",
+          "206A50"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "COLUMN6",
+          "BEAM",
+          "SIDELINE"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 241049.93599999999,
+        "area": 241049.93599999999,
+        "boundaryPointCount": 11,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0031",
+      "name": "CS2",
+      "sourceHandle": "27D2D8",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 702.5,
+            "y": -3615
+          },
+          {
+            "x": 50,
+            "y": -3615
+          },
+          {
+            "x": -140,
+            "y": -3615
+          },
+          {
+            "x": -140,
+            "y": -3600
+          },
+          {
+            "x": -230,
+            "y": -3600
+          },
+          {
+            "x": -230,
+            "y": -3715
+          },
+          {
+            "x": -140,
+            "y": -3715
+          },
+          {
+            "x": 702.5,
+            "y": -3715
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "CS2",
+        "comments": "CS2"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "5548D",
+          "55600",
+          "27D2F9",
+          "206B5C",
+          "11EBBD"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "COLUMN4",
+          "SIDELINE",
+          "BEAM"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 94600.054000000004,
+        "area": 94600.054000000004,
+        "boundaryPointCount": 8,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0032",
+      "name": "S1",
+      "sourceHandle": "27D31F",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": -50,
+            "y": -3030.018
+          },
+          {
+            "x": -50,
+            "y": -2840
+          },
+          {
+            "x": -50,
+            "y": -2795
+          },
+          {
+            "x": -195,
+            "y": -2795
+          },
+          {
+            "x": -195,
+            "y": -3520
+          },
+          {
+            "x": -140,
+            "y": -3520
+          },
+          {
+            "x": -50,
+            "y": -3520
+          },
+          {
+            "x": -50,
+            "y": -3055
+          },
+          {
+            "x": -125,
+            "y": -3055
+          },
+          {
+            "x": -125,
+            "y": -3030.018
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S1",
+        "comments": "S1"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55459",
+          "555EB",
+          "27D305",
+          "27D311",
+          "27D2F8",
+          "55600",
+          "3401DD"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "COLUMN4",
+          "BEAM",
+          "SIDELINE"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 103251.333,
+        "area": 103251.333,
+        "boundaryPointCount": 10,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0033",
+      "name": "S1",
+      "sourceHandle": "27D326",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": -50,
+            "y": -2330
+          },
+          {
+            "x": -85,
+            "y": -2330
+          },
+          {
+            "x": -195,
+            "y": -2330
+          },
+          {
+            "x": -195,
+            "y": -2715
+          },
+          {
+            "x": -50,
+            "y": -2715
+          },
+          {
+            "x": -50,
+            "y": -2700
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S1",
+        "comments": "S1"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "555E4",
+          "27D308",
+          "27D315",
+          "27D304",
+          "555EB",
+          "6881D"
+        ],
+        "boundarySourceLayers": [
+          "COLUMN4",
+          "GIRDER",
+          "BEAM"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 55825,
+        "area": 55825,
+        "boundaryPointCount": 6,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0034",
+      "name": "S1",
+      "sourceHandle": "27D32D",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": -85,
+            "y": -2250
+          },
+          {
+            "x": -85,
+            "y": -2240
+          },
+          {
+            "x": -30,
+            "y": -2240
+          },
+          {
+            "x": -30,
+            "y": -1500
+          },
+          {
+            "x": -55,
+            "y": -1500
+          },
+          {
+            "x": -55,
+            "y": -1525
+          },
+          {
+            "x": -125,
+            "y": -1525
+          },
+          {
+            "x": -125,
+            "y": -1500
+          },
+          {
+            "x": -85,
+            "y": -1500
+          },
+          {
+            "x": -85,
+            "y": -1490
+          },
+          {
+            "x": -195,
+            "y": -1490
+          },
+          {
+            "x": -195,
+            "y": -2250
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S1",
+        "comments": "S1"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "555E4",
+          "F6E00",
+          "A4987",
+          "3401EB",
+          "206A4A",
+          "27D30B",
+          "27D314",
+          "27D307"
+        ],
+        "boundarySourceLayers": [
+          "COLUMN4",
+          "GIRDER",
+          "SIDELINE",
+          "COLUMN6",
+          "BEAM"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 122549.96000000001,
+        "area": 122549.96000000001,
+        "boundaryPointCount": 12,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0035",
+      "name": "S1",
+      "sourceHandle": "27D334",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": -30,
+            "y": -900
+          },
+          {
+            "x": -60,
+            "y": -900
+          },
+          {
+            "x": -60,
+            "y": -895
+          },
+          {
+            "x": -195,
+            "y": -895
+          },
+          {
+            "x": -195,
+            "y": -1410
+          },
+          {
+            "x": -125,
+            "y": -1410
+          },
+          {
+            "x": -125,
+            "y": -1385
+          },
+          {
+            "x": -55,
+            "y": -1385
+          },
+          {
+            "x": -55,
+            "y": -1410
+          },
+          {
+            "x": -30,
+            "y": -1410
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S1",
+        "comments": "S1"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "555D6",
+          "27D30E",
+          "27D313",
+          "27D30A",
+          "3401F9",
+          "A4987",
+          "F6DFF"
+        ],
+        "boundarySourceLayers": [
+          "COLUMN4",
+          "GIRDER",
+          "BEAM",
+          "SIDELINE"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 83075.016000000003,
+        "area": 83075.016000000003,
+        "boundaryPointCount": 10,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0036",
+      "name": "S1",
+      "sourceHandle": "27D343",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": -60,
+            "y": -810
+          },
+          {
+            "x": 85,
+            "y": -810
+          },
+          {
+            "x": 85,
+            "y": -615
+          },
+          {
+            "x": -195,
+            "y": -615
+          },
+          {
+            "x": -195,
+            "y": -815
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S1",
+        "comments": "S1"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "555D6",
+          "11EB92",
+          "27D317",
+          "27D312",
+          "27D30D"
+        ],
+        "boundarySourceLayers": [
+          "COLUMN4",
+          "GIRDER",
+          "BEAM"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 54937.483,
+        "area": 54937.483,
+        "boundaryPointCount": 5,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0037",
+      "name": "S1",
+      "sourceHandle": "344E47",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 940,
+            "y": -895
+          },
+          {
+            "x": 740,
+            "y": -895
+          },
+          {
+            "x": 740,
+            "y": -986
+          },
+          {
+            "x": 715,
+            "y": -986
+          },
+          {
+            "x": 715,
+            "y": -895
+          },
+          {
+            "x": 300,
+            "y": -895
+          },
+          {
+            "x": 300,
+            "y": -1124
+          },
+          {
+            "x": 970,
+            "y": -1124
+          },
+          {
+            "x": 970,
+            "y": -895
+          },
+          {
+            "x": 955,
+            "y": -895
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S1",
+        "comments": "S1"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55448",
+          "C3A04",
+          "1CA965",
+          "344E44",
+          "5546F",
+          "133295",
+          "206A7B"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "SIDELINE",
+          "BEAM",
+          "COLUMN4",
+          "COLUMN6"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 151155.05600000001,
+        "area": 151155.05600000001,
+        "boundaryPointCount": 10,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0038",
+      "name": "S2",
+      "sourceHandle": "344E4E",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 300,
+            "y": -1410
+          },
+          {
+            "x": 955,
+            "y": -1410
+          },
+          {
+            "x": 955,
+            "y": -1405
+          },
+          {
+            "x": 965,
+            "y": -1405
+          },
+          {
+            "x": 970,
+            "y": -1405
+          },
+          {
+            "x": 970,
+            "y": -1154
+          },
+          {
+            "x": 300,
+            "y": -1154
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S2",
+        "comments": "S2"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "5544E",
+          "206A87",
+          "555C1",
+          "5546F",
+          "344E45",
+          "1CA965"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "COLUMN6",
+          "COLUMN4",
+          "BEAM"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 171444.959,
+        "area": 171444.959,
+        "boundaryPointCount": 7,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0039",
+      "name": "S55",
+      "sourceHandle": "344E55",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 2115,
+            "y": -900
+          },
+          {
+            "x": 1720,
+            "y": -900
+          },
+          {
+            "x": 1690,
+            "y": -900
+          },
+          {
+            "x": 1690,
+            "y": -1400
+          },
+          {
+            "x": 1720,
+            "y": -1400
+          },
+          {
+            "x": 1720,
+            "y": -1420
+          },
+          {
+            "x": 2115,
+            "y": -1420
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S55",
+        "comments": "S55"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55444",
+          "555C8",
+          "55642",
+          "555BA",
+          "2114F5",
+          "F9088"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "COLUMN4",
+          "BEAM"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 220399.98199999999,
+        "area": 220399.98199999999,
+        "boundaryPointCount": 7,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    },
+    {
+      "type": "Slab",
+      "id": "SLAB-0040",
+      "name": "S2",
+      "sourceHandle": "344E6B",
+      "sourceLayer": "SLAB",
+      "geometry": {
+        "boundary": [
+          {
+            "x": 1630,
+            "y": -2543
+          },
+          {
+            "x": 1630,
+            "y": -2325
+          },
+          {
+            "x": 1625,
+            "y": -2310
+          },
+          {
+            "x": 1625,
+            "y": -2270
+          },
+          {
+            "x": 1065,
+            "y": -2270
+          },
+          {
+            "x": 1065,
+            "y": -2330
+          },
+          {
+            "x": 1095,
+            "y": -2330
+          },
+          {
+            "x": 1095,
+            "y": -2450
+          },
+          {
+            "x": 1065,
+            "y": -2450
+          },
+          {
+            "x": 1065,
+            "y": -2543
+          },
+          {
+            "x": 1237.95,
+            "y": -2543
+          },
+          {
+            "x": 1237.95,
+            "y": -2443
+          },
+          {
+            "x": 1257.95,
+            "y": -2443
+          },
+          {
+            "x": 1257.95,
+            "y": -2543
+          }
+        ],
+        "openings": [],
+        "thickness": 15
+      },
+      "revit": {
+        "category": "Floor",
+        "familyType": "Generic 200mm",
+        "baseLevel": "3F",
+        "baseOffset": 0,
+        "floorName": "3F",
+        "mark": "S2",
+        "comments": "S2"
+      },
+      "metadata": {
+        "boundarySource": "TopologyLoop",
+        "leftBoundaryHandle": "",
+        "rightBoundaryHandle": "",
+        "topBoundaryHandle": "",
+        "bottomBoundaryHandle": "",
+        "boundarySourceHandles": [
+          "55466",
+          "206A62",
+          "5561E",
+          "210586",
+          "555F2",
+          "344E65",
+          "2114F6",
+          "660A0",
+          "32D51B"
+        ],
+        "boundarySourceLayers": [
+          "GIRDER",
+          "COLUMN6",
+          "COLUMN4",
+          "SIDELINE",
+          "BEAM"
+        ],
+        "topologyGapTolerance": 5,
+        "rawArea": 148407.54000000001,
+        "area": 148407.54000000001,
+        "boundaryPointCount": 14,
+        "slabThickness": {
+          "thickness": 15,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "\u6A13\u7248\u539A\u5EA6 | 15 cm",
+          "sourceRowIndex": 1
+        }
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "handle": "662A6",
+      "layer": "SLAB",
+      "slabMark": "CS2",
+      "reason": "Closed loops exist but none contain the mark text center.",
+      "diagnosticSummary": "Nearby segments: 3; containing loops: 0 / total loops: 242; valid single-mark loops: 0. Closed loops exist but none contain the mark text center."
+    },
+    {
+      "handle": "662B7",
+      "layer": "SLAB",
+      "slabMark": "CS2",
+      "reason": "Closed loops exist but none contain the mark text center.",
+      "diagnosticSummary": "Nearby segments: 11; containing loops: 0 / total loops: 242; valid single-mark loops: 0. Closed loops exist but none contain the mark text center."
+    },
+    {
+      "handle": "662C8",
+      "layer": "SLAB",
+      "slabMark": "CS2",
+      "reason": "Closed loops exist but none contain the mark text center.",
+      "diagnosticSummary": "Nearby segments: 12; containing loops: 0 / total loops: 242; valid single-mark loops: 0. Closed loops exist but none contain the mark text center."
+    },
+    {
+      "handle": "662E4",
+      "layer": "SLAB",
+      "slabMark": "CS2",
+      "reason": "Closed loops exist but none contain the mark text center.",
+      "diagnosticSummary": "Nearby segments: 19; containing loops: 0 / total loops: 242; valid single-mark loops: 0. Closed loops exist but none contain the mark text center."
+    }
+  ]
+}

@@ -1,0 +1,2588 @@
+{
+  "schemaVersion": "1.0",
+  "unit": "cm",
+  "source": {
+    "application": "CadToBuilding.CadExchangeToBuildingHost",
+    "drawingName": "A2-01_\u5E73\u9762\u5716(\u65BD\u5DE5\u5716)_20240419",
+    "exportedAt": "2026-07-08T00:38:54Z"
+  },
+  "coordinateReference": {
+    "originType": "GridIntersection",
+    "horizontalGrid": "1",
+    "verticalGrid": "A",
+    "originX": 264551.34000000003,
+    "originY": -80093.288,
+    "unit": "cm",
+    "startXRule": "rawStartX - originX",
+    "startYRule": "rawStartY - originY",
+    "endXRule": "rawEndX - originX",
+    "endYRule": "rawEndY - originY"
+  },
+  "floor": {
+    "name": "B2F",
+    "sourceLayer": "FLOOR",
+    "frameHandle": "7E168A",
+    "textHandle": "7E168B",
+    "boundingBox": {
+      "minX": 263452.49599999998,
+      "minY": -84393.487999999998,
+      "maxX": 267703.45400000003,
+      "maxY": -77859.013000000006
+    }
+  },
+  "elements": [
+    {
+      "type": "Wall",
+      "id": "WALL-0001",
+      "sourceHandle": "7CC808#1\u002B7CC809#1",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL2",
+      "geometry": {
+        "startX": 210,
+        "startY": -900,
+        "endX": 210,
+        "endY": -810,
+        "thickness": 10,
+        "height": 0,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264761.34000000003,
+          "y": -80993.288
+        },
+        "rawEnd": {
+          "x": 264761.34000000003,
+          "y": -80903.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264756.34000000003,
+          "minY": -80993.288,
+          "maxX": 264766.34000000003,
+          "maxY": -80903.288
+        },
+        "relativeBoundingBox": {
+          "minX": 205,
+          "minY": -900,
+          "maxX": 215,
+          "maxY": -810
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL2"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0002",
+      "sourceHandle": "7CC808#0\u002B7CC809#0",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL2",
+      "geometry": {
+        "startX": 155,
+        "startY": -895,
+        "endX": 215,
+        "endY": -895,
+        "thickness": 10,
+        "height": 0,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264706.34000000003,
+          "y": -80988.288
+        },
+        "rawEnd": {
+          "x": 264766.34000000003,
+          "y": -80988.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264706.34000000003,
+          "minY": -80993.288,
+          "maxX": 264766.34000000003,
+          "maxY": -80983.288
+        },
+        "relativeBoundingBox": {
+          "minX": 155,
+          "minY": -900,
+          "maxX": 215,
+          "maxY": -890
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL2"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0003",
+      "sourceHandle": "7CC809#2\u002B7CC80A",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL2",
+      "geometry": {
+        "startX": 155,
+        "startY": -815,
+        "endX": 215,
+        "endY": -815,
+        "thickness": 10,
+        "height": 0,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264706.34000000003,
+          "y": -80908.288
+        },
+        "rawEnd": {
+          "x": 264766.34000000003,
+          "y": -80908.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264706.34000000003,
+          "minY": -80913.288,
+          "maxX": 264766.34000000003,
+          "maxY": -80903.288
+        },
+        "relativeBoundingBox": {
+          "minX": 155,
+          "minY": -820,
+          "maxX": 215,
+          "maxY": -810
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL2"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0004",
+      "sourceHandle": "7CC7C7\u002B7CC7C8",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 1832.385,
+        "startY": -44.697000000000003,
+        "endX": 2338.768,
+        "endY": -551.08000000000004,
+        "thickness": 15,
+        "height": 0,
+        "rotationDegree": 135
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 266383.72399999999,
+          "y": -80137.983999999997
+        },
+        "rawEnd": {
+          "x": 266890.10700000002,
+          "y": -80644.366999999998
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 266378.42099999997,
+          "minY": -80649.669999999998,
+          "maxX": 266890.10700000002,
+          "maxY": -80137.983999999997
+        },
+        "relativeBoundingBox": {
+          "minX": 1827.0820000000001,
+          "minY": -556.38300000000004,
+          "maxX": 2338.768,
+          "maxY": -44.697000000000003
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0005",
+      "sourceHandle": "7CC79E\u002B7CC7A0",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": -255,
+        "startY": -2892.5,
+        "endX": 1215,
+        "endY": -2892.5,
+        "thickness": 15,
+        "height": 0,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264296.34000000003,
+          "y": -82985.788
+        },
+        "rawEnd": {
+          "x": 265766.34000000003,
+          "y": -82985.788
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264296.34000000003,
+          "minY": -82993.288,
+          "maxX": 265766.34000000003,
+          "maxY": -82978.288
+        },
+        "relativeBoundingBox": {
+          "minX": -255,
+          "minY": -2900,
+          "maxX": 1215,
+          "maxY": -2885
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0006",
+      "sourceHandle": "7CCEC7\u002B7CCEC8",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 1682.5,
+        "startY": -3520,
+        "endX": 1682.5,
+        "endY": -2900,
+        "thickness": 15,
+        "height": 0,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 266233.84000000003,
+          "y": -83613.288
+        },
+        "rawEnd": {
+          "x": 266233.84000000003,
+          "y": -82993.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 266226.34000000003,
+          "minY": -83613.288,
+          "maxX": 266241.34000000003,
+          "maxY": -82993.288
+        },
+        "relativeBoundingBox": {
+          "minX": 1675,
+          "minY": -3520,
+          "maxX": 1690,
+          "maxY": -2900
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0007",
+      "sourceHandle": "7CC7DB\u002B7CC7DC",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 50,
+        "startY": -2247.5,
+        "endX": 370,
+        "endY": -2247.5,
+        "thickness": 15,
+        "height": 0,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264601.34000000003,
+          "y": -82340.788
+        },
+        "rawEnd": {
+          "x": 264921.34000000003,
+          "y": -82340.788
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264601.34000000003,
+          "minY": -82348.288,
+          "maxX": 264921.34000000003,
+          "maxY": -82333.288
+        },
+        "relativeBoundingBox": {
+          "minX": 50,
+          "minY": -2255,
+          "maxX": 370,
+          "maxY": -2240
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0008",
+      "sourceHandle": "7CCEC9\u002B7CCECA",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 1740,
+        "startY": -2787.5,
+        "endX": 2000,
+        "endY": -2787.5,
+        "thickness": 15,
+        "height": 0,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 266291.34000000003,
+          "y": -82880.788
+        },
+        "rawEnd": {
+          "x": 266551.34000000003,
+          "y": -82880.788
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 266291.34000000003,
+          "minY": -82888.288,
+          "maxX": 266551.34000000003,
+          "maxY": -82873.288
+        },
+        "relativeBoundingBox": {
+          "minX": 1740,
+          "minY": -2795,
+          "maxX": 2000,
+          "maxY": -2780
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0009",
+      "sourceHandle": "7CC7B5\u002B7CC7B7",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": -7.5,
+        "startY": -2755,
+        "endX": -7.5,
+        "endY": -2490,
+        "thickness": 15,
+        "height": 0,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264543.84000000003,
+          "y": -82848.288
+        },
+        "rawEnd": {
+          "x": 264543.84000000003,
+          "y": -82583.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264536.34000000003,
+          "minY": -82848.288,
+          "maxX": 264551.34000000003,
+          "maxY": -82583.288
+        },
+        "relativeBoundingBox": {
+          "minX": -15,
+          "minY": -2755,
+          "maxX": 0,
+          "maxY": -2490
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0010",
+      "sourceHandle": "7CC7BB\u002B7CC7BC",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 42.5,
+        "startY": -2740,
+        "endX": 42.5,
+        "endY": -2505,
+        "thickness": 15,
+        "height": 0,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264593.84000000003,
+          "y": -82833.288
+        },
+        "rawEnd": {
+          "x": 264593.84000000003,
+          "y": -82598.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264586.34000000003,
+          "minY": -82833.288,
+          "maxX": 264601.34000000003,
+          "maxY": -82598.288
+        },
+        "relativeBoundingBox": {
+          "minX": 35,
+          "minY": -2740,
+          "maxX": 50,
+          "maxY": -2505
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0011",
+      "sourceHandle": "7CC7ED\u002B7CC7EE",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 272.5,
+        "startY": -2740,
+        "endX": 272.5,
+        "endY": -2505,
+        "thickness": 15,
+        "height": 0,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264823.84000000003,
+          "y": -82833.288
+        },
+        "rawEnd": {
+          "x": 264823.84000000003,
+          "y": -82598.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264816.34000000003,
+          "minY": -82833.288,
+          "maxX": 264831.34000000003,
+          "maxY": -82598.288
+        },
+        "relativeBoundingBox": {
+          "minX": 265,
+          "minY": -2740,
+          "maxX": 280,
+          "maxY": -2505
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0012",
+      "sourceHandle": "7CC9F7\u002B7CC9F8",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 267.5,
+        "startY": -2885,
+        "endX": 267.5,
+        "endY": -2755,
+        "thickness": 15,
+        "height": 0,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264818.84000000003,
+          "y": -82978.288
+        },
+        "rawEnd": {
+          "x": 264818.84000000003,
+          "y": -82848.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264811.34000000003,
+          "minY": -82978.288,
+          "maxX": 264826.34000000003,
+          "maxY": -82848.288
+        },
+        "relativeBoundingBox": {
+          "minX": 260,
+          "minY": -2885,
+          "maxX": 275,
+          "maxY": -2755
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0013",
+      "sourceHandle": "7CC7C0\u002B7CC7C4",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 212.5,
+        "startY": -2497.5,
+        "endX": 332.5,
+        "endY": -2497.5,
+        "thickness": 15,
+        "height": 0,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264763.84000000003,
+          "y": -82590.788
+        },
+        "rawEnd": {
+          "x": 264883.84000000003,
+          "y": -82590.788
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264763.84000000003,
+          "minY": -82598.288,
+          "maxX": 264883.84000000003,
+          "maxY": -82583.288
+        },
+        "relativeBoundingBox": {
+          "minX": 212.5,
+          "minY": -2505,
+          "maxX": 332.5,
+          "maxY": -2490
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0014",
+      "sourceHandle": "7CC79F\u002B7CC7A1",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 1545,
+        "startY": -2892.5,
+        "endX": 1625,
+        "endY": -2892.5,
+        "thickness": 15,
+        "height": 0,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 266096.34000000003,
+          "y": -82985.788
+        },
+        "rawEnd": {
+          "x": 266176.34000000003,
+          "y": -82985.788
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 266096.34000000003,
+          "minY": -82993.288,
+          "maxX": 266176.34000000003,
+          "maxY": -82978.288
+        },
+        "relativeBoundingBox": {
+          "minX": 1545,
+          "minY": -2900,
+          "maxX": 1625,
+          "maxY": -2885
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0015",
+      "sourceHandle": "7CC7C1\u002B7CC7C5",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 50,
+        "startY": -2497.5,
+        "endX": 102.5,
+        "endY": -2497.5,
+        "thickness": 15,
+        "height": 0,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264601.34000000003,
+          "y": -82590.788
+        },
+        "rawEnd": {
+          "x": 264653.84000000003,
+          "y": -82590.788
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264601.34000000003,
+          "minY": -82598.288,
+          "maxX": 264653.84000000003,
+          "maxY": -82583.288
+        },
+        "relativeBoundingBox": {
+          "minX": 50,
+          "minY": -2505,
+          "maxX": 102.5,
+          "maxY": -2490
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0016",
+      "sourceHandle": "7CC7BF\u002B7CC7C3",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 442.5,
+        "startY": -2497.5,
+        "endX": 495,
+        "endY": -2497.5,
+        "thickness": 15,
+        "height": 0,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264993.84000000003,
+          "y": -82590.788
+        },
+        "rawEnd": {
+          "x": 265046.34000000003,
+          "y": -82590.788
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264993.84000000003,
+          "minY": -82598.288,
+          "maxX": 265046.34000000003,
+          "maxY": -82583.288
+        },
+        "relativeBoundingBox": {
+          "minX": 442.5,
+          "minY": -2505,
+          "maxX": 495,
+          "maxY": -2490
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0017",
+      "sourceHandle": "7CC7C2\u002B7CC7C6",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": -15,
+        "startY": -2497.5,
+        "endX": 35,
+        "endY": -2497.5,
+        "thickness": 15,
+        "height": 0,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264536.34000000003,
+          "y": -82590.788
+        },
+        "rawEnd": {
+          "x": 264586.34000000003,
+          "y": -82590.788
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264536.34000000003,
+          "minY": -82598.288,
+          "maxX": 264586.34000000003,
+          "maxY": -82583.288
+        },
+        "relativeBoundingBox": {
+          "minX": -15,
+          "minY": -2505,
+          "maxX": 35,
+          "maxY": -2490
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0018",
+      "sourceHandle": "7CC7D7\u002B7CC7D8",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 42.5,
+        "startY": -2490,
+        "endX": 42.5,
+        "endY": -2455,
+        "thickness": 15,
+        "height": 0,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264593.84000000003,
+          "y": -82583.288
+        },
+        "rawEnd": {
+          "x": 264593.84000000003,
+          "y": -82548.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264586.34000000003,
+          "minY": -82583.288,
+          "maxX": 264601.34000000003,
+          "maxY": -82548.288
+        },
+        "relativeBoundingBox": {
+          "minX": 35,
+          "minY": -2490,
+          "maxX": 50,
+          "maxY": -2455
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0019",
+      "sourceHandle": "7CC79D\u002B7CC7BA",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 502.5,
+        "startY": -2755,
+        "endX": 502.5,
+        "endY": -2240,
+        "thickness": 15,
+        "height": 0,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 265053.84000000003,
+          "y": -82848.288
+        },
+        "rawEnd": {
+          "x": 265053.84000000003,
+          "y": -82333.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 265046.34000000003,
+          "minY": -82848.288,
+          "maxX": 265061.34000000003,
+          "maxY": -82333.288
+        },
+        "relativeBoundingBox": {
+          "minX": 495,
+          "minY": -2755,
+          "maxX": 510,
+          "maxY": -2240
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0020",
+      "sourceHandle": "7CC7DA\u002B7CC7DF",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 490,
+        "startY": -2247.5,
+        "endX": 510,
+        "endY": -2247.5,
+        "thickness": 15,
+        "height": 0,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 265041.34000000003,
+          "y": -82340.788
+        },
+        "rawEnd": {
+          "x": 265061.34000000003,
+          "y": -82340.788
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 265041.34000000003,
+          "minY": -82348.288,
+          "maxX": 265061.34000000003,
+          "maxY": -82333.288
+        },
+        "relativeBoundingBox": {
+          "minX": 490,
+          "minY": -2255,
+          "maxX": 510,
+          "maxY": -2240
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0021",
+      "sourceHandle": "7DEE79\u002B7DEE7B",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 42.5,
+        "startY": -2355,
+        "endX": 42.5,
+        "endY": -2330,
+        "thickness": 15,
+        "height": 0,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264593.84000000003,
+          "y": -82448.288
+        },
+        "rawEnd": {
+          "x": 264593.84000000003,
+          "y": -82423.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264586.34000000003,
+          "minY": -82448.288,
+          "maxX": 264601.34000000003,
+          "maxY": -82423.288
+        },
+        "relativeBoundingBox": {
+          "minX": 35,
+          "minY": -2355,
+          "maxX": 50,
+          "maxY": -2330
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0022",
+      "sourceHandle": "7CC7B3\u002B7CC7B4",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": -15,
+        "startY": -2747.5,
+        "endX": 510,
+        "endY": -2747.5,
+        "thickness": 15,
+        "height": 0,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264536.34000000003,
+          "y": -82840.788
+        },
+        "rawEnd": {
+          "x": 265061.34000000003,
+          "y": -82840.788
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264536.34000000003,
+          "minY": -82848.288,
+          "maxX": 265061.34000000003,
+          "maxY": -82833.288
+        },
+        "relativeBoundingBox": {
+          "minX": -15,
+          "minY": -2755,
+          "maxX": 510,
+          "maxY": -2740
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0023",
+      "sourceHandle": "7DEE78\u002B7DEE7A",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 35,
+        "startY": -2342.5,
+        "endX": 50,
+        "endY": -2342.5,
+        "thickness": 25,
+        "height": 0,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264586.34000000003,
+          "y": -82435.788
+        },
+        "rawEnd": {
+          "x": 264601.34000000003,
+          "y": -82435.788
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264586.34000000003,
+          "minY": -82448.288,
+          "maxX": 264601.34000000003,
+          "maxY": -82423.288
+        },
+        "relativeBoundingBox": {
+          "minX": 35,
+          "minY": -2355,
+          "maxX": 50,
+          "maxY": -2330
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0024",
+      "sourceHandle": "68ACCB#0\u002B68ACCB#2",
+      "sourceLayer": "TYPE C-\u6F6E\u6FD5\u7A7A\u9593",
+      "geometry": {
+        "startX": -427.23899999999998,
+        "startY": 2133.6959999999999,
+        "endX": -161.203,
+        "endY": 2133.6959999999999,
+        "thickness": 28.600999999999999,
+        "height": 0,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264124.09999999998,
+          "y": -77959.592000000004
+        },
+        "rawEnd": {
+          "x": 264390.136,
+          "y": -77959.592000000004
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264124.09999999998,
+          "minY": -77973.892999999996,
+          "maxX": 264390.136,
+          "maxY": -77945.290999999997
+        },
+        "relativeBoundingBox": {
+          "minX": -427.23899999999998,
+          "minY": 2119.395,
+          "maxX": -161.203,
+          "maxY": 2147.9960000000001
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "TYPE C-\u6F6E\u6FD5\u7A7A\u9593"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0025",
+      "sourceHandle": "7DD3C1\u002B7DD3C3",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": -255,
+        "startY": -3535,
+        "endX": 1985,
+        "endY": -3535,
+        "thickness": 30,
+        "height": 0,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264296.34000000003,
+          "y": -83628.288
+        },
+        "rawEnd": {
+          "x": 266536.34000000003,
+          "y": -83628.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264296.34000000003,
+          "minY": -83643.288,
+          "maxX": 266536.34000000003,
+          "maxY": -83613.288
+        },
+        "relativeBoundingBox": {
+          "minX": -255,
+          "minY": -3550,
+          "maxX": 1985,
+          "maxY": -3520
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0026",
+      "sourceHandle": "7DD756\u002B7DD759",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 1980,
+        "startY": -1205,
+        "endX": 1980,
+        "endY": -920,
+        "thickness": 30,
+        "height": 0,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 266531.34000000003,
+          "y": -81298.288
+        },
+        "rawEnd": {
+          "x": 266531.34000000003,
+          "y": -81013.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 266516.34000000003,
+          "minY": -81298.288,
+          "maxX": 266546.34000000003,
+          "maxY": -81013.288
+        },
+        "relativeBoundingBox": {
+          "minX": 1965,
+          "minY": -1205,
+          "maxX": 1995,
+          "maxY": -920
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0027",
+      "sourceHandle": "7DD3CE\u002B7DD42A",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": -255,
+        "startY": -3535,
+        "endX": 1985,
+        "endY": -3535,
+        "thickness": 30,
+        "height": 0,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264296.34000000003,
+          "y": -83628.288
+        },
+        "rawEnd": {
+          "x": 266536.34000000003,
+          "y": -83628.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264296.34000000003,
+          "minY": -83643.288,
+          "maxX": 266536.34000000003,
+          "maxY": -83613.288
+        },
+        "relativeBoundingBox": {
+          "minX": -255,
+          "minY": -3550,
+          "maxX": 1985,
+          "maxY": -3520
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0028",
+      "sourceHandle": "7CC7E3\u002B7DEE94",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 2325.3009999999999,
+        "startY": -48.890999999999998,
+        "endX": 2366.9679999999998,
+        "endY": -798.89099999999996,
+        "thickness": 40,
+        "height": 0,
+        "rotationDegree": 93.180000000000007
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 266876.641,
+          "y": -80142.178
+        },
+        "rawEnd": {
+          "x": 266918.30699999997,
+          "y": -80892.178
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 266856.67099999997,
+          "minY": -80893.288,
+          "maxX": 266936.34000000003,
+          "maxY": -80142.178
+        },
+        "relativeBoundingBox": {
+          "minX": 2305.3319999999999,
+          "minY": -800,
+          "maxX": 2385,
+          "maxY": -48.890999999999998
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0029",
+      "sourceHandle": "7DD3E7\u002B7DD3E9",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 990,
+        "startY": -3520,
+        "endX": 990,
+        "endY": -2900,
+        "thickness": 50,
+        "height": 0,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 265541.34000000003,
+          "y": -83613.288
+        },
+        "rawEnd": {
+          "x": 265541.34000000003,
+          "y": -82993.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 265516.34000000003,
+          "minY": -83613.288,
+          "maxX": 265566.34000000003,
+          "maxY": -82993.288
+        },
+        "relativeBoundingBox": {
+          "minX": 965,
+          "minY": -3520,
+          "maxX": 1015,
+          "maxY": -2900
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0030",
+      "sourceHandle": "7DD3CA\u002B7DD3CC",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": -285,
+        "startY": -2280,
+        "endX": -85,
+        "endY": -2280,
+        "thickness": 80,
+        "height": 0,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264266.34000000003,
+          "y": -82373.288
+        },
+        "rawEnd": {
+          "x": 264466.34000000003,
+          "y": -82373.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264266.34000000003,
+          "minY": -82413.288,
+          "maxX": 264466.34000000003,
+          "maxY": -82333.288
+        },
+        "relativeBoundingBox": {
+          "minX": -285,
+          "minY": -2320,
+          "maxX": -85,
+          "maxY": -2240
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0031",
+      "sourceHandle": "7DD3C6\u002B7DD3C8",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": -285,
+        "startY": -1455,
+        "endX": -85,
+        "endY": -1455,
+        "thickness": 80,
+        "height": 0,
+        "rotationDegree": 180
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264266.34000000003,
+          "y": -81548.288
+        },
+        "rawEnd": {
+          "x": 264466.34000000003,
+          "y": -81548.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264266.34000000003,
+          "minY": -81588.288,
+          "maxX": 264466.34000000003,
+          "maxY": -81508.288
+        },
+        "relativeBoundingBox": {
+          "minX": -285,
+          "minY": -1495,
+          "maxX": -85,
+          "maxY": -1415
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0032",
+      "sourceHandle": "7CE502\u002B7CE503",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": -285,
+        "startY": -855,
+        "endX": -60,
+        "endY": -855,
+        "thickness": 90,
+        "height": 0,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264266.34000000003,
+          "y": -80948.288
+        },
+        "rawEnd": {
+          "x": 264491.34000000003,
+          "y": -80948.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264266.34000000003,
+          "minY": -80993.288,
+          "maxX": 264491.34000000003,
+          "maxY": -80903.288
+        },
+        "relativeBoundingBox": {
+          "minX": -285,
+          "minY": -900,
+          "maxX": -60,
+          "maxY": -810
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0033",
+      "sourceHandle": "7DEE96\u002B7DEE9D",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": -335,
+        "startY": -2820,
+        "endX": -335,
+        "endY": 50,
+        "thickness": 100,
+        "height": 0,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264216.34000000003,
+          "y": -82913.288
+        },
+        "rawEnd": {
+          "x": 264216.34000000003,
+          "y": -80043.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264166.34000000003,
+          "minY": -82913.288,
+          "maxX": 264266.34000000003,
+          "maxY": -80043.288
+        },
+        "relativeBoundingBox": {
+          "minX": -385,
+          "minY": -2820,
+          "maxX": -285,
+          "maxY": 50
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0034",
+      "sourceHandle": "7DEE95\u002B7DEE9C",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": -385,
+        "startY": 0,
+        "endX": 2439.9920000000002,
+        "endY": 0,
+        "thickness": 100,
+        "height": 0,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264166.34000000003,
+          "y": -80093.288
+        },
+        "rawEnd": {
+          "x": 266991.33199999999,
+          "y": -80093.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264166.34000000003,
+          "minY": -80143.288,
+          "maxX": 266991.33199999999,
+          "maxY": -80043.288
+        },
+        "relativeBoundingBox": {
+          "minX": -385,
+          "minY": -50,
+          "maxX": 2439.9920000000002,
+          "maxY": 50
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0035",
+      "sourceHandle": "7DEE93\u002B7DEE9A",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 2435,
+        "startY": -1955,
+        "endX": 2435,
+        "endY": -760.13900000000001,
+        "thickness": 100,
+        "height": 0,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 266986.34000000003,
+          "y": -82048.288
+        },
+        "rawEnd": {
+          "x": 266986.34000000003,
+          "y": -80853.426000000007
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 266936.34000000003,
+          "minY": -82048.288,
+          "maxX": 267036.34000000003,
+          "maxY": -80853.426000000007
+        },
+        "relativeBoundingBox": {
+          "minX": 2385,
+          "minY": -1955,
+          "maxX": 2485,
+          "maxY": -760.13900000000001
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0036",
+      "sourceHandle": "7DEE90\u002B7DEE97",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 2050,
+        "startY": -2820,
+        "endX": 2050,
+        "endY": -1986.3579999999999,
+        "thickness": 100,
+        "height": 0,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 266601.34000000003,
+          "y": -82913.288
+        },
+        "rawEnd": {
+          "x": 266601.34000000003,
+          "y": -82079.645999999993
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 266551.34000000003,
+          "minY": -82913.288,
+          "maxX": 266651.34000000003,
+          "maxY": -82079.645999999993
+        },
+        "relativeBoundingBox": {
+          "minX": 2000,
+          "minY": -2820,
+          "maxX": 2100,
+          "maxY": -1986.3579999999999
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0037",
+      "sourceHandle": "7DEE92\u002B7DEE99",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 2175.3670000000002,
+        "startY": -1905,
+        "endX": 2485,
+        "endY": -1905,
+        "thickness": 100,
+        "height": 0,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 266726.70600000001,
+          "y": -81998.288
+        },
+        "rawEnd": {
+          "x": 267036.34000000003,
+          "y": -81998.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 266686.01299999998,
+          "minY": -82048.288,
+          "maxX": 267036.34000000003,
+          "maxY": -81948.288
+        },
+        "relativeBoundingBox": {
+          "minX": 2134.674,
+          "minY": -1955,
+          "maxX": 2485,
+          "maxY": -1855
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0038",
+      "sourceHandle": "7DEE91\u002B7DEE98",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 2034.912,
+        "startY": -2022.1510000000001,
+        "endX": 2169.5859999999998,
+        "endY": -1890.7929999999999,
+        "thickness": 100,
+        "height": 0,
+        "rotationDegree": 44.286000000000001
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 266586.25199999998,
+          "y": -82115.438999999998
+        },
+        "rawEnd": {
+          "x": 266720.92499999999,
+          "y": -81984.081000000006
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 266551.34000000003,
+          "minY": -82121.798999999999,
+          "maxX": 266726.70600000001,
+          "maxY": -81948.288
+        },
+        "relativeBoundingBox": {
+          "minX": 2000,
+          "minY": -2028.511,
+          "maxX": 2175.3670000000002,
+          "maxY": -1855
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0039",
+      "sourceHandle": "7CC7F5\u002B7CC7F6",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 157.5,
+        "startY": -2505,
+        "endX": 157.5,
+        "endY": -2490,
+        "thickness": 110,
+        "height": 0,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264708.84000000003,
+          "y": -82598.288
+        },
+        "rawEnd": {
+          "x": 264708.84000000003,
+          "y": -82583.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264653.84000000003,
+          "minY": -82598.288,
+          "maxX": 264763.84000000003,
+          "maxY": -82583.288
+        },
+        "relativeBoundingBox": {
+          "minX": 102.5,
+          "minY": -2505,
+          "maxX": 212.5,
+          "maxY": -2490
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0040",
+      "sourceHandle": "7CC7F3\u002B7CC7F4",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 387.5,
+        "startY": -2505,
+        "endX": 387.5,
+        "endY": -2490,
+        "thickness": 110,
+        "height": 0,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264938.84000000003,
+          "y": -82598.288
+        },
+        "rawEnd": {
+          "x": 264938.84000000003,
+          "y": -82583.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264883.84000000003,
+          "minY": -82598.288,
+          "maxX": 264993.84000000003,
+          "maxY": -82583.288
+        },
+        "relativeBoundingBox": {
+          "minX": 332.5,
+          "minY": -2505,
+          "maxX": 442.5,
+          "maxY": -2490
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0041",
+      "sourceHandle": "7DD3CF\u002B7DD3D2",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 2045,
+        "startY": -3700,
+        "endX": 2045,
+        "endY": -2820,
+        "thickness": 120,
+        "height": 0,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 266596.34000000003,
+          "y": -83793.288
+        },
+        "rawEnd": {
+          "x": 266596.34000000003,
+          "y": -82913.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 266536.34000000003,
+          "minY": -83793.288,
+          "maxX": 266656.34000000003,
+          "maxY": -82913.288
+        },
+        "relativeBoundingBox": {
+          "minX": 1985,
+          "minY": -3700,
+          "maxX": 2105,
+          "maxY": -2820
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0042",
+      "sourceHandle": "7CC7DD\u002B7CC7E0",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": 430,
+        "startY": -2255,
+        "endX": 430,
+        "endY": -2240,
+        "thickness": 120,
+        "height": 0,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264981.34000000003,
+          "y": -82348.288
+        },
+        "rawEnd": {
+          "x": 264981.34000000003,
+          "y": -82333.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264921.34000000003,
+          "minY": -82348.288,
+          "maxX": 265041.34000000003,
+          "maxY": -82333.288
+        },
+        "relativeBoundingBox": {
+          "minX": 370,
+          "minY": -2255,
+          "maxX": 490,
+          "maxY": -2240
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0043",
+      "sourceHandle": "7DD3CD\u002B7DD3D0",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": -330,
+        "startY": -3700,
+        "endX": -330,
+        "endY": -2820,
+        "thickness": 150,
+        "height": 0,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264221.34000000003,
+          "y": -83793.288
+        },
+        "rawEnd": {
+          "x": 264221.34000000003,
+          "y": -82913.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264146.34000000003,
+          "minY": -83793.288,
+          "maxX": 264296.34000000003,
+          "maxY": -82913.288
+        },
+        "relativeBoundingBox": {
+          "minX": -405,
+          "minY": -3700,
+          "maxX": -255,
+          "maxY": -2820
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    },
+    {
+      "type": "Wall",
+      "id": "WALL-0044",
+      "sourceHandle": "7DD3D1\u002B7DD3E8",
+      "sourceLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "geometry": {
+        "startX": -405,
+        "startY": -3610,
+        "endX": 2105,
+        "endY": -3610,
+        "thickness": 180,
+        "height": 0,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "Wall",
+        "wallType": "Generic - 150mm",
+        "baseLevel": "B2F",
+        "baseOffset": 0,
+        "topLevel": "",
+        "topOffset": 0,
+        "locationLine": "WallCenterline",
+        "floorName": "B2F"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 264146.34000000003,
+          "y": -83703.288
+        },
+        "rawEnd": {
+          "x": 266656.34000000003,
+          "y": -83703.288
+        },
+        "origin": {
+          "x": 264551.34000000003,
+          "y": -80093.288
+        },
+        "boundingBox": {
+          "minX": 264146.34000000003,
+          "minY": -83793.288,
+          "maxX": 266656.34000000003,
+          "maxY": -83613.288
+        },
+        "relativeBoundingBox": {
+          "minX": -405,
+          "minY": -3700,
+          "maxX": 2105,
+          "maxY": -3520
+        },
+        "targetHeightSource": "UpToTop",
+        "targetHeightLayer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "handle": "68ACCB#1",
+      "layer": "TYPE C-\u6F6E\u6FD5\u7A7A\u9593",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "68ACCB#3",
+      "layer": "TYPE C-\u6F6E\u6FD5\u7A7A\u9593",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "7CC7B6",
+      "layer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "7CC7CD\u002B7DD3C2",
+      "layer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "7CC7E2",
+      "layer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "7CC7EC",
+      "layer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "7CCBED",
+      "layer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "7CCBF0",
+      "layer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "7CCD91",
+      "layer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "7CCD92",
+      "layer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "7CD4D0",
+      "layer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "7CD4D1",
+      "layer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "7CD6D5",
+      "layer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "7CD6F3",
+      "layer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "7DD3C4",
+      "layer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "7DD3C5",
+      "layer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "7DD3C7",
+      "layer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "7DD3C9",
+      "layer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "7DD3CB",
+      "layer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "7DD428",
+      "layer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "7DD429",
+      "layer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "7DD42B",
+      "layer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "7DEE9B",
+      "layer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "7CC7E6",
+      "layer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL2",
+      "reason": "Not paired"
+    },
+    {
+      "handle": "7CC808#2",
+      "layer": "20220209-\u5E73\u9762\u5716-\u5E95\u5716-\u4FEE\u6B63\u666F\u89C0_recover$0$WALL2",
+      "reason": "Not paired"
+    }
+  ],
+  "skippedSummary": {
+    "originalCount": 25,
+    "distinctCount": 25,
+    "writtenCount": 25,
+    "truncatedCount": 0
+  }
+}

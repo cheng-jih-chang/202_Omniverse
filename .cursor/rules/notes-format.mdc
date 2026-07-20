@@ -1,0 +1,62 @@
+---
+description: Notes under notes/ — bilingual HTML/MD format, paths, and templates
+globs: notes/**/*
+alwaysApply: false
+---
+
+# Notes format (auto when editing `notes/`)
+
+When creating or editing files under `notes/`, follow this format. Prefer copying from templates rather than inventing a new layout.
+
+## Templates (copy then fill)
+
+| Kind | Path |
+|------|------|
+| Bilingual HTML | `notes/_templates/bilingual-note.html` |
+| Markdown ZH | `notes/_templates/note.zh_tw.md` |
+| Markdown EN | `notes/_templates/note.en.md` |
+
+Reference implementation: `notes/openusd-omniverse/00_Omniverse-Startup-and-Architecture.*`
+
+## Naming
+
+- HTML: `NN_Topic-Name.html`
+- MD pair: `NN_Topic-Name.zh_tw.md` + `NN_Topic-Name.en.md` (do not use unsuffixed `.md` for bilingual notes)
+
+## Starting title = filename stem (required)
+
+The note’s **starting title must always equal the filename stem**. If the file is renamed, update the title to match — never leave an old title.
+
+| File | Stem | Title fields to keep in sync |
+|------|------|------------------------------|
+| `NN_Topic-Name.html` | `NN_Topic-Name` | `<title>`, `.brand`, page-intro `<h1>` |
+| `NN_Topic-Name.zh_tw.md` | `NN_Topic-Name` | first Markdown `#` heading |
+| `NN_Topic-Name.en.md` | `NN_Topic-Name` | first Markdown `#` heading |
+
+- Stem strips only the language/extension suffix: `.html` / `.zh_tw.md` / `.en.md` / `.md`
+- The `.html` / `.zh_tw.md` / `.en.md` trio for one note **share the same stem title**
+- On rename: update titles in **all** siblings of the trio, plus MD cross-links that point at the old filenames
+- Automation: `notes/_scripts/Sync-NoteTitles.ps1` (manual/all notes) and `.cursor/hooks/sync-note-titles.ps1` (`afterFileEdit`) rewrite starting titles from the current path; agents must still fix sibling cross-links when renaming
+
+## Paths
+
+- Project paths start at the project folder name only: `202_Omniverse\...` — **never** show `C:\Users\...` before it
+- Packman / AppData: use `%LOCALAPPDATA%\NVIDIA\packman-repo` (not a hard-coded username)
+
+## HTML requirements
+
+- Offline self-contained: **no** external CSS / JS / fonts / images
+- Keep existing CSS variables, dark/light theme, sticky header, dual TOC, print styles
+- Bilingual: `data-lang="zh"|"en"`, wrap UI/copy in `<span class="lang-zh">` / `<span class="lang-en">`, keep 中文 / EN toggle + theme toggle
+- Structure: skip-link → header → layout (mobile TOC + desktop TOC + content) → footer → same inline script pattern as the template
+- Do **not** add Markdown links in the HTML header unless the user asks
+
+## Markdown requirements
+
+- One language per file; cross-link sibling `.zh_tw.md` / `.en.md` and the matching `.html` if it exists
+- Same path rules as HTML; keep sections parallel across languages when both exist
+
+## Editing existing notes
+
+- Preserve the established visual system; only change content unless the user asks for design changes
+- When adding a section, update both TOC lists and both `lang-zh` / `lang-en` strings

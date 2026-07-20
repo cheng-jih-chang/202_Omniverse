@@ -1,0 +1,1326 @@
+{
+  "schemaVersion": "1.0",
+  "unit": "cm",
+  "source": {
+    "application": "CadToBuilding.CadExchangeToBuildingHost",
+    "drawingName": "PLAN",
+    "exportedAt": "2026-07-08T00:37:22Z"
+  },
+  "coordinateReference": {
+    "originType": "GridIntersection",
+    "horizontalGrid": "1",
+    "verticalGrid": "A",
+    "originX": 65100.112000000001,
+    "originY": 4742.0959999999995,
+    "unit": "cm",
+    "centerXRule": "rawCenterX - originX",
+    "centerYRule": "rawCenterY - originY"
+  },
+  "floor": {
+    "name": "2F",
+    "sourceLayer": "FLOOR",
+    "frameHandle": "378349",
+    "textHandle": "378354",
+    "boundingBox": {
+      "minX": 64092.586000000003,
+      "minY": -428.20600000000002,
+      "maxX": 67918.354000000007,
+      "maxY": 5325.6000000000004
+    }
+  },
+  "elements": [
+    {
+      "type": "Column",
+      "id": "COLUMN-0001",
+      "name": "C24",
+      "sourceHandle": "5481C",
+      "sourceLayer": "COLUMN4",
+      "geometry": {
+        "centerX": 145,
+        "centerY": 0,
+        "width": 120,
+        "depth": 100,
+        "rotationDegree": 0,
+        "height": 0
+      },
+      "revit": {
+        "category": "StructuralColumn",
+        "familyType": "",
+        "baseLevel": "2F",
+        "topLevel": "",
+        "baseOffset": 0,
+        "topOffset": 0,
+        "floorName": "2F",
+        "mark": "C24",
+        "comments": "C24(120x100)"
+      },
+      "metadata": {
+        "entityType": "Polyline2d",
+        "vertexCount": 4,
+        "extractionMethod": "Polyline2dBoundingBox",
+        "rawCenter": {
+          "x": 65245.112000000001,
+          "y": 4742.0959999999995
+        },
+        "origin": {
+          "x": 65100.112000000001,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 65185.112000000001,
+          "minY": 4692.0959999999995,
+          "maxX": 65305.112000000001,
+          "maxY": 4792.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 85,
+          "minY": -50,
+          "maxX": 205,
+          "maxY": 50
+        },
+        "columnMark": "C24",
+        "columnMarkText": "C24(120x100)",
+        "markSourceHandle": "546D4",
+        "markSourceLayer": "C-TEXT",
+        "markRawPoint": {
+          "x": 65293.317999999999,
+          "y": 4640.491
+        },
+        "markDistance": 51.604999999999997,
+        "markSearchDistance": 200
+      }
+    },
+    {
+      "type": "Column",
+      "id": "COLUMN-0002",
+      "name": "C26",
+      "sourceHandle": "54822",
+      "sourceLayer": "COLUMN4",
+      "geometry": {
+        "centerX": 2385,
+        "centerY": 0,
+        "width": 120,
+        "depth": 100,
+        "rotationDegree": 0,
+        "height": 0
+      },
+      "revit": {
+        "category": "StructuralColumn",
+        "familyType": "",
+        "baseLevel": "2F",
+        "topLevel": "",
+        "baseOffset": 0,
+        "topOffset": 0,
+        "floorName": "2F",
+        "mark": "C26",
+        "comments": "C26(120x100)"
+      },
+      "metadata": {
+        "entityType": "Polyline2d",
+        "vertexCount": 4,
+        "extractionMethod": "Polyline2dBoundingBox",
+        "rawCenter": {
+          "x": 67485.111999999994,
+          "y": 4742.0959999999995
+        },
+        "origin": {
+          "x": 65100.112000000001,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 67425.111999999994,
+          "minY": 4692.0959999999995,
+          "maxX": 67545.111999999994,
+          "maxY": 4792.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 2325,
+          "minY": -50,
+          "maxX": 2445,
+          "maxY": 50
+        },
+        "columnMark": "C26",
+        "columnMarkText": "C26(120x100)",
+        "markSourceHandle": "546DA",
+        "markSourceLayer": "C-TEXT",
+        "markRawPoint": {
+          "x": 67563.328999999998,
+          "y": 4645.5950000000003
+        },
+        "markDistance": 49.942,
+        "markSearchDistance": 200
+      }
+    },
+    {
+      "type": "Column",
+      "id": "COLUMN-0003",
+      "name": "C7",
+      "sourceHandle": "54828",
+      "sourceLayer": "COLUMN4",
+      "geometry": {
+        "centerX": -45,
+        "centerY": -3567.5,
+        "width": 190,
+        "depth": 95,
+        "rotationDegree": 0,
+        "height": 0
+      },
+      "revit": {
+        "category": "StructuralColumn",
+        "familyType": "",
+        "baseLevel": "2F",
+        "topLevel": "",
+        "baseOffset": 0,
+        "topOffset": 0,
+        "floorName": "2F",
+        "mark": "C7",
+        "comments": "C7(190x95)"
+      },
+      "metadata": {
+        "entityType": "Polyline2d",
+        "vertexCount": 4,
+        "extractionMethod": "Polyline2dBoundingBox",
+        "rawCenter": {
+          "x": 65055.112000000001,
+          "y": 1174.596
+        },
+        "origin": {
+          "x": 65100.112000000001,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 64960.112000000001,
+          "minY": 1127.096,
+          "maxX": 65150.112000000001,
+          "maxY": 1222.096
+        },
+        "relativeBoundingBox": {
+          "minX": -140,
+          "minY": -3615,
+          "maxX": 50,
+          "maxY": -3520
+        },
+        "columnMark": "C7",
+        "columnMarkText": "C7(190x95)",
+        "markSourceHandle": "546CF",
+        "markSourceLayer": "C-TEXT",
+        "markRawPoint": {
+          "x": 65163.385000000002,
+          "y": 1073.586
+        },
+        "markDistance": 55.131999999999998,
+        "markSearchDistance": 200
+      }
+    },
+    {
+      "type": "Column",
+      "id": "COLUMN-0004",
+      "name": "C9",
+      "sourceHandle": "5482E",
+      "sourceLayer": "COLUMN4",
+      "geometry": {
+        "centerX": 1650,
+        "centerY": 0,
+        "width": 120,
+        "depth": 100,
+        "rotationDegree": 0,
+        "height": 0
+      },
+      "revit": {
+        "category": "StructuralColumn",
+        "familyType": "",
+        "baseLevel": "2F",
+        "topLevel": "",
+        "baseOffset": 0,
+        "topOffset": 0,
+        "floorName": "2F",
+        "mark": "C9",
+        "comments": "C9(120x100)"
+      },
+      "metadata": {
+        "entityType": "Polyline2d",
+        "vertexCount": 4,
+        "extractionMethod": "Polyline2dBoundingBox",
+        "rawCenter": {
+          "x": 66750.111999999994,
+          "y": 4742.0959999999995
+        },
+        "origin": {
+          "x": 65100.112000000001,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 66690.111999999994,
+          "minY": 4692.0959999999995,
+          "maxX": 66810.111999999994,
+          "maxY": 4792.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 1590,
+          "minY": -50,
+          "maxX": 1710,
+          "maxY": 50
+        },
+        "columnMark": "C9",
+        "columnMarkText": "C9(120x100)",
+        "markSourceHandle": "546D9",
+        "markSourceLayer": "C-TEXT",
+        "markRawPoint": {
+          "x": 66811.990000000005,
+          "y": 4645.5950000000003
+        },
+        "markDistance": 46.539000000000001,
+        "markSearchDistance": 200
+      }
+    },
+    {
+      "type": "Column",
+      "id": "COLUMN-0005",
+      "name": "C25",
+      "sourceHandle": "54834",
+      "sourceLayer": "COLUMN4",
+      "geometry": {
+        "centerX": 1015,
+        "centerY": 0,
+        "width": 120,
+        "depth": 100,
+        "rotationDegree": 0,
+        "height": 0
+      },
+      "revit": {
+        "category": "StructuralColumn",
+        "familyType": "",
+        "baseLevel": "2F",
+        "topLevel": "",
+        "baseOffset": 0,
+        "topOffset": 0,
+        "floorName": "2F",
+        "mark": "C25",
+        "comments": "C25(120x100)"
+      },
+      "metadata": {
+        "entityType": "Polyline2d",
+        "vertexCount": 4,
+        "extractionMethod": "Polyline2dBoundingBox",
+        "rawCenter": {
+          "x": 66115.111999999994,
+          "y": 4742.0959999999995
+        },
+        "origin": {
+          "x": 65100.112000000001,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 66055.111999999994,
+          "minY": 4692.0959999999995,
+          "maxX": 66175.111999999994,
+          "maxY": 4792.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 955,
+          "minY": -50,
+          "maxX": 1075,
+          "maxY": 50
+        },
+        "columnMark": "C25",
+        "columnMarkText": "C25(120x100)",
+        "markSourceHandle": "546D8",
+        "markSourceLayer": "C-TEXT",
+        "markRawPoint": {
+          "x": 66198.345000000001,
+          "y": 4642.9750000000004
+        },
+        "markDistance": 54.338000000000001,
+        "markSearchDistance": 200
+      }
+    },
+    {
+      "type": "Column",
+      "id": "COLUMN-0006",
+      "name": "C1",
+      "sourceHandle": "5483A",
+      "sourceLayer": "COLUMN4",
+      "geometry": {
+        "centerX": 1635,
+        "centerY": -3635,
+        "width": 170,
+        "depth": 130,
+        "rotationDegree": 0,
+        "height": 0
+      },
+      "revit": {
+        "category": "StructuralColumn",
+        "familyType": "",
+        "baseLevel": "2F",
+        "topLevel": "",
+        "baseOffset": 0,
+        "topOffset": 0,
+        "floorName": "2F",
+        "mark": "C1",
+        "comments": "C1(170x130)"
+      },
+      "metadata": {
+        "entityType": "Polyline2d",
+        "vertexCount": 4,
+        "extractionMethod": "Polyline2dBoundingBox",
+        "rawCenter": {
+          "x": 66735.111999999994,
+          "y": 1107.096
+        },
+        "origin": {
+          "x": 65100.112000000001,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 66650.111999999994,
+          "minY": 1042.096,
+          "maxX": 66820.111999999994,
+          "maxY": 1172.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1550,
+          "minY": -3700,
+          "maxX": 1720,
+          "maxY": -3570
+        },
+        "columnMark": "C1",
+        "columnMarkText": "C1(170x130)",
+        "markSourceHandle": "546C6",
+        "markSourceLayer": "C-TEXT",
+        "markRawPoint": {
+          "x": 66798.751999999993,
+          "y": 983.52200000000005
+        },
+        "markDistance": 58.575000000000003,
+        "markSearchDistance": 200
+      }
+    },
+    {
+      "type": "Column",
+      "id": "COLUMN-0007",
+      "name": "C3",
+      "sourceHandle": "54840",
+      "sourceLayer": "COLUMN4",
+      "geometry": {
+        "centerX": 1010,
+        "centerY": -3605,
+        "width": 110,
+        "depth": 170,
+        "rotationDegree": 0,
+        "height": 0
+      },
+      "revit": {
+        "category": "StructuralColumn",
+        "familyType": "",
+        "baseLevel": "2F",
+        "topLevel": "",
+        "baseOffset": 0,
+        "topOffset": 0,
+        "floorName": "2F",
+        "mark": "C3",
+        "comments": "C3(110x170)"
+      },
+      "metadata": {
+        "entityType": "Polyline2d",
+        "vertexCount": 4,
+        "extractionMethod": "Polyline2dBoundingBox",
+        "rawCenter": {
+          "x": 66110.111999999994,
+          "y": 1137.096
+        },
+        "origin": {
+          "x": 65100.112000000001,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 66055.111999999994,
+          "minY": 1052.096,
+          "maxX": 66165.111999999994,
+          "maxY": 1222.096
+        },
+        "relativeBoundingBox": {
+          "minX": 955,
+          "minY": -3690,
+          "maxX": 1065,
+          "maxY": -3520
+        },
+        "columnMark": "C3",
+        "columnMarkText": "C3(110x170)",
+        "markSourceHandle": "546C8",
+        "markSourceLayer": "C-TEXT",
+        "markRawPoint": {
+          "x": 66168.751999999993,
+          "y": 995.45899999999995
+        },
+        "markDistance": 56.755000000000003,
+        "markSearchDistance": 200
+      }
+    },
+    {
+      "type": "Column",
+      "id": "COLUMN-0008",
+      "name": "C11",
+      "sourceHandle": "54846",
+      "sourceLayer": "COLUMN4",
+      "geometry": {
+        "centerX": 2415,
+        "centerY": -850,
+        "width": 140,
+        "depth": 100,
+        "rotationDegree": 0,
+        "height": 0
+      },
+      "revit": {
+        "category": "StructuralColumn",
+        "familyType": "",
+        "baseLevel": "2F",
+        "topLevel": "",
+        "baseOffset": 0,
+        "topOffset": 0,
+        "floorName": "2F",
+        "mark": "C11",
+        "comments": "C11(140x100)"
+      },
+      "metadata": {
+        "entityType": "Polyline2d",
+        "vertexCount": 4,
+        "extractionMethod": "Polyline2dBoundingBox",
+        "rawCenter": {
+          "x": 67515.111999999994,
+          "y": 3892.096
+        },
+        "origin": {
+          "x": 65100.112000000001,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 67445.111999999994,
+          "minY": 3842.096,
+          "maxX": 67585.111999999994,
+          "maxY": 3942.096
+        },
+        "relativeBoundingBox": {
+          "minX": 2345,
+          "minY": -900,
+          "maxX": 2485,
+          "maxY": -800
+        },
+        "columnMark": "C11",
+        "columnMarkText": "C11(140x100)",
+        "markSourceHandle": "546CD",
+        "markSourceLayer": "C-TEXT",
+        "markRawPoint": {
+          "x": 67599.464999999997,
+          "y": 3824.2689999999998
+        },
+        "markDistance": 22.887,
+        "markSearchDistance": 200
+      }
+    },
+    {
+      "type": "Column",
+      "id": "COLUMN-0009",
+      "name": "C2",
+      "sourceHandle": "5484C",
+      "sourceLayer": "COLUMN4",
+      "geometry": {
+        "centerX": 0,
+        "centerY": -2770,
+        "width": 100,
+        "depth": 140,
+        "rotationDegree": 0,
+        "height": 0
+      },
+      "revit": {
+        "category": "StructuralColumn",
+        "familyType": "",
+        "baseLevel": "2F",
+        "topLevel": "",
+        "baseOffset": 0,
+        "topOffset": 0,
+        "floorName": "2F",
+        "mark": "C2",
+        "comments": "C2(100x140)"
+      },
+      "metadata": {
+        "entityType": "Polyline2d",
+        "vertexCount": 4,
+        "extractionMethod": "Polyline2dBoundingBox",
+        "rawCenter": {
+          "x": 65100.112000000001,
+          "y": 1972.096
+        },
+        "origin": {
+          "x": 65100.112000000001,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 65050.112000000001,
+          "minY": 1902.096,
+          "maxX": 65150.112000000001,
+          "maxY": 2042.096
+        },
+        "relativeBoundingBox": {
+          "minX": -50,
+          "minY": -2840,
+          "maxX": 50,
+          "maxY": -2700
+        },
+        "columnMark": "C2",
+        "columnMarkText": "C2(100x140)",
+        "markSourceHandle": "546CE",
+        "markSourceLayer": "C-TEXT",
+        "markRawPoint": {
+          "x": 65173.095999999998,
+          "y": 1852.6949999999999
+        },
+        "markDistance": 54.485999999999997,
+        "markSearchDistance": 200
+      }
+    },
+    {
+      "type": "Column",
+      "id": "COLUMN-0010",
+      "name": "C4",
+      "sourceHandle": "54852",
+      "sourceLayer": "COLUMN4",
+      "geometry": {
+        "centerX": 47.5,
+        "centerY": -855,
+        "width": 215,
+        "depth": 90,
+        "rotationDegree": 0,
+        "height": 0
+      },
+      "revit": {
+        "category": "StructuralColumn",
+        "familyType": "",
+        "baseLevel": "2F",
+        "topLevel": "",
+        "baseOffset": 0,
+        "topOffset": 0,
+        "floorName": "2F",
+        "mark": "C4",
+        "comments": "C4(215x90)"
+      },
+      "metadata": {
+        "entityType": "Polyline2d",
+        "vertexCount": 4,
+        "extractionMethod": "Polyline2dBoundingBox",
+        "rawCenter": {
+          "x": 65147.612000000001,
+          "y": 3887.096
+        },
+        "origin": {
+          "x": 65100.112000000001,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 65040.112000000001,
+          "minY": 3842.096,
+          "maxX": 65255.112000000001,
+          "maxY": 3932.096
+        },
+        "relativeBoundingBox": {
+          "minX": -60,
+          "minY": -900,
+          "maxX": 155,
+          "maxY": -810
+        },
+        "columnMark": "C4",
+        "columnMarkText": "C4(215x90)",
+        "markSourceHandle": "546D3",
+        "markSourceLayer": "C-TEXT",
+        "markRawPoint": {
+          "x": 65270.707999999999,
+          "y": 3800.6120000000001
+        },
+        "markDistance": 44.319000000000003,
+        "markSearchDistance": 200
+      }
+    },
+    {
+      "type": "Column",
+      "id": "COLUMN-0011",
+      "name": "C22",
+      "sourceHandle": "54864",
+      "sourceLayer": "COLUMN4",
+      "geometry": {
+        "centerX": 1636.277,
+        "centerY": -850,
+        "width": 120,
+        "depth": 100,
+        "rotationDegree": 0,
+        "height": 0
+      },
+      "revit": {
+        "category": "StructuralColumn",
+        "familyType": "",
+        "baseLevel": "2F",
+        "topLevel": "",
+        "baseOffset": 0,
+        "topOffset": 0,
+        "floorName": "2F",
+        "mark": "C22",
+        "comments": "C22(120x100)"
+      },
+      "metadata": {
+        "entityType": "Polyline2d",
+        "vertexCount": 4,
+        "extractionMethod": "Polyline2dBoundingBox",
+        "rawCenter": {
+          "x": 66736.389999999999,
+          "y": 3892.096
+        },
+        "origin": {
+          "x": 65100.112000000001,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 66676.389999999999,
+          "minY": 3842.096,
+          "maxX": 66796.389999999999,
+          "maxY": 3942.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1576.277,
+          "minY": -900,
+          "maxX": 1696.277,
+          "maxY": -800
+        },
+        "columnMark": "C22",
+        "columnMarkText": "C22(120x100)",
+        "markSourceHandle": "546D7",
+        "markSourceLayer": "C-TEXT",
+        "markRawPoint": {
+          "x": 66858.493000000002,
+          "y": 3948.8800000000001
+        },
+        "markDistance": 62.472999999999999,
+        "markSearchDistance": 200
+      }
+    },
+    {
+      "type": "Column",
+      "id": "COLUMN-0012",
+      "name": "C17",
+      "sourceHandle": "5486A",
+      "sourceLayer": "COLUMN4",
+      "geometry": {
+        "centerX": -17.5,
+        "centerY": -1455,
+        "width": 135,
+        "depth": 90,
+        "rotationDegree": 0,
+        "height": 0
+      },
+      "revit": {
+        "category": "StructuralColumn",
+        "familyType": "",
+        "baseLevel": "2F",
+        "topLevel": "",
+        "baseOffset": 0,
+        "topOffset": 0,
+        "floorName": "2F",
+        "mark": "C17",
+        "comments": "C17(135x90)"
+      },
+      "metadata": {
+        "entityType": "Polyline2d",
+        "vertexCount": 4,
+        "extractionMethod": "Polyline2dBoundingBox",
+        "rawCenter": {
+          "x": 65082.612000000001,
+          "y": 3287.096
+        },
+        "origin": {
+          "x": 65100.112000000001,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 65015.112000000001,
+          "minY": 3242.096,
+          "maxX": 65150.112000000001,
+          "maxY": 3332.096
+        },
+        "relativeBoundingBox": {
+          "minX": -85,
+          "minY": -1500,
+          "maxX": 50,
+          "maxY": -1410
+        },
+        "columnMark": "C17",
+        "columnMarkText": "C17(135x90)",
+        "markSourceHandle": "548BF",
+        "markSourceLayer": "C-TEXT",
+        "markRawPoint": {
+          "x": 65171.724000000002,
+          "y": 3200.5680000000002
+        },
+        "markDistance": 46.814999999999998,
+        "markSearchDistance": 200
+      }
+    },
+    {
+      "type": "Column",
+      "id": "COLUMN-0013",
+      "name": "C14",
+      "sourceHandle": "54876",
+      "sourceLayer": "COLUMN4",
+      "geometry": {
+        "centerX": 1682.5,
+        "centerY": -2800,
+        "width": 115,
+        "depth": 120,
+        "rotationDegree": 0,
+        "height": 0
+      },
+      "revit": {
+        "category": "StructuralColumn",
+        "familyType": "",
+        "baseLevel": "2F",
+        "topLevel": "",
+        "baseOffset": 0,
+        "topOffset": 0,
+        "floorName": "2F",
+        "mark": "C14",
+        "comments": "C14(115x120)"
+      },
+      "metadata": {
+        "entityType": "Polyline2d",
+        "vertexCount": 4,
+        "extractionMethod": "Polyline2dBoundingBox",
+        "rawCenter": {
+          "x": 66782.611999999994,
+          "y": 1942.096
+        },
+        "origin": {
+          "x": 65100.112000000001,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 66725.111999999994,
+          "minY": 1882.096,
+          "maxX": 66840.111999999994,
+          "maxY": 2002.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1625,
+          "minY": -2860,
+          "maxX": 1740,
+          "maxY": -2740
+        },
+        "columnMark": "C14",
+        "columnMarkText": "C14(115x120)",
+        "markSourceHandle": "546C7",
+        "markSourceLayer": "C-TEXT",
+        "markRawPoint": {
+          "x": 66845.422999999995,
+          "y": 1828.3019999999999
+        },
+        "markDistance": 54.055999999999997,
+        "markSearchDistance": 200
+      }
+    },
+    {
+      "type": "Column",
+      "id": "COLUMN-0014",
+      "name": "C8",
+      "sourceHandle": "5487C",
+      "sourceLayer": "COLUMN4",
+      "geometry": {
+        "centerX": 1015,
+        "centerY": -2800,
+        "width": 100,
+        "depth": 120,
+        "rotationDegree": 0,
+        "height": 0
+      },
+      "revit": {
+        "category": "StructuralColumn",
+        "familyType": "",
+        "baseLevel": "2F",
+        "topLevel": "",
+        "baseOffset": 0,
+        "topOffset": 0,
+        "floorName": "2F",
+        "mark": "C8",
+        "comments": "C8(100x120)"
+      },
+      "metadata": {
+        "entityType": "Polyline2d",
+        "vertexCount": 4,
+        "extractionMethod": "Polyline2dBoundingBox",
+        "rawCenter": {
+          "x": 66115.111999999994,
+          "y": 1942.096
+        },
+        "origin": {
+          "x": 65100.112000000001,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 66065.111999999994,
+          "minY": 1882.096,
+          "maxX": 66165.111999999994,
+          "maxY": 2002.096
+        },
+        "relativeBoundingBox": {
+          "minX": 965,
+          "minY": -2860,
+          "maxX": 1065,
+          "maxY": -2740
+        },
+        "columnMark": "C8",
+        "columnMarkText": "C8(100x120)",
+        "markSourceHandle": "546C9",
+        "markSourceLayer": "C-TEXT",
+        "markRawPoint": {
+          "x": 66173.778000000006,
+          "y": 1835.279
+        },
+        "markDistance": 47.612000000000002,
+        "markSearchDistance": 200
+      }
+    },
+    {
+      "type": "Column",
+      "id": "COLUMN-0015",
+      "name": "C20",
+      "sourceHandle": "54882",
+      "sourceLayer": "COLUMN4",
+      "geometry": {
+        "centerX": 1636.277,
+        "centerY": -1450,
+        "width": 120,
+        "depth": 100,
+        "rotationDegree": 0,
+        "height": 0
+      },
+      "revit": {
+        "category": "StructuralColumn",
+        "familyType": "",
+        "baseLevel": "2F",
+        "topLevel": "",
+        "baseOffset": 0,
+        "topOffset": 0,
+        "floorName": "2F",
+        "mark": "C20",
+        "comments": "C20(120x100)"
+      },
+      "metadata": {
+        "entityType": "Polyline2d",
+        "vertexCount": 4,
+        "extractionMethod": "Polyline2dBoundingBox",
+        "rawCenter": {
+          "x": 66736.389999999999,
+          "y": 3292.096
+        },
+        "origin": {
+          "x": 65100.112000000001,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 66676.389999999999,
+          "minY": 3242.096,
+          "maxX": 66796.389999999999,
+          "maxY": 3342.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1576.277,
+          "minY": -1500,
+          "maxX": 1696.277,
+          "maxY": -1400
+        },
+        "columnMark": "C20",
+        "columnMarkText": "C20(120x100)",
+        "markSourceHandle": "546D6",
+        "markSourceLayer": "C-TEXT",
+        "markRawPoint": {
+          "x": 66828.952999999994,
+          "y": 3199.6489999999999
+        },
+        "markDistance": 53.499000000000002,
+        "markSearchDistance": 200
+      }
+    },
+    {
+      "type": "Column",
+      "id": "COLUMN-0016",
+      "name": "C16",
+      "sourceHandle": "5488E",
+      "sourceLayer": "COLUMN4",
+      "geometry": {
+        "centerX": 1672.5,
+        "centerY": -2257.5,
+        "width": 95,
+        "depth": 135,
+        "rotationDegree": 0,
+        "height": 0
+      },
+      "revit": {
+        "category": "StructuralColumn",
+        "familyType": "",
+        "baseLevel": "2F",
+        "topLevel": "",
+        "baseOffset": 0,
+        "topOffset": 0,
+        "floorName": "2F",
+        "mark": "C16",
+        "comments": "C16(95x135)"
+      },
+      "metadata": {
+        "entityType": "Polyline2d",
+        "vertexCount": 4,
+        "extractionMethod": "Polyline2dBoundingBox",
+        "rawCenter": {
+          "x": 66772.611999999994,
+          "y": 2484.596
+        },
+        "origin": {
+          "x": 65100.112000000001,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 66725.111999999994,
+          "minY": 2417.096,
+          "maxX": 66820.111999999994,
+          "maxY": 2552.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1625,
+          "minY": -2325,
+          "maxX": 1720,
+          "maxY": -2190
+        },
+        "columnMark": "C16",
+        "columnMarkText": "C16(95x135)",
+        "markSourceHandle": "546D5",
+        "markSourceLayer": "C-TEXT",
+        "markRawPoint": {
+          "x": 66841.057000000001,
+          "y": 2383.0439999999999
+        },
+        "markDistance": 39.978000000000002,
+        "markSearchDistance": 200
+      }
+    },
+    {
+      "type": "Column",
+      "id": "COLUMN-0017",
+      "name": "C12",
+      "sourceHandle": "54894",
+      "sourceLayer": "COLUMN4",
+      "geometry": {
+        "centerX": 1015,
+        "centerY": -2282.5,
+        "width": 100,
+        "depth": 140,
+        "rotationDegree": 0,
+        "height": 0
+      },
+      "revit": {
+        "category": "StructuralColumn",
+        "familyType": "",
+        "baseLevel": "2F",
+        "topLevel": "",
+        "baseOffset": 0,
+        "topOffset": 0,
+        "floorName": "2F",
+        "mark": "C12",
+        "comments": "C12(100x140)"
+      },
+      "metadata": {
+        "entityType": "Polyline2d",
+        "vertexCount": 4,
+        "extractionMethod": "Polyline2dBoundingBox",
+        "rawCenter": {
+          "x": 66115.111999999994,
+          "y": 2459.596
+        },
+        "origin": {
+          "x": 65100.112000000001,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 66065.111999999994,
+          "minY": 2389.596,
+          "maxX": 66165.111999999994,
+          "maxY": 2529.596
+        },
+        "relativeBoundingBox": {
+          "minX": 965,
+          "minY": -2352.5,
+          "maxX": 1065,
+          "maxY": -2212.5
+        },
+        "columnMark": "C12",
+        "columnMarkText": "C12(100x140)",
+        "markSourceHandle": "546CA",
+        "markSourceLayer": "C-TEXT",
+        "markRawPoint": {
+          "x": 66205.573000000004,
+          "y": 2388.2339999999999
+        },
+        "markDistance": 40.484000000000002,
+        "markSearchDistance": 200
+      }
+    },
+    {
+      "type": "Column",
+      "id": "COLUMN-0018",
+      "name": "C19",
+      "sourceHandle": "132FC4",
+      "sourceLayer": "COLUMN4",
+      "geometry": {
+        "centerX": 1007.5,
+        "centerY": -850,
+        "width": 135,
+        "depth": 90,
+        "rotationDegree": 0,
+        "height": 0
+      },
+      "revit": {
+        "category": "StructuralColumn",
+        "familyType": "",
+        "baseLevel": "2F",
+        "topLevel": "",
+        "baseOffset": 0,
+        "topOffset": 0,
+        "floorName": "2F",
+        "mark": "C19",
+        "comments": "C19(135x90)"
+      },
+      "metadata": {
+        "entityType": "Polyline2d",
+        "vertexCount": 4,
+        "extractionMethod": "Polyline2dBoundingBox",
+        "rawCenter": {
+          "x": 66107.611999999994,
+          "y": 3892.096
+        },
+        "origin": {
+          "x": 65100.112000000001,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 66040.111999999994,
+          "minY": 3847.096,
+          "maxX": 66175.111999999994,
+          "maxY": 3937.096
+        },
+        "relativeBoundingBox": {
+          "minX": 940,
+          "minY": -895,
+          "maxX": 1075,
+          "maxY": -805
+        },
+        "columnMark": "C19",
+        "columnMarkText": "C19(135x90)",
+        "markSourceHandle": "546D1",
+        "markSourceLayer": "C-TEXT",
+        "markRawPoint": {
+          "x": 66194.637000000002,
+          "y": 3799.346
+        },
+        "markDistance": 51.588000000000001,
+        "markSearchDistance": 200
+      }
+    },
+    {
+      "type": "Column",
+      "id": "COLUMN-0019",
+      "name": "C5",
+      "sourceHandle": "132FE2",
+      "sourceLayer": "COLUMN4",
+      "geometry": {
+        "centerX": 2415,
+        "centerY": -1450,
+        "width": 140,
+        "depth": 100,
+        "rotationDegree": 0,
+        "height": 0
+      },
+      "revit": {
+        "category": "StructuralColumn",
+        "familyType": "",
+        "baseLevel": "2F",
+        "topLevel": "",
+        "baseOffset": 0,
+        "topOffset": 0,
+        "floorName": "2F",
+        "mark": "C5",
+        "comments": "C5(140x100)"
+      },
+      "metadata": {
+        "entityType": "Polyline2d",
+        "vertexCount": 4,
+        "extractionMethod": "Polyline2dBoundingBox",
+        "rawCenter": {
+          "x": 67515.111999999994,
+          "y": 3292.096
+        },
+        "origin": {
+          "x": 65100.112000000001,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 67445.111999999994,
+          "minY": 3242.096,
+          "maxX": 67585.111999999994,
+          "maxY": 3342.096
+        },
+        "relativeBoundingBox": {
+          "minX": 2345,
+          "minY": -1500,
+          "maxX": 2485,
+          "maxY": -1400
+        },
+        "columnMark": "C5",
+        "columnMarkText": "C5(140x100)",
+        "markSourceHandle": "546CB",
+        "markSourceLayer": "C-TEXT",
+        "markRawPoint": {
+          "x": 67610.918000000005,
+          "y": 3243.3009999999999
+        },
+        "markDistance": 25.806000000000001,
+        "markSearchDistance": 200
+      }
+    },
+    {
+      "type": "Column",
+      "id": "COLUMN-0020",
+      "name": "C18",
+      "sourceHandle": "132FEB",
+      "sourceLayer": "COLUMN4",
+      "geometry": {
+        "centerX": 1022.5,
+        "centerY": -1450,
+        "width": 135,
+        "depth": 90,
+        "rotationDegree": 0,
+        "height": 0
+      },
+      "revit": {
+        "category": "StructuralColumn",
+        "familyType": "",
+        "baseLevel": "2F",
+        "topLevel": "",
+        "baseOffset": 0,
+        "topOffset": 0,
+        "floorName": "2F",
+        "mark": "C18",
+        "comments": "C18(135x90)"
+      },
+      "metadata": {
+        "entityType": "Polyline2d",
+        "vertexCount": 4,
+        "extractionMethod": "Polyline2dBoundingBox",
+        "rawCenter": {
+          "x": 66122.611999999994,
+          "y": 3292.096
+        },
+        "origin": {
+          "x": 65100.112000000001,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 66055.111999999994,
+          "minY": 3247.096,
+          "maxX": 66190.111999999994,
+          "maxY": 3337.096
+        },
+        "relativeBoundingBox": {
+          "minX": 955,
+          "minY": -1495,
+          "maxX": 1090,
+          "maxY": -1405
+        },
+        "columnMark": "C18",
+        "columnMarkText": "C18(135x90)",
+        "markSourceHandle": "546CC",
+        "markSourceLayer": "C-TEXT",
+        "markRawPoint": {
+          "x": 66185.784,
+          "y": 3201.0610000000001
+        },
+        "markDistance": 46.036000000000001,
+        "markSearchDistance": 200
+      }
+    },
+    {
+      "type": "Column",
+      "id": "COLUMN-0021",
+      "name": "C10",
+      "sourceHandle": "13300A",
+      "sourceLayer": "COLUMN4",
+      "geometry": {
+        "centerX": -17.5,
+        "centerY": -2285,
+        "width": 135,
+        "depth": 90,
+        "rotationDegree": 0,
+        "height": 0
+      },
+      "revit": {
+        "category": "StructuralColumn",
+        "familyType": "",
+        "baseLevel": "2F",
+        "topLevel": "",
+        "baseOffset": 0,
+        "topOffset": 0,
+        "floorName": "2F",
+        "mark": "C10",
+        "comments": "C10(135x90)"
+      },
+      "metadata": {
+        "entityType": "Polyline2d",
+        "vertexCount": 4,
+        "extractionMethod": "Polyline2dBoundingBox",
+        "rawCenter": {
+          "x": 65082.612000000001,
+          "y": 2457.096
+        },
+        "origin": {
+          "x": 65100.112000000001,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 65015.112000000001,
+          "minY": 2412.096,
+          "maxX": 65150.112000000001,
+          "maxY": 2502.096
+        },
+        "relativeBoundingBox": {
+          "minX": -85,
+          "minY": -2330,
+          "maxX": 50,
+          "maxY": -2240
+        },
+        "columnMark": "C10",
+        "columnMarkText": "C10(135x90)",
+        "markSourceHandle": "546D0",
+        "markSourceLayer": "C-TEXT",
+        "markRawPoint": {
+          "x": 65168.633999999998,
+          "y": 2364.2629999999999
+        },
+        "markDistance": 51.293999999999997,
+        "markSearchDistance": 200
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "handle": "6C8CD",
+      "layer": "COLUMN4",
+      "reason": "DuplicateColumnGeometry"
+    },
+    {
+      "handle": "6C8D3",
+      "layer": "COLUMN4",
+      "reason": "DuplicateColumnGeometry"
+    }
+  ]
+}

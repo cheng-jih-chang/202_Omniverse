@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark" data-lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>00_Omniverse-Startup-and-Architecture</title>
+<style>
+:root,
+html[data-theme="dark"] {
+  --bg: #0f1419;
+  --bg-page: linear-gradient(165deg, #0b1018 0%, #152030 45%, #0f1419 100%);
+  --bg-elev: #1a2332;
+  --bg-card: #243044;
+  --border: #3d4f66;
+  --text: #e8eef7;
+  --muted: #a8b8cc;
+  --accent: #4db6ff;
+  --accent-2: #7dcea0;
+  --warn: #f0c14a;
+  --danger: #ff8a80;
+  --code-bg: #0a0e14;
+  --code-text: #d5e4f5;
+  --banner-bg: linear-gradient(90deg, #1e3a5f, #1a4a3a);
+  --banner-code: #fff;
+  --callout-start-bg: #15304a;
+  --callout-open-bg: #1a3a2e;
+  --callout-rebuild-bg: #3a2e14;
+  --callout-ok-bg: #1a2e22;
+  --node-kit: #90caf9;
+  --node-app: #ce93d8;
+  --node-stage: #ffcc80;
+  --radius: 8px;
+  --toc-width: 15rem;
+  --max: 920px;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+html[data-theme="light"] {
+  --bg: #f4f6f9;
+  --bg-page: linear-gradient(165deg, #eef2f7 0%, #e4ebf3 45%, #f4f6f9 100%);
+  --bg-elev: #ffffff;
+  --bg-card: #eef2f7;
+  --border: #c5d0de;
+  --text: #1a2433;
+  --muted: #5a6b7d;
+  --accent: #0077c8;
+  --accent-2: #1a8f5c;
+  --warn: #a67c00;
+  --danger: #c62828;
+  --code-bg: #e8eef5;
+  --code-text: #1a2433;
+  --banner-bg: linear-gradient(90deg, #d6e8f7, #d4efe4);
+  --banner-code: #1a2433;
+  --callout-start-bg: #e3f0fa;
+  --callout-open-bg: #e4f5ec;
+  --callout-rebuild-bg: #faf0d8;
+  --callout-ok-bg: #e4f5ec;
+  --node-kit: #1565c0;
+  --node-app: #7b1fa2;
+  --node-stage: #e65100;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+html[data-lang="zh"] .lang-en { display: none !important; }
+html[data-lang="en"] .lang-zh { display: none !important; }
+html[data-lang="en"] body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+body {
+  margin: 0;
+  font-family: "Segoe UI", "Microsoft JhengHei", "PingFang TC", sans-serif;
+  background: var(--bg-page);
+  color: var(--text);
+  line-height: 1.65;
+  min-height: 100vh;
+}
+a { color: var(--accent); }
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--bg-elev);
+  color: var(--text);
+  padding: 0.5rem 1rem;
+  z-index: 1000;
+}
+.skip-link:focus { left: 0.5rem; top: 0.5rem; }
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg-elev);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+.header-inner {
+  max-width: calc(var(--toc-width) + var(--max) + 4rem);
+  margin: 0 auto;
+  padding: 0.75rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: space-between;
+}
+.brand {
+  margin: 0;
+  font-weight: 700;
+  font-size: 1rem;
+}
+.header-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  border-radius: 0.375rem;
+  padding: 0.4rem 0.75rem;
+}
+button:hover { border-color: var(--accent); color: var(--accent); }
+.lang-switch button.is-active {
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 700;
+}
+.layout {
+  max-width: calc(var(--toc-width) + var(--max) + 4rem);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  padding: 1.25rem;
+  align-items: start;
+}
+
+.toc {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+}
+.toc h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  color: var(--accent);
+}
+.toc ol {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+.toc li { margin: 0.2rem 0; }
+.toc a {
+  text-decoration: none;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.toc a:hover { color: var(--accent); text-decoration: underline; }
+.toc-mobile { display: block; }
+.toc-desktop { display: none; }
+
+.page-intro {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.25rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+.page-intro h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  letter-spacing: 0.02em;
+}
+.page-intro > p {
+  margin: 0;
+  color: var(--muted);
+  max-width: 40rem;
+}
+
+.banner {
+  margin-top: 1.25rem;
+  padding: 1rem 1.15rem;
+  background: var(--banner-bg);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+}
+.banner strong { color: var(--accent); display: block; margin-bottom: 0.35rem; }
+.banner code, .callout code, pre, code {
+  font-family: Consolas, "Cascadia Mono", "Courier New", monospace;
+}
+.banner code {
+  display: block;
+  margin-top: 0.25rem;
+  word-break: break-all;
+  color: var(--banner-code);
+  font-size: 0.9rem;
+}
+
+.content {
+  min-width: 0;
+}
+main {
+  padding: 0 0 1rem;
+}
+section {
+  margin-bottom: 2.25rem;
+}
+section > h2 {
+  margin: 0 0 0.85rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 1.25rem;
+  color: var(--accent);
+}
+article {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.2rem;
+  margin-bottom: 1rem;
+}
+article h3 {
+  margin: 0 0 0.6rem;
+  font-size: 1.05rem;
+  color: var(--accent-2);
+}
+p, li { color: var(--text); }
+.muted { color: var(--muted); }
+ul, ol { padding-left: 1.25rem; }
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.9rem 1rem;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--code-text);
+  margin: 0.75rem 0;
+}
+code {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.1rem 0.35rem;
+  font-size: 0.88em;
+}
+pre code {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: inherit;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  margin: 0.75rem 0;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 0.55rem 0.7rem;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: var(--bg-card); color: var(--accent); }
+.callout {
+  border-radius: var(--radius);
+  padding: 1rem 1.15rem;
+  margin: 1rem 0;
+  border: 1px solid var(--border);
+}
+.callout-start {
+  background: var(--callout-start-bg);
+  border-color: var(--accent);
+}
+.callout-open {
+  background: var(--callout-open-bg);
+  border-color: var(--accent-2);
+}
+.callout-rebuild {
+  background: var(--callout-rebuild-bg);
+  border-color: var(--warn);
+}
+.callout-ok {
+  background: var(--callout-ok-bg);
+  border-color: var(--accent-2);
+}
+.callout h3 {
+  margin: 0 0 0.5rem;
+  color: var(--warn);
+}
+.callout-start h3, .callout-open h3 { color: var(--accent); }
+.callout-ok h3 { color: var(--accent-2); }
+
+.diagram {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem 0.75rem;
+  overflow-x: auto;
+}
+.diagram-title {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+.flow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  min-width: 280px;
+}
+.node {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.55rem 0.9rem;
+  text-align: center;
+  font-size: 0.9rem;
+  max-width: 100%;
+}
+.node-user { border-color: var(--accent); color: var(--accent); }
+.node-bat { border-color: var(--warn); color: var(--warn); min-width: min(100%, 320px); }
+.node-kit { border-color: var(--node-kit); color: var(--node-kit); }
+.node-app { border-color: var(--node-app); color: var(--node-app); }
+.node-mgr { border-color: var(--accent-2); color: var(--accent-2); min-width: min(100%, 280px); }
+.node-stage { border-color: var(--node-stage); color: var(--node-stage); }
+.arrow {
+  width: 2px;
+  height: 18px;
+  background: var(--muted);
+  position: relative;
+  margin: 2px 0;
+}
+.arrow::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 7px solid var(--muted);
+}
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  width: min(100%, 420px);
+  margin: 0.25rem 0;
+}
+.split .node { width: 100%; }
+.merge-line {
+  display: flex;
+  justify-content: center;
+  width: min(100%, 420px);
+  height: 20px;
+  position: relative;
+}
+.merge-line::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 25%;
+  right: 25%;
+  height: 2px;
+  background: var(--muted);
+}
+.merge-line::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 2px;
+  height: 20px;
+  background: var(--muted);
+  transform: translateX(-50%);
+}
+.ext-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.5rem;
+  width: min(100%, 560px);
+  margin: 0.5rem 0;
+}
+.ext-grid .node { font-size: 0.8rem; padding: 0.45rem 0.5rem; }
+
+.dataflow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  padding: 0.5rem 0;
+}
+.df-node {
+  background: var(--bg-card);
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  padding: 0.6rem 1.25rem;
+  min-width: 180px;
+  text-align: center;
+  font-weight: 600;
+}
+.df-arrow {
+  color: var(--accent);
+  font-size: 1.25rem;
+  line-height: 1.4;
+  margin: 0.15rem 0;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+@media (max-width: 700px) {
+  .two-col { grid-template-columns: 1fr; }
+  .split { grid-template-columns: 1fr; width: 100%; }
+  .merge-line { display: none; }
+}
+
+footer {
+  border-top: 1px solid var(--border);
+  background: var(--bg-elev);
+  padding: 1.25rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+footer .wrap {
+  max-width: calc(var(--toc-width) + var(--max) + 4rem);
+  margin: 0 auto;
+}
+
+.no-js-note {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 960px) {
+  .layout {
+    grid-template-columns: var(--toc-width) 1fr;
+  }
+  .toc-mobile { display: none; }
+  .toc-desktop {
+    display: block;
+    position: sticky;
+    top: 4.25rem;
+    max-height: calc(100vh - 5rem);
+    overflow: auto;
+  }
+  #menu-toggle { display: none; }
+}
+
+@media print {
+  .site-header,
+  .toc,
+  #menu-toggle,
+  .header-actions,
+  .no-js-note {
+    display: none !important;
+  }
+  .layout {
+    display: block;
+    max-width: none;
+    padding: 0;
+  }
+  body { background: white; color: black; }
+  a { color: inherit; text-decoration: none; }
+  pre { white-space: pre-wrap; }
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main"><span class="lang-zh">跳至主要內容</span><span class="lang-en">Skip to main content</span></a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <p class="brand">00_Omniverse-Startup-and-Architecture</p>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" id="lang-zh" class="is-active" aria-pressed="true">中文</button>
+        <button type="button" id="lang-en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" id="menu-toggle" aria-expanded="false" aria-controls="toc-mobile"><span class="lang-zh">目錄</span><span class="lang-en">Contents</span></button>
+      <button type="button" id="theme-toggle" aria-pressed="true" aria-label="Toggle light or dark theme"><span class="lang-zh">淺色主題</span><span class="lang-en">Light theme</span></button>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <nav id="toc-mobile" class="toc toc-mobile" aria-label="Table of contents" hidden>
+    <h2><span class="lang-zh">目錄</span><span class="lang-en">Contents</span></h2>
+    <ol>
+      <li><a href="#s1"><span class="lang-zh">是什麼</span><span class="lang-en">Overview</span></a></li>
+      <li><a href="#s2"><span class="lang-zh">安裝差異</span><span class="lang-en">Installation</span></a></li>
+      <li><a href="#s3"><span class="lang-zh">架構</span><span class="lang-en">Architecture</span></a></li>
+      <li><a href="#s4"><span class="lang-zh">資料夾</span><span class="lang-en">Folders</span></a></li>
+      <li><a href="#s5"><span class="lang-zh">啟動方法</span><span class="lang-en">Launch</span></a></li>
+      <li><a href="#s6"><span class="lang-zh">關鍵命令</span><span class="lang-en">Commands</span></a></li>
+      <li><a href="#s7"><span class="lang-zh">元件關係</span><span class="lang-en">Components</span></a></li>
+      <li><a href="#s8">repo.bat</a></li>
+      <li><a href="#s9">Packman</a></li>
+      <li><a href="#s10">Build</a></li>
+      <li><a href="#s11"><span class="lang-zh">開 USDA</span><span class="lang-en">Open USDA</span></a></li>
+      <li><a href="#s12"><span class="lang-zh">錯誤</span><span class="lang-en">Errors</span></a></li>
+      <li><a href="#s13"><span class="lang-zh">建議</span><span class="lang-en">Tips</span></a></li>
+    </ol>
+  </nav>
+
+  <nav class="toc toc-desktop" aria-label="Table of contents">
+    <h2><span class="lang-zh">目錄</span><span class="lang-en">Contents</span></h2>
+    <ol>
+      <li><a href="#s1"><span class="lang-zh">是什麼</span><span class="lang-en">Overview</span></a></li>
+      <li><a href="#s2"><span class="lang-zh">安裝差異</span><span class="lang-en">Installation</span></a></li>
+      <li><a href="#s3"><span class="lang-zh">架構</span><span class="lang-en">Architecture</span></a></li>
+      <li><a href="#s4"><span class="lang-zh">資料夾</span><span class="lang-en">Folders</span></a></li>
+      <li><a href="#s5"><span class="lang-zh">啟動方法</span><span class="lang-en">Launch</span></a></li>
+      <li><a href="#s6"><span class="lang-zh">關鍵命令</span><span class="lang-en">Commands</span></a></li>
+      <li><a href="#s7"><span class="lang-zh">元件關係</span><span class="lang-en">Components</span></a></li>
+      <li><a href="#s8">repo.bat</a></li>
+      <li><a href="#s9">Packman</a></li>
+      <li><a href="#s10">Build</a></li>
+      <li><a href="#s11"><span class="lang-zh">開 USDA</span><span class="lang-en">Open USDA</span></a></li>
+      <li><a href="#s12"><span class="lang-zh">錯誤</span><span class="lang-en">Errors</span></a></li>
+      <li><a href="#s13"><span class="lang-zh">建議</span><span class="lang-en">Tips</span></a></li>
+    </ol>
+  </nav>
+
+  <div class="content">
+    <div class="page-intro">
+      <h1>00_Omniverse-Startup-and-Architecture</h1>
+      <p><span class="lang-zh">本文件說明 My USD Composer 的啟動方式、Kit 架構，以及與 USDA 場景資料的關係。可離線雙擊開啟。</span><span class="lang-en">How to launch My USD Composer, the Kit architecture, and how USDA scene data fits in. Open offline by double-clicking this file.</span></p>
+      <div class="banner callout-start">
+        <strong><span class="lang-zh">日常啟動</span><span class="lang-en">Daily launch</span></strong>
+        <span class="lang-zh">雙擊：</span><span class="lang-en">Double-click:</span>
+        <code>202_Omniverse\Open-My-USD-Composer.bat</code>
+      </div>
+    </div>
+
+    <main id="main">
+      <noscript>
+        <p class="no-js-note"><span class="lang-zh">JavaScript 已停用：主題與語言切換不可用，但全部筆記內容仍可閱讀。預設為深色主題與中文。</span><span class="lang-en">JavaScript is disabled: theme and language switching are unavailable, but all note content remains readable. Default is dark theme and Chinese.</span></p>
+      </noscript>
+
+  <section id="s1">
+    <h2><span class="lang-zh">1. 這個專案中的 Omniverse 是什麼</span><span class="lang-en">1. What Omniverse Is in This Project</span></h2>
+    <article>
+      <p><span class="lang-zh">在本專案中，「Omniverse」不是單一安裝的桌面軟體，而是以 <strong>NVIDIA Omniverse Kit</strong> 為核心、再組裝成可執行應用的開發框架。</span><span class="lang-en">In this project, "Omniverse" is not a single installed desktop app. It is a development framework built around <strong>NVIDIA Omniverse Kit</strong> and assembled into a runnable application.</span></p>
+      <p><span class="lang-zh">目前實際使用的應用是 <code>my_company.my_usd_composer</code>。它是以 Kit App Template 建置出的 USD Composer 風格應用，用來開啟與檢視 OpenUSD（含 USDA）場景。</span><span class="lang-en">The app in use today is <code>my_company.my_usd_composer</code>. It is a USD Composer–style app built from the Kit App Template, used to open and inspect OpenUSD scenes (including USDA).</span></p>
+      <p class="muted"><span class="lang-zh">另有獨立 Python 工具 <code>convert2usd</code>，負責把 BIM JSON 轉成 USDA，再由 My USD Composer 開啟。</span><span class="lang-en">A separate Python tool, <code>convert2usd</code>, converts BIM JSON to USDA; My USD Composer then opens the result.</span></p>
+    </article>
+  </section>
+
+  <section id="s2">
+    <h2><span class="lang-zh">2. 為什麼安裝方式不像一般軟體</span><span class="lang-en">2. Why Installation Differs from Typical Software</span></h2>
+    <article>
+      <p><span class="lang-zh">一般軟體是「安裝 → 捷徑 → 開啟」。Kit App 比較像開發專案：</span><span class="lang-en">Typical software follows "install → shortcut → launch." A Kit App is closer to a development project:</span></p>
+      <ol>
+        <li><span class="lang-zh">用 Kit App Template 定義應用（<code>.kit</code>、Extensions）。</span><span class="lang-en">Define the app with the Kit App Template (<code>.kit</code>, Extensions).</span></li>
+        <li><span class="lang-zh">用 Packman 下載／快取 SDK、Python、依賴與 Extensions。</span><span class="lang-en">Use Packman to download and cache the SDK, Python, dependencies, and Extensions.</span></li>
+        <li><span class="lang-zh">執行 <code>repo.bat build</code> 產生 <code>_build</code> 下的可執行組合。</span><span class="lang-en">Run <code>repo.bat build</code> to produce the runnable bundle under <code>_build</code>.</span></li>
+        <li><span class="lang-zh">用 <code>kit.exe</code> 搭配建置後的 <code>.kit</code> 啟動。</span><span class="lang-en">Launch with <code>kit.exe</code> plus the built <code>.kit</code> file.</span></li>
+      </ol>
+      <ul>
+        <li><span class="lang-zh"><code>_build</code> 是建置產物，不是原始碼。</span><span class="lang-en"><code>_build</code> is build output, not source code.</span></li>
+        <li><span class="lang-zh">移動專案後，通常需要重新 build。</span><span class="lang-en">After moving the project, you usually need to rebuild.</span></li>
+        <li><span class="lang-zh">依賴快取在 <code>PM_PACKAGES_ROOT</code>，與專案目錄分開。</span><span class="lang-en">Dependency cache lives in <code>PM_PACKAGES_ROOT</code>, separate from the project directory.</span></li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="s3">
+    <h2><span class="lang-zh">3. Omniverse Kit 架構</span><span class="lang-en">3. Omniverse Kit Architecture</span></h2>
+    <article>
+      <h3><span class="lang-zh">架構圖（純 HTML／CSS）</span><span class="lang-en">Architecture diagram (HTML / CSS)</span></h3>
+      <div class="diagram" role="img" aria-label="Omniverse Kit architecture flow">
+        <div class="diagram-title"><span class="lang-zh">啟動與 Extension 載入關係</span><span class="lang-en">Launch and Extension loading</span></div>
+        <div class="flow">
+          <div class="node node-user"><span class="lang-zh">使用者</span><span class="lang-en">User</span></div>
+          <div class="arrow" aria-hidden="true"></div>
+          <div class="node node-bat">Open-My-USD-Composer.bat</div>
+          <div class="arrow" aria-hidden="true"></div>
+          <div class="split">
+            <div class="node node-kit">kit.exe<br><span class="muted">Kit Kernel</span></div>
+            <div class="node node-app">my_company.my_usd_composer.kit<br><span class="muted">App Configuration</span></div>
+          </div>
+          <div class="merge-line" aria-hidden="true"></div>
+          <div class="arrow" aria-hidden="true"></div>
+          <div class="node node-mgr">Extension Manager</div>
+          <div class="arrow" aria-hidden="true"></div>
+          <div class="ext-grid">
+            <div class="node">omni.usd</div>
+            <div class="node">omni.ui</div>
+            <div class="node">Viewport / Hydra</div>
+            <div class="node">RTX Renderer</div>
+            <div class="node">Custom Setup Extension</div>
+          </div>
+          <div class="arrow" aria-hidden="true"></div>
+          <div class="node node-stage">1F_building-columns.usda</div>
+        </div>
+      </div>
+    </article>
+    <article>
+      <h3><span class="lang-zh">專案資料流</span><span class="lang-en">Project data flow</span></h3>
+      <div class="diagram" role="img" aria-label="JSON to Viewport data flow">
+        <div class="dataflow">
+          <div class="df-node">JSON</div>
+          <div class="df-arrow" aria-hidden="true">↓</div>
+          <div class="df-node">convert2usd Python</div>
+          <div class="df-arrow" aria-hidden="true">↓</div>
+          <div class="df-node">USDA</div>
+          <div class="df-arrow" aria-hidden="true">↓</div>
+          <div class="df-node">USD Composer</div>
+          <div class="df-arrow" aria-hidden="true">↓</div>
+          <div class="df-node">Viewport / RTX</div>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section id="s4">
+    <h2><span class="lang-zh">4. 目前專案資料夾架構</span><span class="lang-en">4. Current Project Folder Layout</span></h2>
+    <article>
+<pre><code>202_Omniverse
+├── Open-My-USD-Composer.bat
+├── convert2usd\
+│   └── output\1F_building-columns.usda
+├── JSON\
+├── notes\
+└── kit-app-template\
+    ├── source\apps\
+    ├── source\extensions\
+    └── _build\windows-x86_64\release\
+        ├── kit\kit.exe
+        └── apps\my_company.my_usd_composer.kit</code></pre>
+      <p><span class="lang-zh">Packman 快取（不是專案目錄）：</span><span class="lang-en">Packman cache (not part of the project directory):</span></p>
+<pre><code>%LOCALAPPDATA%\NVIDIA\packman-repo</code></pre>
+    </article>
+  </section>
+
+  <section id="s5">
+    <h2><span class="lang-zh">5. 三種啟動方法</span><span class="lang-en">5. Three Ways to Launch</span></h2>
+    <article>
+      <h3><span class="lang-zh">方法一：雙擊啟動器（日常推薦）</span><span class="lang-en">Method 1: Double-click the launcher (recommended)</span></h3>
+<pre><code>202_Omniverse\Open-My-USD-Composer.bat</code></pre>
+      <p><span class="lang-zh">啟動器會檢查建置產物，並同時傳入 <code>kit.exe</code> 與 <code>my_company.my_usd_composer.kit</code>。</span><span class="lang-en">The launcher checks build artifacts and passes both <code>kit.exe</code> and <code>my_company.my_usd_composer.kit</code>.</span></p>
+    </article>
+    <article>
+      <h3><span class="lang-zh">方法二：PowerShell 直接啟動（除錯）</span><span class="lang-en">Method 2: PowerShell direct launch (debugging)</span></h3>
+      <p><span class="lang-zh">見第 6 節。適合確認路徑與錯誤訊息。</span><span class="lang-en">See section 6. Useful for verifying paths and error messages.</span></p>
+    </article>
+    <article>
+      <h3><span class="lang-zh">方法三：repo.bat launch（互動式開發工具）</span><span class="lang-en">Method 3: repo.bat launch (interactive dev tool)</span></h3>
+<pre><code>Set-Location "202_Omniverse\kit-app-template"
+.\repo.bat launch</code></pre>
+      <p><span class="lang-zh">再選擇 <code>my_company.my_usd_composer</code>。這不是日常主要啟動方法。</span><span class="lang-en">Then select <code>my_company.my_usd_composer</code>. This is not the primary daily launch method.</span></p>
+    </article>
+  </section>
+
+  <section id="s6">
+    <h2><span class="lang-zh">6. 最重要的直接啟動命令</span><span class="lang-en">6. Most Important Direct Launch Command</span></h2>
+    <article>
+<pre><code>Set-Location "202_Omniverse\kit-app-template"
+
+$env:PM_PACKAGES_ROOT = "$env:LOCALAPPDATA\NVIDIA\packman-repo"
+
+.\_build\windows-x86_64\release\kit\kit.exe `
+  .\_build\windows-x86_64\release\apps\my_company.my_usd_composer.kit</code></pre>
+      <p><span class="lang-zh"><strong>必須</strong>同時提供 <code>kit.exe</code> 與 <code>.kit</code> App Configuration。裸啟動 <code>kit.exe</code> 通常會看到 <code>kit Usage</code>。</span><span class="lang-en"><strong>You must</strong> provide both <code>kit.exe</code> and the <code>.kit</code> App Configuration. Launching bare <code>kit.exe</code> usually shows <code>kit Usage</code>.</span></p>
+    </article>
+  </section>
+
+  <section id="s7">
+    <h2><span class="lang-zh">7. kit.exe、.kit、Extension 與 USD 的關係</span><span class="lang-en">7. How kit.exe, .kit, Extensions, and USD Relate</span></h2>
+    <article>
+      <table>
+        <thead>
+          <tr><th><span class="lang-zh">元件</span><span class="lang-en">Component</span></th><th><span class="lang-zh">角色</span><span class="lang-en">Role</span></th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>kit.exe</code></td><td><span class="lang-zh">最小執行核心（Kernel），不是完整 USD Composer</span><span class="lang-en">Minimal runtime kernel—not a full USD Composer by itself</span></td></tr>
+          <tr><td><code>.kit</code></td><td><span class="lang-zh">App Configuration／Manifest，宣告要載入哪些 Extension</span><span class="lang-en">App Configuration / manifest declaring which Extensions to load</span></td></tr>
+          <tr><td>Extension</td><td><span class="lang-zh">功能模組（UI、USD、Viewport、RTX、自訂設定等）</span><span class="lang-en">Feature modules (UI, USD, Viewport, RTX, custom setup, etc.)</span></td></tr>
+          <tr><td>USD／USDA</td><td><span class="lang-zh">場景資料檔，不是應用程式</span><span class="lang-en">Scene data files—not the application</span></td></tr>
+        </tbody>
+      </table>
+      <p><span class="lang-zh"><code>kit.exe</code> + <code>.kit</code> → Extension Manager 載入模組 → 完整應用 → <code>File → Open</code> 開啟 USDA。</span><span class="lang-en"><code>kit.exe</code> + <code>.kit</code> → Extension Manager loads modules → full app → <code>File → Open</code> to load USDA.</span></p>
+    </article>
+  </section>
+
+  <section id="s8">
+    <h2><span class="lang-zh">8. repo.bat 的用途</span><span class="lang-en">8. What repo.bat Is For</span></h2>
+    <article>
+      <p><span class="lang-zh"><code>repo.bat</code> 是 Kit App Template 的<strong>開發工作流入口</strong>：</span><span class="lang-en"><code>repo.bat</code> is the Kit App Template <strong>development workflow entry point</strong>:</span></p>
+      <ul>
+        <li><span class="lang-zh"><code>repo.bat build</code>：建置應用，產出 <code>_build</code> 下的 <code>kit.exe</code> 與 <code>.kit</code></span><span class="lang-en"><code>repo.bat build</code> — build the app; produces <code>kit.exe</code> and <code>.kit</code> under <code>_build</code></span></li>
+        <li><span class="lang-zh"><code>repo.bat launch</code>：互動式選擇並啟動應用（開發用）</span><span class="lang-en"><code>repo.bat launch</code> — interactively select and launch an app (development)</span></li>
+        <li><span class="lang-zh"><code>repo.bat package</code>：打包發佈產物（視專案設定）</span><span class="lang-en"><code>repo.bat package</code> — package release artifacts (depends on project settings)</span></li>
+      </ul>
+      <p class="muted"><span class="lang-zh">日常開啟柱模型時，雙擊啟動器即可，不必先跑 <code>repo.bat launch</code>。</span><span class="lang-en">For daily column-model viewing, double-click the launcher; you do not need <code>repo.bat launch</code> first.</span></p>
+    </article>
+  </section>
+
+  <section id="s9">
+    <h2><span class="lang-zh">9. PM_PACKAGES_ROOT 與 Packman 快取</span><span class="lang-en">9. PM_PACKAGES_ROOT and Packman Cache</span></h2>
+    <article>
+<pre><code>%LOCALAPPDATA%\NVIDIA\packman-repo</code></pre>
+      <ul>
+        <li><span class="lang-zh">Packman 負責下載及快取 SDK、Python、Extensions 和依賴。</span><span class="lang-en">Packman downloads and caches the SDK, Python, Extensions, and dependencies.</span></li>
+        <li><span class="lang-zh"><code>PM_PACKAGES_ROOT</code> <strong>不是</strong>專案目錄。</span><span class="lang-en"><code>PM_PACKAGES_ROOT</code> is <strong>not</strong> the project directory.</span></li>
+        <li><span class="lang-zh">啟動器只在目前批次程序中設定此變數，不改寫永久環境變數。</span><span class="lang-en">The launcher sets this variable only for the current batch process; it does not change permanent environment variables.</span></li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="s10">
+    <h2><span class="lang-zh">10. Build、Launch、Package 的差異</span><span class="lang-en">10. Build, Launch, and Package Compared</span></h2>
+    <article>
+      <table>
+        <thead>
+          <tr><th><span class="lang-zh">動作</span><span class="lang-en">Action</span></th><th><span class="lang-zh">用途</span><span class="lang-en">Purpose</span></th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Build</td><td><span class="lang-zh">把 source 的 <code>.kit</code>／Extensions 建置到 <code>_build</code></span><span class="lang-en">Build <code>source</code> <code>.kit</code> / Extensions into <code>_build</code></span></td></tr>
+          <tr><td>Launch</td><td><span class="lang-zh">啟動已建置的應用</span><span class="lang-en">Start a built app</span></td></tr>
+          <tr><td>Package</td><td><span class="lang-zh">把建置結果整理成可分發包裝</span><span class="lang-en">Package build output for distribution</span></td></tr>
+        </tbody>
+      </table>
+      <div class="two-col">
+        <div class="callout callout-rebuild">
+          <h3><span class="lang-zh">需要重新 Build</span><span class="lang-en">Rebuild when</span></h3>
+          <ul>
+            <li><span class="lang-zh">修改 <code>.kit</code></span><span class="lang-en">You change <code>.kit</code></span></li>
+            <li><span class="lang-zh">修改 Extension</span><span class="lang-en">You change an Extension</span></li>
+            <li><span class="lang-zh">移動專案位置</span><span class="lang-en">You move the project</span></li>
+            <li><span class="lang-zh"><code>_build</code> 被刪除</span><span class="lang-en"><code>_build</code> was deleted</span></li>
+            <li><span class="lang-zh">更新 Kit App Template</span><span class="lang-en">You update the Kit App Template</span></li>
+            <li><span class="lang-zh">啟動器提示找不到 <code>kit.exe</code> 或 App Configuration</span><span class="lang-en">Launcher cannot find <code>kit.exe</code> or App Configuration</span></li>
+          </ul>
+        </div>
+        <div class="callout callout-ok">
+          <h3><span class="lang-zh">不需要重新 Build</span><span class="lang-en">No rebuild needed when</span></h3>
+          <ul>
+            <li><span class="lang-zh">只開啟不同 USDA</span><span class="lang-en">You only open a different USDA</span></li>
+            <li><span class="lang-zh">只查看 Stage</span><span class="lang-en">You only inspect the Stage</span></li>
+            <li><span class="lang-zh">只調整 Viewport</span><span class="lang-en">You only adjust the Viewport</span></li>
+            <li><span class="lang-zh">沒有修改 <code>.kit</code> 或 Extension</span><span class="lang-en">You did not change <code>.kit</code> or Extensions</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section id="s11">
+    <h2><span class="lang-zh">11. 開啟 1F_building-columns.usda</span><span class="lang-en">11. Opening 1F_building-columns.usda</span></h2>
+    <article>
+      <div class="callout callout-open">
+        <h3><span class="lang-zh">開啟柱模型</span><span class="lang-en">Open the column model</span></h3>
+        <p><span class="lang-zh">先雙擊啟動器，再於應用中：</span><span class="lang-en">Double-click the launcher first, then in the app:</span></p>
+        <p><strong>File → Open</strong></p>
+        <code>202_Omniverse\convert2usd\output\1F_building-columns.usda</code>
+      </div>
+      <p class="muted"><span class="lang-zh">USDA 是場景資料；開啟它不需要為此重新 build。</span><span class="lang-en">USDA is scene data; opening it does not require a rebuild.</span></p>
+    </article>
+  </section>
+
+  <section id="s12">
+    <h2><span class="lang-zh">12. 常見錯誤</span><span class="lang-en">12. Common Errors</span></h2>
+    <article>
+      <h3><span class="lang-zh">看到 kit Usage</span><span class="lang-en">Seeing kit Usage</span></h3>
+      <p><span class="lang-zh">通常表示只啟動了 <code>kit.exe</code>，沒有傳入 <code>.kit</code> App Configuration。</span><span class="lang-en">Usually means only <code>kit.exe</code> was started without a <code>.kit</code> App Configuration.</span></p>
+      <h3><span class="lang-zh">找不到 kit.exe 或 App Configuration</span><span class="lang-en">Cannot find kit.exe or App Configuration</span></h3>
+      <p><span class="lang-zh">表示 <code>_build</code> 尚未建置、被刪除，或專案剛移動。請到 <code>kit-app-template</code> 執行 <code>repo.bat build</code>。</span><span class="lang-en"><code>_build</code> was never built, was deleted, or the project was just moved. In <code>kit-app-template</code>, run <code>repo.bat build</code>.</span></p>
+      <h3><span class="lang-zh">互動選單不是預期行為</span><span class="lang-en">Interactive menu is unexpected</span></h3>
+      <p><span class="lang-zh">若只執行 <code>repo.bat launch</code>，會進入互動式選單。日常請改用啟動器。</span><span class="lang-en">Running only <code>repo.bat launch</code> opens an interactive menu. Use the launcher for daily work.</span></p>
+      <h3><span class="lang-zh">把 USDA 當成應用</span><span class="lang-en">Treating USDA as the application</span></h3>
+      <p><span class="lang-zh">USDA／USD 是場景檔，必須由已啟動的 Kit App 開啟。</span><span class="lang-en">USDA / USD are scene files. They must be opened from a running Kit App.</span></p>
+    </article>
+  </section>
+
+  <section id="s13">
+    <h2><span class="lang-zh">13. 日常使用建議</span><span class="lang-en">13. Daily Usage Recommendations</span></h2>
+    <article>
+      <ol>
+        <li><span class="lang-zh"><strong>平常</strong>：雙擊 <code>Open-My-USD-Composer.bat</code>。</span><span class="lang-en"><strong>Normally:</strong> double-click <code>Open-My-USD-Composer.bat</code>.</span></li>
+        <li><span class="lang-zh"><strong>開啟柱模型</strong>：<code>File → Open</code> → <code>1F_building-columns.usda</code>。</span><span class="lang-en"><strong>Open the column model:</strong> <code>File → Open</code> → <code>1F_building-columns.usda</code>.</span></li>
+        <li><span class="lang-zh"><strong>除錯</strong>：使用第 6 節的 PowerShell 直接啟動。</span><span class="lang-en"><strong>Debug:</strong> use the PowerShell direct launch in section 6.</span></li>
+        <li><span class="lang-zh"><strong>改了 .kit 或 Extension</strong>：先 <code>repo.bat build</code>，再啟動。</span><span class="lang-en"><strong>After changing .kit or Extensions:</strong> run <code>repo.bat build</code>, then launch.</span></li>
+        <li><span class="lang-zh"><strong>移動專案後</strong>：通常需要重新 build。</span><span class="lang-en"><strong>After moving the project:</strong> rebuild is usually required.</span></li>
+        <li><span class="lang-zh"><strong>不要</strong>裸啟動 <code>kit.exe</code>。</span><span class="lang-en"><strong>Do not</strong> launch bare <code>kit.exe</code>.</span></li>
+        <li><span class="lang-zh"><strong>不要</strong>把 Packman 快取當成專案內容來搬移或提交。</span><span class="lang-en"><strong>Do not</strong> treat the Packman cache as project content to move or commit.</span></li>
+      </ol>
+    </article>
+  </section>
+    </main>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p><span class="lang-zh">專案根目錄：</span><span class="lang-en">Project root:</span> <code>202_Omniverse</code></p>
+    <p><span class="lang-zh">應用：</span><span class="lang-en">App:</span> <code>my_company.my_usd_composer</code> · <span class="lang-zh">離線自包含技術文件 · 無外部 CSS／JS／字型／圖片</span><span class="lang-en">Offline self-contained technical doc · No external CSS / JS / fonts / images</span></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var themeToggle = document.getElementById("theme-toggle");
+  var menuToggle = document.getElementById("menu-toggle");
+  var tocMobile = document.getElementById("toc-mobile");
+  var langZh = document.getElementById("lang-zh");
+  var langEn = document.getElementById("lang-en");
+  var dark = root.getAttribute("data-theme") !== "light";
+  var lang = root.getAttribute("data-lang") === "en" ? "en" : "zh";
+
+  function applyTheme() {
+    if (!themeToggle) return;
+    var lightLabel = themeToggle.querySelector(".lang-zh");
+    var lightLabelEn = themeToggle.querySelector(".lang-en");
+    if (dark) {
+      root.setAttribute("data-theme", "dark");
+      themeToggle.setAttribute("aria-pressed", "true");
+      if (lightLabel) lightLabel.textContent = "淺色主題";
+      if (lightLabelEn) lightLabelEn.textContent = "Light theme";
+    } else {
+      root.setAttribute("data-theme", "light");
+      themeToggle.setAttribute("aria-pressed", "false");
+      if (lightLabel) lightLabel.textContent = "深色主題";
+      if (lightLabelEn) lightLabelEn.textContent = "Dark theme";
+    }
+  }
+
+  function applyLang() {
+    root.setAttribute("data-lang", lang);
+    root.setAttribute("lang", lang === "en" ? "en" : "zh-Hant");
+    if (langZh) {
+      langZh.classList.toggle("is-active", lang === "zh");
+      langZh.setAttribute("aria-pressed", lang === "zh" ? "true" : "false");
+    }
+    if (langEn) {
+      langEn.classList.toggle("is-active", lang === "en");
+      langEn.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+    }
+  }
+
+  applyLang();
+
+  if (langZh) {
+    langZh.addEventListener("click", function () {
+      lang = "zh";
+      applyLang();
+    });
+  }
+
+  if (langEn) {
+    langEn.addEventListener("click", function () {
+      lang = "en";
+      applyLang();
+    });
+  }
+
+  if (themeToggle) {
+    applyTheme();
+    themeToggle.addEventListener("click", function () {
+      dark = !dark;
+      applyTheme();
+    });
+  }
+
+  if (menuToggle && tocMobile) {
+    menuToggle.addEventListener("click", function () {
+      var open = tocMobile.hasAttribute("hidden") === false;
+      if (open) {
+        tocMobile.setAttribute("hidden", "");
+        menuToggle.setAttribute("aria-expanded", "false");
+      } else {
+        tocMobile.removeAttribute("hidden");
+        menuToggle.setAttribute("aria-expanded", "true");
+      }
+    });
+
+    tocMobile.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        tocMobile.setAttribute("hidden", "");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+  }
+})();
+</script>
+</body>
+</html>

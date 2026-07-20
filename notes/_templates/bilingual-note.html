@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="dark" data-lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NN_Note-Title</title>
+<style>
+:root,
+html[data-theme="dark"] {
+  --bg: #0f1419;
+  --bg-page: linear-gradient(165deg, #0b1018 0%, #152030 45%, #0f1419 100%);
+  --bg-elev: #1a2332;
+  --bg-card: #243044;
+  --border: #3d4f66;
+  --text: #e8eef7;
+  --muted: #a8b8cc;
+  --accent: #4db6ff;
+  --accent-2: #7dcea0;
+  --warn: #f0c14a;
+  --danger: #ff8a80;
+  --code-bg: #0a0e14;
+  --code-text: #d5e4f5;
+  --banner-bg: linear-gradient(90deg, #1e3a5f, #1a4a3a);
+  --banner-code: #fff;
+  --callout-start-bg: #15304a;
+  --callout-open-bg: #1a3a2e;
+  --callout-rebuild-bg: #3a2e14;
+  --callout-ok-bg: #1a2e22;
+  --node-kit: #90caf9;
+  --node-app: #ce93d8;
+  --node-stage: #ffcc80;
+  --radius: 8px;
+  --toc-width: 15rem;
+  --max: 920px;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+html[data-theme="light"] {
+  --bg: #f4f6f9;
+  --bg-page: linear-gradient(165deg, #eef2f7 0%, #e4ebf3 45%, #f4f6f9 100%);
+  --bg-elev: #ffffff;
+  --bg-card: #eef2f7;
+  --border: #c5d0de;
+  --text: #1a2433;
+  --muted: #5a6b7d;
+  --accent: #0077c8;
+  --accent-2: #1a8f5c;
+  --warn: #a67c00;
+  --danger: #c62828;
+  --code-bg: #e8eef5;
+  --code-text: #1a2433;
+  --banner-bg: linear-gradient(90deg, #d6e8f7, #d4efe4);
+  --banner-code: #1a2433;
+  --callout-start-bg: #e3f0fa;
+  --callout-open-bg: #e4f5ec;
+  --callout-rebuild-bg: #faf0d8;
+  --callout-ok-bg: #e4f5ec;
+  --node-kit: #1565c0;
+  --node-app: #7b1fa2;
+  --node-stage: #e65100;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+html[data-lang="zh"] .lang-en { display: none !important; }
+html[data-lang="en"] .lang-zh { display: none !important; }
+html[data-lang="en"] body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+body {
+  margin: 0;
+  font-family: "Segoe UI", "Microsoft JhengHei", "PingFang TC", sans-serif;
+  background: var(--bg-page);
+  color: var(--text);
+  line-height: 1.65;
+  min-height: 100vh;
+}
+a { color: var(--accent); }
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--bg-elev);
+  color: var(--text);
+  padding: 0.5rem 1rem;
+  z-index: 1000;
+}
+.skip-link:focus { left: 0.5rem; top: 0.5rem; }
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg-elev);
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+.header-inner {
+  max-width: calc(var(--toc-width) + var(--max) + 4rem);
+  margin: 0 auto;
+  padding: 0.75rem 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: space-between;
+}
+.brand {
+  margin: 0;
+  font-weight: 700;
+  font-size: 1rem;
+}
+.header-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  border-radius: 0.375rem;
+  padding: 0.4rem 0.75rem;
+}
+button:hover { border-color: var(--accent); color: var(--accent); }
+.lang-switch button.is-active {
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 700;
+}
+.layout {
+  max-width: calc(var(--toc-width) + var(--max) + 4rem);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+  padding: 1.25rem;
+  align-items: start;
+}
+
+.toc {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem;
+}
+.toc h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  color: var(--accent);
+}
+.toc ol {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+.toc li { margin: 0.2rem 0; }
+.toc a {
+  text-decoration: none;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.toc a:hover { color: var(--accent); text-decoration: underline; }
+.toc-mobile { display: block; }
+.toc-desktop { display: none; }
+
+.page-intro {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem 1.25rem 1.25rem;
+  margin-bottom: 1.25rem;
+}
+.page-intro h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  letter-spacing: 0.02em;
+}
+.page-intro > p {
+  margin: 0;
+  color: var(--muted);
+  max-width: 40rem;
+}
+
+.banner {
+  margin-top: 1.25rem;
+  padding: 1rem 1.15rem;
+  background: var(--banner-bg);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius);
+}
+.banner strong { color: var(--accent); display: block; margin-bottom: 0.35rem; }
+.banner code, .callout code, pre, code {
+  font-family: Consolas, "Cascadia Mono", "Courier New", monospace;
+}
+.banner code {
+  display: block;
+  margin-top: 0.25rem;
+  word-break: break-all;
+  color: var(--banner-code);
+  font-size: 0.9rem;
+}
+
+.content {
+  min-width: 0;
+}
+main {
+  padding: 0 0 1rem;
+}
+section {
+  margin-bottom: 2.25rem;
+}
+section > h2 {
+  margin: 0 0 0.85rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border);
+  font-size: 1.25rem;
+  color: var(--accent);
+}
+article {
+  background: var(--bg-elev);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.2rem;
+  margin-bottom: 1rem;
+}
+article h3 {
+  margin: 0 0 0.6rem;
+  font-size: 1.05rem;
+  color: var(--accent-2);
+}
+p, li { color: var(--text); }
+.muted { color: var(--muted); }
+ul, ol { padding-left: 1.25rem; }
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.9rem 1rem;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--code-text);
+  margin: 0.75rem 0;
+}
+code {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.1rem 0.35rem;
+  font-size: 0.88em;
+}
+pre code {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: inherit;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  margin: 0.75rem 0;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 0.55rem 0.7rem;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: var(--bg-card); color: var(--accent); }
+.callout {
+  border-radius: var(--radius);
+  padding: 1rem 1.15rem;
+  margin: 1rem 0;
+  border: 1px solid var(--border);
+}
+.callout-start {
+  background: var(--callout-start-bg);
+  border-color: var(--accent);
+}
+.callout-open {
+  background: var(--callout-open-bg);
+  border-color: var(--accent-2);
+}
+.callout-rebuild {
+  background: var(--callout-rebuild-bg);
+  border-color: var(--warn);
+}
+.callout-ok {
+  background: var(--callout-ok-bg);
+  border-color: var(--accent-2);
+}
+.callout h3 {
+  margin: 0 0 0.5rem;
+  color: var(--warn);
+}
+.callout-start h3, .callout-open h3 { color: var(--accent); }
+.callout-ok h3 { color: var(--accent-2); }
+
+.diagram {
+  background: var(--code-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem 0.75rem;
+  overflow-x: auto;
+}
+.diagram-title {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+.flow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  min-width: 280px;
+}
+.node {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.55rem 0.9rem;
+  text-align: center;
+  font-size: 0.9rem;
+  max-width: 100%;
+}
+.node-user { border-color: var(--accent); color: var(--accent); }
+.node-bat { border-color: var(--warn); color: var(--warn); min-width: min(100%, 320px); }
+.node-kit { border-color: var(--node-kit); color: var(--node-kit); }
+.node-app { border-color: var(--node-app); color: var(--node-app); }
+.node-mgr { border-color: var(--accent-2); color: var(--accent-2); min-width: min(100%, 280px); }
+.node-stage { border-color: var(--node-stage); color: var(--node-stage); }
+.arrow {
+  width: 2px;
+  height: 18px;
+  background: var(--muted);
+  position: relative;
+  margin: 2px 0;
+}
+.arrow::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-left: 5px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 7px solid var(--muted);
+}
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  width: min(100%, 420px);
+  margin: 0.25rem 0;
+}
+.split .node { width: 100%; }
+.merge-line {
+  display: flex;
+  justify-content: center;
+  width: min(100%, 420px);
+  height: 20px;
+  position: relative;
+}
+.merge-line::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 25%;
+  right: 25%;
+  height: 2px;
+  background: var(--muted);
+}
+.merge-line::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 2px;
+  height: 20px;
+  background: var(--muted);
+  transform: translateX(-50%);
+}
+.ext-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.5rem;
+  width: min(100%, 560px);
+  margin: 0.5rem 0;
+}
+.ext-grid .node { font-size: 0.8rem; padding: 0.45rem 0.5rem; }
+
+.dataflow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  padding: 0.5rem 0;
+}
+.df-node {
+  background: var(--bg-card);
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  padding: 0.6rem 1.25rem;
+  min-width: 180px;
+  text-align: center;
+  font-weight: 600;
+}
+.df-arrow {
+  color: var(--accent);
+  font-size: 1.25rem;
+  line-height: 1.4;
+  margin: 0.15rem 0;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+@media (max-width: 700px) {
+  .two-col { grid-template-columns: 1fr; }
+  .split { grid-template-columns: 1fr; width: 100%; }
+  .merge-line { display: none; }
+}
+
+footer {
+  border-top: 1px solid var(--border);
+  background: var(--bg-elev);
+  padding: 1.25rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+footer .wrap {
+  max-width: calc(var(--toc-width) + var(--max) + 4rem);
+  margin: 0 auto;
+}
+
+.no-js-note {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 960px) {
+  .layout {
+    grid-template-columns: var(--toc-width) 1fr;
+  }
+  .toc-mobile { display: none; }
+  .toc-desktop {
+    display: block;
+    position: sticky;
+    top: 4.25rem;
+    max-height: calc(100vh - 5rem);
+    overflow: auto;
+  }
+  #menu-toggle { display: none; }
+}
+
+@media print {
+  .site-header,
+  .toc,
+  #menu-toggle,
+  .header-actions,
+  .no-js-note {
+    display: none !important;
+  }
+  .layout {
+    display: block;
+    max-width: none;
+    padding: 0;
+  }
+  body { background: white; color: black; }
+  a { color: inherit; text-decoration: none; }
+  pre { white-space: pre-wrap; }
+}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main"><span class="lang-zh">跳至主要內容</span><span class="lang-en">Skip to main content</span></a>
+
+<header class="site-header">
+  <div class="header-inner">
+    <p class="brand">NN_Note-Title</p>
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" id="lang-zh" class="is-active" aria-pressed="true">中文</button>
+        <button type="button" id="lang-en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" id="menu-toggle" aria-expanded="false" aria-controls="toc-mobile"><span class="lang-zh">目錄</span><span class="lang-en">Contents</span></button>
+      <button type="button" id="theme-toggle" aria-pressed="true" aria-label="Toggle light or dark theme"><span class="lang-zh">淺色主題</span><span class="lang-en">Light theme</span></button>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <nav id="toc-mobile" class="toc toc-mobile" aria-label="Table of contents" hidden>
+    <h2><span class="lang-zh">目錄</span><span class="lang-en">Contents</span></h2>
+    <ol>
+      <li><a href="#s1"><span class="lang-zh">章節一</span><span class="lang-en">Section 1</span></a></li>
+      <li><a href="#s2"><span class="lang-zh">章節二</span><span class="lang-en">Section 2</span></a></li>
+    </ol>
+  </nav>
+
+  <nav class="toc toc-desktop" aria-label="Table of contents">
+    <h2><span class="lang-zh">目錄</span><span class="lang-en">Contents</span></h2>
+    <ol>
+      <li><a href="#s1"><span class="lang-zh">章節一</span><span class="lang-en">Section 1</span></a></li>
+      <li><a href="#s2"><span class="lang-zh">章節二</span><span class="lang-en">Section 2</span></a></li>
+    </ol>
+  </nav>
+
+  <div class="content">
+    <div class="page-intro">
+      <h1>NN_Note-Title</h1>
+      <p><span class="lang-zh">一句話說明這份筆記。可離線雙擊開啟。</span><span class="lang-en">One-line description. Open offline by double-clicking this file.</span></p>
+      <div class="banner callout-start">
+        <strong><span class="lang-zh">重點提醒</span><span class="lang-en">Key tip</span></strong>
+        <span class="lang-zh">在此放最常用的路徑或指令：</span><span class="lang-en">Put the most used path or command here:</span>
+        <code>202_Omniverse\example.bat</code>
+      </div>
+    </div>
+
+    <main id="main">
+      <noscript>
+        <p class="no-js-note"><span class="lang-zh">JavaScript 已停用：主題與語言切換不可用，但全部筆記內容仍可閱讀。預設為深色主題與中文。</span><span class="lang-en">JavaScript is disabled: theme and language switching are unavailable, but all note content remains readable. Default is dark theme and Chinese.</span></p>
+      </noscript>
+
+  <section id="s1">
+    <h2><span class="lang-zh">1. 章節標題</span><span class="lang-en">1. Section title</span></h2>
+    <article>
+      <p><span class="lang-zh">在此撰寫中文內容。可複製此 section 繼續擴充。</span><span class="lang-en">Write English content here. Duplicate this section to extend.</span></p>
+      <p class="muted"><span class="lang-zh">補充說明可用 muted。</span><span class="lang-en">Use muted for secondary notes.</span></p>
+    </article>
+  </section>
+
+  <section id="s2">
+    <h2><span class="lang-zh">2. 另一章節</span><span class="lang-en">2. Another section</span></h2>
+    <article>
+      <h3><span class="lang-zh">小標</span><span class="lang-en">Subsection</span></h3>
+<pre><code>202_Omniverse\path\to\file</code></pre>
+      <p><span class="lang-zh">路徑從專案母資料夾 <code>202_Omniverse</code> 起算，不要寫使用者目錄前綴。</span><span class="lang-en">Paths start at project folder <code>202_Omniverse</code>; do not show the user-home prefix.</span></p>
+      <div class="callout callout-open">
+        <h3><span class="lang-zh">Callout 範例</span><span class="lang-en">Callout example</span></h3>
+        <p><span class="lang-zh">可用 callout-start / callout-open / callout-rebuild / callout-ok。</span><span class="lang-en">Use callout-start / callout-open / callout-rebuild / callout-ok.</span></p>
+      </div>
+    </article>
+  </section>
+    </main>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p><span class="lang-zh">專案根目錄：</span><span class="lang-en">Project root:</span> <code>202_Omniverse</code></p>
+    <p><span class="lang-zh">離線自包含技術文件 · 無外部 CSS／JS／字型／圖片</span><span class="lang-en">Offline self-contained technical doc · No external CSS / JS / fonts / images</span></p>
+  </div>
+</footer>
+
+
+<script>
+(function () {
+  var root = document.documentElement;
+  var themeToggle = document.getElementById("theme-toggle");
+  var menuToggle = document.getElementById("menu-toggle");
+  var tocMobile = document.getElementById("toc-mobile");
+  var langZh = document.getElementById("lang-zh");
+  var langEn = document.getElementById("lang-en");
+  var dark = root.getAttribute("data-theme") !== "light";
+  var lang = root.getAttribute("data-lang") === "en" ? "en" : "zh";
+
+  function applyTheme() {
+    if (!themeToggle) return;
+    var lightLabel = themeToggle.querySelector(".lang-zh");
+    var lightLabelEn = themeToggle.querySelector(".lang-en");
+    if (dark) {
+      root.setAttribute("data-theme", "dark");
+      themeToggle.setAttribute("aria-pressed", "true");
+      if (lightLabel) lightLabel.textContent = "淺色主題";
+      if (lightLabelEn) lightLabelEn.textContent = "Light theme";
+    } else {
+      root.setAttribute("data-theme", "light");
+      themeToggle.setAttribute("aria-pressed", "false");
+      if (lightLabel) lightLabel.textContent = "深色主題";
+      if (lightLabelEn) lightLabelEn.textContent = "Dark theme";
+    }
+  }
+
+  function applyLang() {
+    root.setAttribute("data-lang", lang);
+    root.setAttribute("lang", lang === "en" ? "en" : "zh-Hant");
+    if (langZh) {
+      langZh.classList.toggle("is-active", lang === "zh");
+      langZh.setAttribute("aria-pressed", lang === "zh" ? "true" : "false");
+    }
+    if (langEn) {
+      langEn.classList.toggle("is-active", lang === "en");
+      langEn.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+    }
+  }
+
+  applyLang();
+
+  if (langZh) {
+    langZh.addEventListener("click", function () {
+      lang = "zh";
+      applyLang();
+    });
+  }
+
+  if (langEn) {
+    langEn.addEventListener("click", function () {
+      lang = "en";
+      applyLang();
+    });
+  }
+
+  if (themeToggle) {
+    applyTheme();
+    themeToggle.addEventListener("click", function () {
+      dark = !dark;
+      applyTheme();
+    });
+  }
+
+  if (menuToggle && tocMobile) {
+    menuToggle.addEventListener("click", function () {
+      var open = tocMobile.hasAttribute("hidden") === false;
+      if (open) {
+        tocMobile.setAttribute("hidden", "");
+        menuToggle.setAttribute("aria-expanded", "false");
+      } else {
+        tocMobile.removeAttribute("hidden");
+        menuToggle.setAttribute("aria-expanded", "true");
+      }
+    });
+
+    tocMobile.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        tocMobile.setAttribute("hidden", "");
+        menuToggle.setAttribute("aria-expanded", "false");
+      });
+    });
+  }
+})();
+</script>
+</body>
+</html>

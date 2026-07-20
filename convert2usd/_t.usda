@@ -1,0 +1,12 @@
+#usda 1.0
+(
+    defaultPrim = "C"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+def Cube "C"
+{
+    double size = 1.0
+    float3 xformOp:scale = (0.6, 0.6, 3.0)
+    uniform token[] xformOpOrder = ["xformOp:scale"]
+}

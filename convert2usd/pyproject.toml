@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bim-column-to-usd"
+version = "0.1.0"
+description = "Convert CadToBuilding column, beam, slab, and wall JSON into OpenUSD USDA stages, including wall cutting."
+readme = "README.md"
+requires-python = ">=3.9,<3.15"
+dependencies = [
+    "openpyxl>=3.1,<4",
+    "usd-core==26.5",
+]
+
+[project.scripts]
+bim-columns-to-usd = "column_usd.cli:main"
+bim-beams-to-usd = "column_usd.beam_cli:main"
+bim-slabs-to-usd = "column_usd.slab_cli:main"
+bim-walls-to-usd = "column_usd.wall_cli:main"
+bim-cut-walls-to-usd = "column_usd.wall_cut_cli:main"
+bim-building-to-usd = "column_usd.batch_cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+column_usd = ["py.typed"]
+

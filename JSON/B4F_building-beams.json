@@ -1,0 +1,5951 @@
+{
+  "schemaVersion": "1.1",
+  "unit": "cm",
+  "source": {
+    "application": "CadToBuilding.CadExchangeToBuildingHost",
+    "drawingName": "PLAN",
+    "exportedAt": "2026-07-08T00:37:38Z"
+  },
+  "coordinateReference": {
+    "originType": "GridIntersection",
+    "horizontalGrid": "1",
+    "verticalGrid": "A",
+    "originX": 19700.162,
+    "originY": 4742.0959999999995,
+    "unit": "cm",
+    "startXRule": "rawStartX - originX",
+    "startYRule": "rawStartY - originY",
+    "endXRule": "rawEndX - originX",
+    "endYRule": "rawEndY - originY"
+  },
+  "floor": {
+    "name": "B4F",
+    "sourceLayer": "FLOOR",
+    "frameHandle": "37848C",
+    "textHandle": "37848B",
+    "boundingBox": {
+      "minX": 18692.635999999999,
+      "minY": -428.20600000000002,
+      "maxX": 22518.403999999999,
+      "maxY": 5325.6000000000004
+    }
+  },
+  "beamTextFrameExtraction": {
+    "sourceLayer": "FLOOR-BEAM-TEXT",
+    "floorName": "B4F",
+    "foundFrames": 2,
+    "foundTexts": 16,
+    "foundRows": 5,
+    "rows": [
+      {
+        "rowIndex": 1,
+        "anchorY": 366.91000000000003,
+        "combinedText": "\u6A13\u7248\u539A\u5EA6 | 20 cm | \u5C0F\u6881(b\u6216cb\u958B\u982D\u8005) | 35 x 70 cm",
+        "items": [
+          {
+            "frameHandle": "3F6F5",
+            "textHandle": "3F6FF",
+            "rawText": "\u6A13\u7248\u539A\u5EA6",
+            "position": {
+              "x": 20384.700000000001,
+              "y": 367.48399999999998
+            }
+          },
+          {
+            "frameHandle": "3F6F5",
+            "textHandle": "3F703",
+            "rawText": "20 cm",
+            "position": {
+              "x": 20970.342000000001,
+              "y": 367.48399999999998
+            }
+          },
+          {
+            "frameHandle": "3581D8",
+            "textHandle": "3581DF",
+            "rawText": "\u5C0F\u6881(b\u6216cb\u958B\u982D\u8005)",
+            "position": {
+              "x": 21233.235000000001,
+              "y": 365.18599999999998
+            }
+          },
+          {
+            "frameHandle": "3581D8",
+            "textHandle": "3581E3",
+            "rawText": "35 x 70 cm",
+            "position": {
+              "x": 21662.008999999998,
+              "y": 367.48399999999998
+            }
+          }
+        ]
+      },
+      {
+        "rowIndex": 2,
+        "anchorY": 276.33499999999998,
+        "combinedText": "\u5927\u6881(G\u6216CG\u958B\u982D\u8005) | 50 x 75 cm | \u5C0F\u6881(k\u6216ck\u958B\u982D\u8005) | 30 x 60 cm",
+        "items": [
+          {
+            "frameHandle": "3F6F5",
+            "textHandle": "3F6FB",
+            "rawText": "\u5927\u6881(G\u6216CG\u958B\u982D\u8005)",
+            "position": {
+              "x": 20383.235000000001,
+              "y": 275.18599999999998
+            }
+          },
+          {
+            "frameHandle": "3F6F5",
+            "textHandle": "5200D",
+            "rawText": "50 x 75 cm",
+            "position": {
+              "x": 20812.008999999998,
+              "y": 277.48399999999998
+            }
+          },
+          {
+            "frameHandle": "3581D8",
+            "textHandle": "3581F1",
+            "rawText": "\u5C0F\u6881(k\u6216ck\u958B\u982D\u8005)",
+            "position": {
+              "x": 21233.235000000001,
+              "y": 275.18599999999998
+            }
+          },
+          {
+            "frameHandle": "3581D8",
+            "textHandle": "3581F2",
+            "rawText": "30 x 60 cm",
+            "position": {
+              "x": 21662.008999999998,
+              "y": 277.48399999999998
+            }
+          }
+        ]
+      },
+      {
+        "rowIndex": 3,
+        "anchorY": 186.33500000000001,
+        "combinedText": "\u5927\u6881(B\u6216CB\u958B\u982D\u8005) | 50 x 75 cm | \u5C0F\u6881(g\u6216cg\u958B\u982D\u8005) | 25 x 50 cm",
+        "items": [
+          {
+            "frameHandle": "3F6F5",
+            "textHandle": "3F707",
+            "rawText": "\u5927\u6881(B\u6216CB\u958B\u982D\u8005)",
+            "position": {
+              "x": 20383.235000000001,
+              "y": 185.18600000000001
+            }
+          },
+          {
+            "frameHandle": "3F6F5",
+            "textHandle": "3F708",
+            "rawText": "50 x 75 cm",
+            "position": {
+              "x": 20812.008999999998,
+              "y": 187.48400000000001
+            }
+          },
+          {
+            "frameHandle": "3581D8",
+            "textHandle": "3581E0",
+            "rawText": "\u5C0F\u6881(g\u6216cg\u958B\u982D\u8005)",
+            "position": {
+              "x": 21233.235000000001,
+              "y": 185.18600000000001
+            }
+          },
+          {
+            "frameHandle": "3581D8",
+            "textHandle": "3581E2",
+            "rawText": "25 x 50 cm",
+            "position": {
+              "x": 21662.008999999998,
+              "y": 187.48400000000001
+            }
+          }
+        ]
+      },
+      {
+        "rowIndex": 4,
+        "anchorY": 96.334999999999994,
+        "combinedText": "\u5468\u908A\u6881(WB\u958B\u982D\u8005) | 40 x 75 cm",
+        "items": [
+          {
+            "frameHandle": "3F6F5",
+            "textHandle": "3F70A",
+            "rawText": "\u5468\u908A\u6881(WB\u958B\u982D\u8005)",
+            "position": {
+              "x": 20383.235000000001,
+              "y": 95.186000000000007
+            }
+          },
+          {
+            "frameHandle": "3F6F5",
+            "textHandle": "3F70B",
+            "rawText": "40 x 75 cm",
+            "position": {
+              "x": 20812.008999999998,
+              "y": 97.483999999999995
+            }
+          }
+        ]
+      },
+      {
+        "rowIndex": 5,
+        "anchorY": 6.335,
+        "combinedText": "\u8ECA\u9053\u908A\u6881(DB\u958B\u982D\u8005) | 40 x 75 cm",
+        "items": [
+          {
+            "frameHandle": "3F6F5",
+            "textHandle": "C036D",
+            "rawText": "\u8ECA\u9053\u908A\u6881(DB\u958B\u982D\u8005)",
+            "position": {
+              "x": 20383.235000000001,
+              "y": 5.1859999999999999
+            }
+          },
+          {
+            "frameHandle": "3F6F5",
+            "textHandle": "C036E",
+            "rawText": "40 x 75 cm",
+            "position": {
+              "x": 20812.008999999998,
+              "y": 7.484
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "beamSizeRules": [
+    {
+      "prefixes": [
+        "b",
+        "cb"
+      ],
+      "description": "\u5C0F\u6881(b\u6216cb\u958B\u982D\u8005)",
+      "width": 35,
+      "depth": 70,
+      "unit": "cm",
+      "sourceRowIndex": 1,
+      "sourceText": "35 x 70 cm | \u5C0F\u6881(b\u6216cb\u958B\u982D\u8005)"
+    },
+    {
+      "prefixes": [
+        "G",
+        "CG"
+      ],
+      "description": "\u5927\u6881(G\u6216CG\u958B\u982D\u8005)",
+      "width": 50,
+      "depth": 75,
+      "unit": "cm",
+      "sourceRowIndex": 2,
+      "sourceText": "50 x 75 cm | \u5927\u6881(G\u6216CG\u958B\u982D\u8005)"
+    },
+    {
+      "prefixes": [
+        "k",
+        "ck"
+      ],
+      "description": "\u5C0F\u6881(k\u6216ck\u958B\u982D\u8005)",
+      "width": 30,
+      "depth": 60,
+      "unit": "cm",
+      "sourceRowIndex": 2,
+      "sourceText": "30 x 60 cm | \u5C0F\u6881(k\u6216ck\u958B\u982D\u8005)"
+    },
+    {
+      "prefixes": [
+        "B",
+        "CB"
+      ],
+      "description": "\u5927\u6881(B\u6216CB\u958B\u982D\u8005)",
+      "width": 50,
+      "depth": 75,
+      "unit": "cm",
+      "sourceRowIndex": 3,
+      "sourceText": "50 x 75 cm | \u5927\u6881(B\u6216CB\u958B\u982D\u8005)"
+    },
+    {
+      "prefixes": [
+        "g",
+        "cg"
+      ],
+      "description": "\u5C0F\u6881(g\u6216cg\u958B\u982D\u8005)",
+      "width": 25,
+      "depth": 50,
+      "unit": "cm",
+      "sourceRowIndex": 3,
+      "sourceText": "25 x 50 cm | \u5C0F\u6881(g\u6216cg\u958B\u982D\u8005)"
+    },
+    {
+      "prefixes": [
+        "WB"
+      ],
+      "description": "\u5468\u908A\u6881(WB\u958B\u982D\u8005)",
+      "width": 40,
+      "depth": 75,
+      "unit": "cm",
+      "sourceRowIndex": 4,
+      "sourceText": "40 x 75 cm | \u5468\u908A\u6881(WB\u958B\u982D\u8005)"
+    },
+    {
+      "prefixes": [
+        "DB"
+      ],
+      "description": "\u8ECA\u9053\u908A\u6881(DB\u958B\u982D\u8005)",
+      "width": 40,
+      "depth": 75,
+      "unit": "cm",
+      "sourceRowIndex": 5,
+      "sourceText": "40 x 75 cm | \u8ECA\u9053\u908A\u6881(DB\u958B\u982D\u8005)"
+    }
+  ],
+  "elements": [
+    {
+      "type": "Beam",
+      "id": "BEAM-0001",
+      "name": "b1",
+      "sourceHandle": "11E041\u002B11E042",
+      "sourceLayer": "BEAM",
+      "geometry": {
+        "startX": 512.5,
+        "startY": -2305,
+        "endX": 512.5,
+        "endY": -1460,
+        "width": 35,
+        "depth": 70,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "b1",
+        "comments": "b1-2"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 20212.662,
+          "y": 2437.096
+        },
+        "rawEnd": {
+          "x": 20212.662,
+          "y": 3282.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 20195.162,
+          "minY": 2437.096,
+          "maxX": 20230.162,
+          "maxY": 3282.096
+        },
+        "relativeBoundingBox": {
+          "minX": 495,
+          "minY": -2305,
+          "maxX": 530,
+          "maxY": -1460
+        },
+        "beamMark": "b1",
+        "beamMarkText": "b1-2",
+        "markSourceHandle": "ED030",
+        "markSourceLayer": "b-TEXT",
+        "markRawPoint": {
+          "x": 20172.669000000002,
+          "y": 2889.596
+        },
+        "markAnchorPoint": {
+          "x": 20172.669000000002,
+          "y": 2889.596
+        },
+        "markInsertionPoint": {
+          "x": 20187.669000000002,
+          "y": 2836.0250000000001
+        },
+        "markDistance": 22.492999999999999,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 35,
+          "depth": 70,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "35 x 70 cm | \u5C0F\u6881(b\u6216cb\u958B\u982D\u8005)",
+          "matchedPrefix": "b",
+          "sourceRowIndex": 1
+        },
+        "originalScannedGeometry": {
+          "width": 35,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0002",
+      "name": "b1",
+      "sourceHandle": "11E043\u002B11E044",
+      "sourceLayer": "BEAM",
+      "geometry": {
+        "startX": 512.5,
+        "startY": -1410,
+        "endX": 512.5,
+        "endY": -860,
+        "width": 35,
+        "depth": 70,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "b1",
+        "comments": "b1-3"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 20212.662,
+          "y": 3332.096
+        },
+        "rawEnd": {
+          "x": 20212.662,
+          "y": 3882.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 20195.162,
+          "minY": 3332.096,
+          "maxX": 20230.162,
+          "maxY": 3882.096
+        },
+        "relativeBoundingBox": {
+          "minX": 495,
+          "minY": -1410,
+          "maxX": 530,
+          "maxY": -860
+        },
+        "beamMark": "b1",
+        "beamMarkText": "b1-3",
+        "markSourceHandle": "ED02F",
+        "markSourceLayer": "b-TEXT",
+        "markRawPoint": {
+          "x": 20172.669000000002,
+          "y": 3592.096
+        },
+        "markAnchorPoint": {
+          "x": 20172.669000000002,
+          "y": 3592.096
+        },
+        "markInsertionPoint": {
+          "x": 20187.669000000002,
+          "y": 3538.5250000000001
+        },
+        "markDistance": 22.492999999999999,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 35,
+          "depth": 70,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "35 x 70 cm | \u5C0F\u6881(b\u6216cb\u958B\u982D\u8005)",
+          "matchedPrefix": "b",
+          "sourceRowIndex": 1
+        },
+        "originalScannedGeometry": {
+          "width": 35,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0003",
+      "name": "b1",
+      "sourceHandle": "11E045\u002B11E046",
+      "sourceLayer": "BEAM",
+      "geometry": {
+        "startX": 512.5,
+        "startY": -810,
+        "endX": 512.5,
+        "endY": -90,
+        "width": 35,
+        "depth": 70,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "b1",
+        "comments": "b1-4"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 20212.662,
+          "y": 3932.096
+        },
+        "rawEnd": {
+          "x": 20212.662,
+          "y": 4652.0959999999995
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 20195.162,
+          "minY": 3932.096,
+          "maxX": 20230.162,
+          "maxY": 4652.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 495,
+          "minY": -810,
+          "maxX": 530,
+          "maxY": -90
+        },
+        "beamMark": "b1",
+        "beamMarkText": "b1-4",
+        "markSourceHandle": "ED02E",
+        "markSourceLayer": "b-TEXT",
+        "markRawPoint": {
+          "x": 20172.669000000002,
+          "y": 4274.5959999999995
+        },
+        "markAnchorPoint": {
+          "x": 20172.669000000002,
+          "y": 4274.5959999999995
+        },
+        "markInsertionPoint": {
+          "x": 20187.669000000002,
+          "y": 4220.3109999999997
+        },
+        "markDistance": 22.492999999999999,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 35,
+          "depth": 70,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "35 x 70 cm | \u5C0F\u6881(b\u6216cb\u958B\u982D\u8005)",
+          "matchedPrefix": "b",
+          "sourceRowIndex": 1
+        },
+        "originalScannedGeometry": {
+          "width": 35,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0004",
+      "name": "WB",
+      "sourceHandle": "130898\u002B130899\u002BC1519@markSplit1",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": -285,
+        "startY": -70,
+        "endX": 1160,
+        "endY": -70,
+        "width": 40,
+        "depth": 75,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "WB",
+        "comments": "WB"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 19415.162,
+          "y": 4672.0959999999995
+        },
+        "rawEnd": {
+          "x": 20860.162,
+          "y": 4672.0959999999995
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 19415.162,
+          "minY": 4652.0959999999995,
+          "maxX": 20860.162,
+          "maxY": 4692.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": -285,
+          "minY": -90,
+          "maxX": 1160,
+          "maxY": -50
+        },
+        "beamMark": "WB",
+        "beamMarkText": "WB",
+        "markSourceHandle": "1F04FC",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 20772.615000000002,
+          "y": 4626.4409999999998
+        },
+        "markAnchorPoint": {
+          "x": 20772.615000000002,
+          "y": 4626.4409999999998
+        },
+        "markInsertionPoint": {
+          "x": 20745.472000000002,
+          "y": 4611.4409999999998
+        },
+        "markDistance": 25.655000000000001,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 40,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "40 x 75 cm | \u5468\u908A\u6881(WB\u958B\u982D\u8005)",
+          "matchedPrefix": "WB",
+          "sourceRowIndex": 4
+        },
+        "originalScannedGeometry": {
+          "width": 40,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0005",
+      "name": "DB4",
+      "sourceHandle": "130898\u002B130899\u002BC1519@markSplit2",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1160,
+        "startY": -70,
+        "endX": 1630,
+        "endY": -70,
+        "width": 40,
+        "depth": 75,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "DB4",
+        "comments": "DB4"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 20860.162,
+          "y": 4672.0959999999995
+        },
+        "rawEnd": {
+          "x": 21330.162,
+          "y": 4672.0959999999995
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 20860.162,
+          "minY": 4652.0959999999995,
+          "maxX": 21330.162,
+          "maxY": 4692.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 1160,
+          "minY": -90,
+          "maxX": 1630,
+          "maxY": -50
+        },
+        "beamMark": "DB4",
+        "beamMarkText": "DB4",
+        "markSourceHandle": "520C0",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 21203.580999999998,
+          "y": 4624.4399999999996
+        },
+        "markAnchorPoint": {
+          "x": 21203.580999999998,
+          "y": 4624.4399999999996
+        },
+        "markInsertionPoint": {
+          "x": 21162.866999999998,
+          "y": 4609.4399999999996
+        },
+        "markDistance": 27.655999999999999,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 40,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "40 x 75 cm | \u8ECA\u9053\u908A\u6881(DB\u958B\u982D\u8005)",
+          "matchedPrefix": "DB",
+          "sourceRowIndex": 5
+        },
+        "originalScannedGeometry": {
+          "width": 40,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0006",
+      "name": "ERROR",
+      "sourceHandle": "130898\u002B130899\u002BC1519@markSplit3",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1630,
+        "startY": -70,
+        "endX": 1840.01,
+        "endY": -70,
+        "width": 40,
+        "depth": 100,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "ERROR",
+        "comments": "ERROR"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 21330.162,
+          "y": 4672.0959999999995
+        },
+        "rawEnd": {
+          "x": 21540.171999999999,
+          "y": 4672.0959999999995
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 21330.162,
+          "minY": 4652.0959999999995,
+          "maxX": 21540.171999999999,
+          "maxY": 4692.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 1630,
+          "minY": -90,
+          "maxX": 1840.01,
+          "maxY": -50
+        },
+        "beamMark": "ERROR",
+        "beamMarkText": "ERROR",
+        "markSourceHandle": "",
+        "markSourceLayer": "",
+        "markRawPoint": {
+          "x": 0,
+          "y": 0
+        },
+        "markAnchorPoint": {
+          "x": 0,
+          "y": 0
+        },
+        "markInsertionPoint": {
+          "x": 0,
+          "y": 0
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 40,
+          "depth": 100,
+          "unit": "cm",
+          "source": "DefaultBeamDepth",
+          "sourceText": "",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 40,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0007",
+      "name": "WB1",
+      "sourceHandle": "130898\u002B130899\u002BC1519@markSplit4",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1840.01,
+        "startY": -70,
+        "endX": 2330.7800000000002,
+        "endY": -70,
+        "width": 60,
+        "depth": 75,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "WB1",
+        "comments": "WB1(60x75)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 21540.171999999999,
+          "y": 4672.0959999999995
+        },
+        "rawEnd": {
+          "x": 22030.941999999999,
+          "y": 4672.0959999999995
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 21540.171999999999,
+          "minY": 4652.0959999999995,
+          "maxX": 22030.941999999999,
+          "maxY": 4692.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 1840.01,
+          "minY": -90,
+          "maxX": 2330.7800000000002,
+          "maxY": -50
+        },
+        "beamMark": "WB1",
+        "beamMarkText": "WB1(60x75)",
+        "markSourceHandle": "27D582",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 21830.880000000001,
+          "y": 4663.9319999999998
+        },
+        "markAnchorPoint": {
+          "x": 21830.880000000001,
+          "y": 4663.9319999999998
+        },
+        "markInsertionPoint": {
+          "x": 21703.023000000001,
+          "y": 4651.0749999999998
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 60,
+          "depth": 75,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "WB1(60x75)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 40,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0008",
+      "name": "WB",
+      "sourceHandle": "13089A\u002B520E5#0@markSplit1",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": -265,
+        "startY": -2820,
+        "endX": -265,
+        "endY": -2280,
+        "width": 40,
+        "depth": 75,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "WB",
+        "comments": "WB"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 19435.162,
+          "y": 1922.096
+        },
+        "rawEnd": {
+          "x": 19435.162,
+          "y": 2462.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 19415.162,
+          "minY": 1922.096,
+          "maxX": 19455.162,
+          "maxY": 2462.096
+        },
+        "relativeBoundingBox": {
+          "minX": -285,
+          "minY": -2820,
+          "maxX": -245,
+          "maxY": -2280
+        },
+        "beamMark": "WB",
+        "beamMarkText": "WB",
+        "markSourceHandle": "520E6",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 19477.717000000001,
+          "y": 2373.404
+        },
+        "markAnchorPoint": {
+          "x": 19477.717000000001,
+          "y": 2373.404
+        },
+        "markInsertionPoint": {
+          "x": 19492.717000000001,
+          "y": 2346.261
+        },
+        "markDistance": 22.555,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 40,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "40 x 75 cm | \u5468\u908A\u6881(WB\u958B\u982D\u8005)",
+          "matchedPrefix": "WB",
+          "sourceRowIndex": 4
+        },
+        "originalScannedGeometry": {
+          "width": 40,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0009",
+      "name": "WB",
+      "sourceHandle": "13089A\u002B520E5#0@markSplit2",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": -265,
+        "startY": -2280,
+        "endX": -265,
+        "endY": -1455,
+        "width": 40,
+        "depth": 75,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "WB",
+        "comments": "WB"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 19435.162,
+          "y": 2462.096
+        },
+        "rawEnd": {
+          "x": 19435.162,
+          "y": 3287.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 19415.162,
+          "minY": 2462.096,
+          "maxX": 19455.162,
+          "maxY": 3287.096
+        },
+        "relativeBoundingBox": {
+          "minX": -285,
+          "minY": -2280,
+          "maxX": -245,
+          "maxY": -1455
+        },
+        "beamMark": "WB",
+        "beamMarkText": "WB",
+        "markSourceHandle": "520CE",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 19477.717000000001,
+          "y": 2864.0700000000002
+        },
+        "markAnchorPoint": {
+          "x": 19477.717000000001,
+          "y": 2864.0700000000002
+        },
+        "markInsertionPoint": {
+          "x": 19492.717000000001,
+          "y": 2836.9270000000001
+        },
+        "markDistance": 22.555,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 40,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "40 x 75 cm | \u5468\u908A\u6881(WB\u958B\u982D\u8005)",
+          "matchedPrefix": "WB",
+          "sourceRowIndex": 4
+        },
+        "originalScannedGeometry": {
+          "width": 40,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0010",
+      "name": "WB",
+      "sourceHandle": "13089A\u002B520E5#0@markSplit3",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": -265,
+        "startY": -1455,
+        "endX": -265,
+        "endY": -855,
+        "width": 40,
+        "depth": 75,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "WB",
+        "comments": "WB"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 19435.162,
+          "y": 3287.096
+        },
+        "rawEnd": {
+          "x": 19435.162,
+          "y": 3887.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 19415.162,
+          "minY": 3287.096,
+          "maxX": 19455.162,
+          "maxY": 3887.096
+        },
+        "relativeBoundingBox": {
+          "minX": -285,
+          "minY": -1455,
+          "maxX": -245,
+          "maxY": -855
+        },
+        "beamMark": "WB",
+        "beamMarkText": "WB",
+        "markSourceHandle": "520CF",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 19477.717000000001,
+          "y": 3588.9589999999998
+        },
+        "markAnchorPoint": {
+          "x": 19477.717000000001,
+          "y": 3588.9589999999998
+        },
+        "markInsertionPoint": {
+          "x": 19492.717000000001,
+          "y": 3561.8159999999998
+        },
+        "markDistance": 22.555,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 40,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "40 x 75 cm | \u5468\u908A\u6881(WB\u958B\u982D\u8005)",
+          "matchedPrefix": "WB",
+          "sourceRowIndex": 4
+        },
+        "originalScannedGeometry": {
+          "width": 40,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0011",
+      "name": "WB",
+      "sourceHandle": "13089A\u002B520E5#0@markSplit4",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": -265,
+        "startY": -855,
+        "endX": -265,
+        "endY": -50,
+        "width": 40,
+        "depth": 75,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "WB",
+        "comments": "WB"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 19435.162,
+          "y": 3887.096
+        },
+        "rawEnd": {
+          "x": 19435.162,
+          "y": 4692.0959999999995
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 19415.162,
+          "minY": 3887.096,
+          "maxX": 19455.162,
+          "maxY": 4692.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": -285,
+          "minY": -855,
+          "maxX": -245,
+          "maxY": -50
+        },
+        "beamMark": "WB",
+        "beamMarkText": "WB",
+        "markSourceHandle": "520D0",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 19477.717000000001,
+          "y": 4293.5320000000002
+        },
+        "markAnchorPoint": {
+          "x": 19477.717000000001,
+          "y": 4293.5320000000002
+        },
+        "markInsertionPoint": {
+          "x": 19492.717000000001,
+          "y": 4266.3890000000001
+        },
+        "markDistance": 22.555,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 40,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "40 x 75 cm | \u5468\u908A\u6881(WB\u958B\u982D\u8005)",
+          "matchedPrefix": "WB",
+          "sourceRowIndex": 4
+        },
+        "originalScannedGeometry": {
+          "width": 40,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0012",
+      "name": "WB2",
+      "sourceHandle": "13089B\u002B2050A1",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": -255,
+        "startY": -3535,
+        "endX": -140,
+        "endY": -3535,
+        "width": 30,
+        "depth": 75,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "WB2",
+        "comments": "WB2(30x75)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 19445.162,
+          "y": 1207.096
+        },
+        "rawEnd": {
+          "x": 19560.162,
+          "y": 1207.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 19445.162,
+          "minY": 1192.096,
+          "maxX": 19560.162,
+          "maxY": 1222.096
+        },
+        "relativeBoundingBox": {
+          "minX": -255,
+          "minY": -3550,
+          "maxX": -140,
+          "maxY": -3520
+        },
+        "beamMark": "WB2",
+        "beamMarkText": "WB2(30x75)",
+        "markSourceHandle": "520CB",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 19522.704000000002,
+          "y": 1244.954
+        },
+        "markAnchorPoint": {
+          "x": 19522.704000000002,
+          "y": 1244.954
+        },
+        "markInsertionPoint": {
+          "x": 19391.990000000002,
+          "y": 1232.096
+        },
+        "markDistance": 22.856999999999999,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 30,
+          "depth": 75,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "WB2(30x75)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 30,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0013",
+      "name": "DB4",
+      "sourceHandle": "1308A4#0\u002B205076",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 2364.9850000000001,
+        "startY": -900,
+        "endX": 2364.9929999999999,
+        "endY": -1405,
+        "width": 40,
+        "depth": 75,
+        "rotationDegree": 90.001000000000005
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "DB4",
+        "comments": "DB4"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 22065.147000000001,
+          "y": 3842.0970000000002
+        },
+        "rawEnd": {
+          "x": 22065.154999999999,
+          "y": 3337.0970000000002
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 22045.147000000001,
+          "minY": 3337.096,
+          "maxX": 22085.154999999999,
+          "maxY": 3842.0970000000002
+        },
+        "relativeBoundingBox": {
+          "minX": 2344.9850000000001,
+          "minY": -1405,
+          "maxX": 2384.9929999999999,
+          "maxY": -900
+        },
+        "beamMark": "DB4",
+        "beamMarkText": "DB4",
+        "markSourceHandle": "520C1",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 22015.405999999999,
+          "y": 3592.096
+        },
+        "markAnchorPoint": {
+          "x": 22015.405999999999,
+          "y": 3592.096
+        },
+        "markInsertionPoint": {
+          "x": 22030.405999999999,
+          "y": 3551.3820000000001
+        },
+        "markDistance": 29.745000000000001,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 40,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "40 x 75 cm | \u8ECA\u9053\u908A\u6881(DB\u958B\u982D\u8005)",
+          "matchedPrefix": "DB",
+          "sourceRowIndex": 5
+        },
+        "originalScannedGeometry": {
+          "width": 40.000999999999998,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0014",
+      "name": "G3",
+      "sourceHandle": "150C64\u002B167658",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1670,
+        "startY": -1435,
+        "endX": 2345,
+        "endY": -1435,
+        "width": 50,
+        "depth": 75,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "G3",
+        "comments": "G3-4"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 21370.162,
+          "y": 3307.096
+        },
+        "rawEnd": {
+          "x": 22045.162,
+          "y": 3307.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 21370.162,
+          "minY": 3282.096,
+          "maxX": 22045.162,
+          "maxY": 3332.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1670,
+          "minY": -1460,
+          "maxX": 2345,
+          "maxY": -1410
+        },
+        "beamMark": "G3",
+        "beamMarkText": "G3-4",
+        "markSourceHandle": "52117",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 21819.152999999998,
+          "y": 3360.5309999999999
+        },
+        "markAnchorPoint": {
+          "x": 21819.152999999998,
+          "y": 3360.5309999999999
+        },
+        "markInsertionPoint": {
+          "x": 21760.580999999998,
+          "y": 3345.5309999999999
+        },
+        "markDistance": 28.434000000000001,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 50,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "50 x 75 cm | \u5927\u6881(G\u6216CG\u958B\u982D\u8005)",
+          "matchedPrefix": "G",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 50,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0015",
+      "name": "k4",
+      "sourceHandle": "150C67\u002B64926",
+      "sourceLayer": "BEAM",
+      "geometry": {
+        "startX": 1975,
+        "startY": -1969.4970000000001,
+        "endX": 1975,
+        "endY": -1460,
+        "width": 30,
+        "depth": 60,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "k4",
+        "comments": "k4"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 21675.162,
+          "y": 2772.5999999999999
+        },
+        "rawEnd": {
+          "x": 21675.162,
+          "y": 3282.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 21660.162,
+          "minY": 2772.5999999999999,
+          "maxX": 21690.162,
+          "maxY": 3282.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1960,
+          "minY": -1969.4970000000001,
+          "maxX": 1990,
+          "maxY": -1460
+        },
+        "beamMark": "k4",
+        "beamMarkText": "k4",
+        "markSourceHandle": "64927",
+        "markSourceLayer": "b-TEXT",
+        "markRawPoint": {
+          "x": 21635.162,
+          "y": 3007.8380000000002
+        },
+        "markAnchorPoint": {
+          "x": 21635.162,
+          "y": 3007.8380000000002
+        },
+        "markInsertionPoint": {
+          "x": 21650.162,
+          "y": 2984.9810000000002
+        },
+        "markDistance": 25,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 30,
+          "depth": 60,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "30 x 60 cm | \u5C0F\u6881(k\u6216ck\u958B\u982D\u8005)",
+          "matchedPrefix": "k",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 30,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0016",
+      "name": "G4",
+      "sourceHandle": "150C68\u002B52078",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1065,
+        "startY": -2270,
+        "endX": 1625,
+        "endY": -2270,
+        "width": 70,
+        "depth": 65,
+        "rotationDegree": 180
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "G4",
+        "comments": "G4-3 (70x65)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 20765.162,
+          "y": 2472.096
+        },
+        "rawEnd": {
+          "x": 21325.162,
+          "y": 2472.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 20765.162,
+          "minY": 2437.096,
+          "maxX": 21325.162,
+          "maxY": 2507.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1065,
+          "minY": -2305,
+          "maxX": 1625,
+          "maxY": -2235
+        },
+        "beamMark": "G4",
+        "beamMarkText": "G4-3 (70x65)",
+        "markSourceHandle": "520AC",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 21043.178,
+          "y": 2529.9540000000002
+        },
+        "markAnchorPoint": {
+          "x": 21043.178,
+          "y": 2529.9540000000002
+        },
+        "markInsertionPoint": {
+          "x": 20869.607,
+          "y": 2517.096
+        },
+        "markDistance": 22.856999999999999,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 70,
+          "depth": 65,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "G4-3 (70x65)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 70,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0017",
+      "name": "G4",
+      "sourceHandle": "150C69\u002B52077",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1720,
+        "startY": -2270,
+        "endX": 1960,
+        "endY": -2270,
+        "width": 70,
+        "depth": 65,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "G4",
+        "comments": "G4-4(70x65)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 21420.162,
+          "y": 2472.096
+        },
+        "rawEnd": {
+          "x": 21660.162,
+          "y": 2472.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 21420.162,
+          "minY": 2437.096,
+          "maxX": 21660.162,
+          "maxY": 2507.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1720,
+          "minY": -2305,
+          "maxX": 1960,
+          "maxY": -2235
+        },
+        "beamMark": "G4",
+        "beamMarkText": "G4-4(70x65)",
+        "markSourceHandle": "520AD",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 21537.662,
+          "y": 2529.9540000000002
+        },
+        "markAnchorPoint": {
+          "x": 21537.662,
+          "y": 2529.9540000000002
+        },
+        "markInsertionPoint": {
+          "x": 21391.233,
+          "y": 2517.096
+        },
+        "markDistance": 22.856999999999999,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 70,
+          "depth": 65,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "G4-4(70x65)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 70,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0018",
+      "name": "BC",
+      "sourceHandle": "1C9F1A\u002B1C9F1B",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1647.5,
+        "startY": -2190,
+        "endX": 1647.5,
+        "endY": -1500,
+        "width": 45,
+        "depth": 65,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "BC",
+        "comments": "BC-3(45x65)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 21347.662,
+          "y": 2552.096
+        },
+        "rawEnd": {
+          "x": 21347.662,
+          "y": 3242.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 21325.162,
+          "minY": 2552.096,
+          "maxX": 21370.162,
+          "maxY": 3242.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1625,
+          "minY": -2190,
+          "maxX": 1670,
+          "maxY": -1500
+        },
+        "beamMark": "BC",
+        "beamMarkText": "BC-3(45x65)",
+        "markSourceHandle": "52170",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 21298.903999999999,
+          "y": 2892.1709999999998
+        },
+        "markAnchorPoint": {
+          "x": 21298.903999999999,
+          "y": 2892.1709999999998
+        },
+        "markInsertionPoint": {
+          "x": 21311.760999999999,
+          "y": 2745.0279999999998
+        },
+        "markDistance": 26.257999999999999,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 45,
+          "depth": 65,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "BC-3(45x65)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 45,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0019",
+      "name": "b3",
+      "sourceHandle": "1C9F1C#1\u002B1C9F84",
+      "sourceLayer": "BEAM",
+      "geometry": {
+        "startX": 1977.5,
+        "startY": -1205,
+        "endX": 1977.5,
+        "endY": -920,
+        "width": 35,
+        "depth": 70,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "b3",
+        "comments": "b3-1"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 21677.662,
+          "y": 3537.096
+        },
+        "rawEnd": {
+          "x": 21677.662,
+          "y": 3822.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 21660.162,
+          "minY": 3537.096,
+          "maxX": 21695.162,
+          "maxY": 3822.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1960,
+          "minY": -1205,
+          "maxX": 1995,
+          "maxY": -920
+        },
+        "beamMark": "b3",
+        "beamMarkText": "b3-1",
+        "markSourceHandle": "1C9F82",
+        "markSourceLayer": "b-TEXT",
+        "markRawPoint": {
+          "x": 21632.013999999999,
+          "y": 3592.096
+        },
+        "markAnchorPoint": {
+          "x": 21632.013999999999,
+          "y": 3592.096
+        },
+        "markInsertionPoint": {
+          "x": 21647.013999999999,
+          "y": 3542.096
+        },
+        "markDistance": 28.148,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 35,
+          "depth": 70,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "35 x 70 cm | \u5C0F\u6881(b\u6216cb\u958B\u982D\u8005)",
+          "matchedPrefix": "b",
+          "sourceRowIndex": 1
+        },
+        "originalScannedGeometry": {
+          "width": 35,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0020",
+      "name": "b3",
+      "sourceHandle": "1C9F1F#1\u002B1C9F86",
+      "sourceLayer": "BEAM",
+      "geometry": {
+        "startX": 1005,
+        "startY": -437.5,
+        "endX": 1495,
+        "endY": -437.5,
+        "width": 35,
+        "depth": 70,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "b3",
+        "comments": "b3-3"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 20705.162,
+          "y": 4304.5959999999995
+        },
+        "rawEnd": {
+          "x": 21195.162,
+          "y": 4304.5959999999995
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 20705.162,
+          "minY": 4287.0959999999995,
+          "maxX": 21195.162,
+          "maxY": 4322.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 1005,
+          "minY": -455,
+          "maxX": 1495,
+          "maxY": -420
+        },
+        "beamMark": "b3",
+        "beamMarkText": "b3-3",
+        "markSourceHandle": "1C9F87",
+        "markSourceLayer": "b-TEXT",
+        "markRawPoint": {
+          "x": 21042.119999999999,
+          "y": 4349.4989999999998
+        },
+        "markAnchorPoint": {
+          "x": 21042.119999999999,
+          "y": 4349.4989999999998
+        },
+        "markInsertionPoint": {
+          "x": 21098.548999999999,
+          "y": 4364.4989999999998
+        },
+        "markDistance": 27.402000000000001,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 35,
+          "depth": 70,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "35 x 70 cm | \u5C0F\u6881(b\u6216cb\u958B\u982D\u8005)",
+          "matchedPrefix": "b",
+          "sourceRowIndex": 1
+        },
+        "originalScannedGeometry": {
+          "width": 35,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0021",
+      "name": "k3",
+      "sourceHandle": "1C9F21\u002B1C9F22",
+      "sourceLayer": "BEAM",
+      "geometry": {
+        "startX": 1160,
+        "startY": -420,
+        "endX": 1160,
+        "endY": -50,
+        "width": 30,
+        "depth": 60,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "k3",
+        "comments": "k3"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 20860.162,
+          "y": 4322.0959999999995
+        },
+        "rawEnd": {
+          "x": 20860.162,
+          "y": 4692.0959999999995
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 20845.162,
+          "minY": 4322.0959999999995,
+          "maxX": 20875.162,
+          "maxY": 4692.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 1145,
+          "minY": -420,
+          "maxX": 1175,
+          "maxY": -50
+        },
+        "beamMark": "k3",
+        "beamMarkText": "k3",
+        "markSourceHandle": "1C9F23",
+        "markSourceLayer": "b-TEXT",
+        "markRawPoint": {
+          "x": 20820.162,
+          "y": 4477.0959999999995
+        },
+        "markAnchorPoint": {
+          "x": 20820.162,
+          "y": 4477.0959999999995
+        },
+        "markInsertionPoint": {
+          "x": 20835.162,
+          "y": 4454.9539999999997
+        },
+        "markDistance": 25,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 30,
+          "depth": 60,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "30 x 60 cm | \u5C0F\u6881(k\u6216ck\u958B\u982D\u8005)",
+          "matchedPrefix": "k",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 30,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0022",
+      "name": "b2",
+      "sourceHandle": "1CA007\u002B1CA008",
+      "sourceLayer": "BEAM",
+      "geometry": {
+        "startX": 1320,
+        "startY": -1410,
+        "endX": 1320,
+        "endY": -875,
+        "width": 35,
+        "depth": 70,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "b2",
+        "comments": "b2-3"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 21020.162,
+          "y": 3332.096
+        },
+        "rawEnd": {
+          "x": 21020.162,
+          "y": 3867.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 21002.662,
+          "minY": 3332.096,
+          "maxX": 21037.662,
+          "maxY": 3867.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1302.5,
+          "minY": -1410,
+          "maxX": 1337.5,
+          "maxY": -875
+        },
+        "beamMark": "b2",
+        "beamMarkText": "b2-3",
+        "markSourceHandle": "1CA00B",
+        "markSourceLayer": "b-TEXT",
+        "markRawPoint": {
+          "x": 20977.662,
+          "y": 3582.096
+        },
+        "markAnchorPoint": {
+          "x": 20977.662,
+          "y": 3582.096
+        },
+        "markInsertionPoint": {
+          "x": 20992.662,
+          "y": 3525.6680000000001
+        },
+        "markDistance": 25,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 35,
+          "depth": 70,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "35 x 70 cm | \u5C0F\u6881(b\u6216cb\u958B\u982D\u8005)",
+          "matchedPrefix": "b",
+          "sourceRowIndex": 1
+        },
+        "originalScannedGeometry": {
+          "width": 35,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0023",
+      "name": "b2",
+      "sourceHandle": "1CA009\u002B1CA00A",
+      "sourceLayer": "BEAM",
+      "geometry": {
+        "startX": 1320,
+        "startY": -2235,
+        "endX": 1320,
+        "endY": -1460,
+        "width": 35,
+        "depth": 65,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "b2",
+        "comments": "b2-2(35x65)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 21020.162,
+          "y": 2507.096
+        },
+        "rawEnd": {
+          "x": 21020.162,
+          "y": 3282.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 21002.662,
+          "minY": 2507.096,
+          "maxX": 21037.662,
+          "maxY": 3282.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1302.5,
+          "minY": -2235,
+          "maxX": 1337.5,
+          "maxY": -1460
+        },
+        "beamMark": "b2",
+        "beamMarkText": "b2-2(35x65)",
+        "markSourceHandle": "1CA00C",
+        "markSourceLayer": "b-TEXT",
+        "markRawPoint": {
+          "x": 20979.805,
+          "y": 2877.096
+        },
+        "markAnchorPoint": {
+          "x": 20979.805,
+          "y": 2877.096
+        },
+        "markInsertionPoint": {
+          "x": 20992.662,
+          "y": 2732.096
+        },
+        "markDistance": 22.856999999999999,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 35,
+          "depth": 65,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "b2-2(35x65)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 35,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0024",
+      "name": "g1",
+      "sourceHandle": "1F04FD\u002B1F04FE",
+      "sourceLayer": "BEAM",
+      "geometry": {
+        "startX": -245,
+        "startY": -2438.5,
+        "endX": -50,
+        "endY": -2438.5,
+        "width": 25,
+        "depth": 50,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "g1",
+        "comments": "g1"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 19455.162,
+          "y": 2303.596
+        },
+        "rawEnd": {
+          "x": 19650.162,
+          "y": 2303.596
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 19455.162,
+          "minY": 2291.096,
+          "maxX": 19650.162,
+          "maxY": 2316.096
+        },
+        "relativeBoundingBox": {
+          "minX": -245,
+          "minY": -2451,
+          "maxX": -50,
+          "maxY": -2426
+        },
+        "beamMark": "g1",
+        "beamMarkText": "g1",
+        "markSourceHandle": "1F04FF",
+        "markSourceLayer": "b-TEXT",
+        "markRawPoint": {
+          "x": 19552.662,
+          "y": 2336.096
+        },
+        "markAnchorPoint": {
+          "x": 19552.662,
+          "y": 2336.096
+        },
+        "markInsertionPoint": {
+          "x": 19535.519,
+          "y": 2326.096
+        },
+        "markDistance": 20,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 25,
+          "depth": 50,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "25 x 50 cm | \u5C0F\u6881(g\u6216cg\u958B\u982D\u8005)",
+          "matchedPrefix": "g",
+          "sourceRowIndex": 3
+        },
+        "originalScannedGeometry": {
+          "width": 25,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0025",
+      "name": "WB",
+      "sourceHandle": "20508A\u002B20508B",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1980,
+        "startY": -2820,
+        "endX": 1980,
+        "endY": -1969.4970000000001,
+        "width": 40,
+        "depth": 75,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "WB",
+        "comments": "WB"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 21680.162,
+          "y": 1922.096
+        },
+        "rawEnd": {
+          "x": 21680.162,
+          "y": 2772.5999999999999
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 21660.162,
+          "minY": 1922.096,
+          "maxX": 21700.162,
+          "maxY": 2772.5999999999999
+        },
+        "relativeBoundingBox": {
+          "minX": 1960,
+          "minY": -2820,
+          "maxX": 2000,
+          "maxY": -1969.4970000000001
+        },
+        "beamMark": "WB",
+        "beamMarkText": "WB",
+        "markSourceHandle": "5216D",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 21635.162,
+          "y": 2182.096
+        },
+        "markAnchorPoint": {
+          "x": 21635.162,
+          "y": 2182.096
+        },
+        "markInsertionPoint": {
+          "x": 21650.162,
+          "y": 2154.9540000000002
+        },
+        "markDistance": 25,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 40,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "40 x 75 cm | \u5468\u908A\u6881(WB\u958B\u982D\u8005)",
+          "matchedPrefix": "WB",
+          "sourceRowIndex": 4
+        },
+        "originalScannedGeometry": {
+          "width": 40,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0026",
+      "name": "WB",
+      "sourceHandle": "20508C#0\u002B205091#0",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 2364.9940000000001,
+        "startY": -1460,
+        "endX": 2364.998,
+        "endY": -1815,
+        "width": 40,
+        "depth": 75,
+        "rotationDegree": 90.001000000000005
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "WB",
+        "comments": "WB"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 22065.155999999999,
+          "y": 3282.0970000000002
+        },
+        "rawEnd": {
+          "x": 22065.16,
+          "y": 2927.0970000000002
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 22045.155999999999,
+          "minY": 2887.096,
+          "maxX": 22085.161,
+          "maxY": 3282.0970000000002
+        },
+        "relativeBoundingBox": {
+          "minX": 2344.9940000000001,
+          "minY": -1855,
+          "maxX": 2384.9989999999998,
+          "maxY": -1460
+        },
+        "beamMark": "WB",
+        "beamMarkText": "WB",
+        "markSourceHandle": "13090D",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 22024.682000000001,
+          "y": 3075.5770000000002
+        },
+        "markAnchorPoint": {
+          "x": 22024.682000000001,
+          "y": 3075.5770000000002
+        },
+        "markInsertionPoint": {
+          "x": 22039.682000000001,
+          "y": 3048.4340000000002
+        },
+        "markDistance": 20.475999999999999,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 40,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "40 x 75 cm | \u5468\u908A\u6881(WB\u958B\u982D\u8005)",
+          "matchedPrefix": "WB",
+          "sourceRowIndex": 4
+        },
+        "originalScannedGeometry": {
+          "width": 40,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0027",
+      "name": "WB",
+      "sourceHandle": "20508C#1\u002B205091#1",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 2134.674,
+        "startY": -1835,
+        "endX": 2384.9989999999998,
+        "endY": -1835,
+        "width": 40,
+        "depth": 75,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "WB",
+        "comments": "WB"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 21834.835999999999,
+          "y": 2907.096
+        },
+        "rawEnd": {
+          "x": 22085.161,
+          "y": 2907.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 21818.558000000001,
+          "minY": 2887.096,
+          "maxX": 22085.161,
+          "maxY": 2927.096
+        },
+        "relativeBoundingBox": {
+          "minX": 2118.3960000000002,
+          "minY": -1855,
+          "maxX": 2384.9989999999998,
+          "maxY": -1815
+        },
+        "beamMark": "WB",
+        "beamMarkText": "WB",
+        "markSourceHandle": "13090E",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 21872.886999999999,
+          "y": 2952.5340000000001
+        },
+        "markAnchorPoint": {
+          "x": 21872.886999999999,
+          "y": 2952.5340000000001
+        },
+        "markInsertionPoint": {
+          "x": 21845.743999999999,
+          "y": 2937.5340000000001
+        },
+        "markDistance": 25.437999999999999,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 40,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "40 x 75 cm | \u5468\u908A\u6881(WB\u958B\u982D\u8005)",
+          "matchedPrefix": "WB",
+          "sourceRowIndex": 4
+        },
+        "originalScannedGeometry": {
+          "width": 40,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0028",
+      "name": "WB2",
+      "sourceHandle": "205097\u002B5338B@markSplit1",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1005,
+        "startY": -3535,
+        "endX": 1635,
+        "endY": -3535,
+        "width": 30,
+        "depth": 75,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "WB2",
+        "comments": "WB2(30x75)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 20705.162,
+          "y": 1207.096
+        },
+        "rawEnd": {
+          "x": 21335.162,
+          "y": 1207.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 20705.162,
+          "minY": 1192.096,
+          "maxX": 21335.162,
+          "maxY": 1222.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1005,
+          "minY": -3550,
+          "maxX": 1635,
+          "maxY": -3520
+        },
+        "beamMark": "WB2",
+        "beamMarkText": "WB2(30x75)",
+        "markSourceHandle": "520C8",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 21050.284,
+          "y": 1244.954
+        },
+        "markAnchorPoint": {
+          "x": 21050.284,
+          "y": 1244.954
+        },
+        "markInsertionPoint": {
+          "x": 20919.57,
+          "y": 1232.096
+        },
+        "markDistance": 22.856999999999999,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 30,
+          "depth": 75,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "WB2(30x75)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 30,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0029",
+      "name": "WB2",
+      "sourceHandle": "205097\u002B5338B@markSplit2",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1635,
+        "startY": -3535,
+        "endX": 1985,
+        "endY": -3535,
+        "width": 30,
+        "depth": 75,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "WB2",
+        "comments": "WB2(30x75)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 21335.162,
+          "y": 1207.096
+        },
+        "rawEnd": {
+          "x": 21685.162,
+          "y": 1207.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 21335.162,
+          "minY": 1192.096,
+          "maxX": 21685.162,
+          "maxY": 1222.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1635,
+          "minY": -3550,
+          "maxX": 1985,
+          "maxY": -3520
+        },
+        "beamMark": "WB2",
+        "beamMarkText": "WB2(30x75)",
+        "markSourceHandle": "520C9",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 21544.651999999998,
+          "y": 1244.954
+        },
+        "markAnchorPoint": {
+          "x": 21544.651999999998,
+          "y": 1244.954
+        },
+        "markInsertionPoint": {
+          "x": 21413.937999999998,
+          "y": 1232.096
+        },
+        "markDistance": 22.856999999999999,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 30,
+          "depth": 75,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "WB2(30x75)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 30,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0030",
+      "name": "WB1",
+      "sourceHandle": "20512C#1\u002B27D574#1@markSplit1",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 2325.424,
+        "startY": -51.109000000000002,
+        "endX": 2355.0889999999999,
+        "endY": -585.07899999999995,
+        "width": 60,
+        "depth": 75,
+        "rotationDegree": 93.180000000000007
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "WB1",
+        "comments": "WB1(60x75)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 22025.585999999999,
+          "y": 4690.9870000000001
+        },
+        "rawEnd": {
+          "x": 22055.251,
+          "y": 4157.0169999999998
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 22005.616999999998,
+          "minY": 4155.9080000000004,
+          "maxX": 22075.221000000001,
+          "maxY": 4692.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 2305.4549999999999,
+          "minY": -586.18799999999999,
+          "maxX": 2375.0590000000002,
+          "maxY": -50
+        },
+        "beamMark": "WB1",
+        "beamMarkText": "WB1(60x75)",
+        "markSourceHandle": "27D581",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 22037.413,
+          "y": 4403.4939999999997
+        },
+        "markAnchorPoint": {
+          "x": 22037.413,
+          "y": 4403.4939999999997
+        },
+        "markInsertionPoint": {
+          "x": 22050.27,
+          "y": 4275.6369999999997
+        },
+        "markDistance": 0,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 60,
+          "depth": 75,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "WB1(60x75)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 40,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0031",
+      "name": "DB4",
+      "sourceHandle": "20512C#1\u002B27D574#1@markSplit2",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 2355.0889999999999,
+        "startY": -585.07899999999995,
+        "endX": 2365.0309999999999,
+        "endY": -764.024,
+        "width": 40,
+        "depth": 75,
+        "rotationDegree": 93.180000000000007
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "DB4",
+        "comments": "DB4"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline\u002BMarkSplit",
+        "rawStart": {
+          "x": 22055.251,
+          "y": 4157.0169999999998
+        },
+        "rawEnd": {
+          "x": 22065.192999999999,
+          "y": 3978.0729999999999
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 22035.281999999999,
+          "minY": 3976.9630000000002,
+          "maxX": 22085.162,
+          "maxY": 4158.1270000000004
+        },
+        "relativeBoundingBox": {
+          "minX": 2335.1199999999999,
+          "minY": -765.13300000000004,
+          "maxX": 2385,
+          "maxY": -583.97000000000003
+        },
+        "beamMark": "DB4",
+        "beamMarkText": "DB4",
+        "markSourceHandle": "1CE03D",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 22013.887999999999,
+          "y": 4047.5549999999998
+        },
+        "markAnchorPoint": {
+          "x": 22013.887999999999,
+          "y": 4047.5549999999998
+        },
+        "markInsertionPoint": {
+          "x": 22028.887999999999,
+          "y": 4006.8409999999999
+        },
+        "markDistance": 27.370999999999999,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "MarkSplit",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 40,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "40 x 75 cm | \u8ECA\u9053\u908A\u6881(DB\u958B\u982D\u8005)",
+          "matchedPrefix": "DB",
+          "sourceRowIndex": 5
+        },
+        "originalScannedGeometry": {
+          "width": 40,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0032",
+      "name": "BB",
+      "sourceHandle": "2A8CF3\u002B52088",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1000,
+        "startY": -2375,
+        "endX": 1000.001,
+        "endY": -2740,
+        "width": 70,
+        "depth": 65,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "BB",
+        "comments": "BB-2(70x65)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 20700.162,
+          "y": 2367.096
+        },
+        "rawEnd": {
+          "x": 20700.163,
+          "y": 2002.097
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 20665.162,
+          "minY": 2002.096,
+          "maxX": 20735.163,
+          "maxY": 2367.0970000000002
+        },
+        "relativeBoundingBox": {
+          "minX": 965,
+          "minY": -2740,
+          "maxX": 1035.001,
+          "maxY": -2375
+        },
+        "beamMark": "BB",
+        "beamMarkText": "BB-2(70x65)",
+        "markSourceHandle": "5212B",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 20642.305,
+          "y": 2152.096
+        },
+        "markAnchorPoint": {
+          "x": 20642.305,
+          "y": 2152.096
+        },
+        "markInsertionPoint": {
+          "x": 20655.162,
+          "y": 2004.954
+        },
+        "markDistance": 22.858000000000001,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 70,
+          "depth": 65,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "BB-2(70x65)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 70,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0033",
+      "name": "b4",
+      "sourceHandle": "2AA470\u002B2AA471",
+      "sourceLayer": "BEAM",
+      "geometry": {
+        "startX": 1920.8969999999999,
+        "startY": -97.599000000000004,
+        "endX": 2323.241,
+        "endY": -498.245,
+        "width": 35,
+        "depth": 70,
+        "rotationDegree": 135.12100000000001
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "b4",
+        "comments": "b4"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 21621.059000000001,
+          "y": 4644.4970000000003
+        },
+        "rawEnd": {
+          "x": 22023.402999999998,
+          "y": 4243.8509999999997
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 21608.710999999999,
+          "minY": 4231.451,
+          "maxX": 22023.402999999998,
+          "maxY": 4644.4970000000003
+        },
+        "relativeBoundingBox": {
+          "minX": 1908.549,
+          "minY": -510.64600000000002,
+          "maxX": 2323.241,
+          "maxY": -97.599000000000004
+        },
+        "beamMark": "b4",
+        "beamMarkText": "b4",
+        "markSourceHandle": "2AA472",
+        "markSourceLayer": "b-TEXT",
+        "markRawPoint": {
+          "x": 21818.07,
+          "y": 4501.0069999999996
+        },
+        "markAnchorPoint": {
+          "x": 21818.07,
+          "y": 4501.0069999999996
+        },
+        "markInsertionPoint": {
+          "x": 21845.863000000001,
+          "y": 4494.4989999999998
+        },
+        "markDistance": 19.835999999999999,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 35,
+          "depth": 70,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "35 x 70 cm | \u5C0F\u6881(b\u6216cb\u958B\u982D\u8005)",
+          "matchedPrefix": "b",
+          "sourceRowIndex": 1
+        },
+        "originalScannedGeometry": {
+          "width": 35,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0034",
+      "name": "b5",
+      "sourceHandle": "344A96\u002B344A97",
+      "sourceLayer": "BEAM",
+      "geometry": {
+        "startX": 2111.0189999999998,
+        "startY": -97.626000000000005,
+        "endX": 2312.1849999999999,
+        "endY": -298.79199999999997,
+        "width": 35,
+        "depth": 70,
+        "rotationDegree": 135
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "b5",
+        "comments": "b5"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 21811.181,
+          "y": 4644.4709999999995
+        },
+        "rawEnd": {
+          "x": 22012.347000000002,
+          "y": 4443.3050000000003
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 21798.806,
+          "minY": 4430.9300000000003,
+          "maxX": 22012.347000000002,
+          "maxY": 4644.4709999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 2098.6439999999998,
+          "minY": -311.166,
+          "maxX": 2312.1849999999999,
+          "maxY": -97.626000000000005
+        },
+        "beamMark": "b5",
+        "beamMarkText": "b5",
+        "markSourceHandle": "1CE03E",
+        "markSourceLayer": "b-TEXT",
+        "markRawPoint": {
+          "x": 21862.508999999998,
+          "y": 4536.9279999999999
+        },
+        "markAnchorPoint": {
+          "x": 21862.508999999998,
+          "y": 4536.9279999999999
+        },
+        "markInsertionPoint": {
+          "x": 21889.782999999999,
+          "y": 4530.8670000000002
+        },
+        "markDistance": 22.25,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 35,
+          "depth": 70,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "35 x 70 cm | \u5C0F\u6881(b\u6216cb\u958B\u982D\u8005)",
+          "matchedPrefix": "b",
+          "sourceRowIndex": 1
+        },
+        "originalScannedGeometry": {
+          "width": 35,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0035",
+      "name": "b2",
+      "sourceHandle": "344AAD\u002B344AAE",
+      "sourceLayer": "BEAM",
+      "geometry": {
+        "startX": 1320,
+        "startY": -2830,
+        "endX": 1320,
+        "endY": -2305,
+        "width": 35,
+        "depth": 65,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "b2",
+        "comments": "b2-1(35x65)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 21020.162,
+          "y": 1912.096
+        },
+        "rawEnd": {
+          "x": 21020.162,
+          "y": 2437.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 21002.662,
+          "minY": 1912.096,
+          "maxX": 21037.662,
+          "maxY": 2437.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1302.5,
+          "minY": -2830,
+          "maxX": 1337.5,
+          "maxY": -2305
+        },
+        "beamMark": "b2",
+        "beamMarkText": "b2-1(35x65)",
+        "markSourceHandle": "64924",
+        "markSourceLayer": "b-TEXT",
+        "markRawPoint": {
+          "x": 20978.697,
+          "y": 2165.5050000000001
+        },
+        "markAnchorPoint": {
+          "x": 20978.697,
+          "y": 2165.5050000000001
+        },
+        "markInsertionPoint": {
+          "x": 20991.554,
+          "y": 2023.3620000000001
+        },
+        "markDistance": 23.965,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 35,
+          "depth": 65,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "b2-1(35x65)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 35,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0036",
+      "name": "WB2",
+      "sourceHandle": "5200F#0\u002B52010#0",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 50,
+        "startY": -3535,
+        "endX": 955,
+        "endY": -3535,
+        "width": 30,
+        "depth": 75,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "WB2",
+        "comments": "WB2(30x75)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 19750.162,
+          "y": 1207.096
+        },
+        "rawEnd": {
+          "x": 20655.162,
+          "y": 1207.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 19750.162,
+          "minY": 1192.096,
+          "maxX": 20655.162,
+          "maxY": 1222.096
+        },
+        "relativeBoundingBox": {
+          "minX": 50,
+          "minY": -3550,
+          "maxX": 955,
+          "maxY": -3520
+        },
+        "beamMark": "WB2",
+        "beamMarkText": "WB2(30x75)",
+        "markSourceHandle": "520CA",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 20180.273000000001,
+          "y": 1244.954
+        },
+        "markAnchorPoint": {
+          "x": 20180.273000000001,
+          "y": 1244.954
+        },
+        "markInsertionPoint": {
+          "x": 20049.559000000001,
+          "y": 1232.096
+        },
+        "markDistance": 22.856999999999999,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 30,
+          "depth": 75,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "WB2(30x75)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 30,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0037",
+      "name": "G2",
+      "sourceHandle": "52068\u002B5206B",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 155,
+        "startY": -835,
+        "endX": 940,
+        "endY": -835,
+        "width": 50,
+        "depth": 75,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "G2",
+        "comments": "G2-2"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 19855.162,
+          "y": 3907.096
+        },
+        "rawEnd": {
+          "x": 20640.162,
+          "y": 3907.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 19855.162,
+          "minY": 3882.096,
+          "maxX": 20640.162,
+          "maxY": 3932.096
+        },
+        "relativeBoundingBox": {
+          "minX": 155,
+          "minY": -860,
+          "maxX": 940,
+          "maxY": -810
+        },
+        "beamMark": "G2",
+        "beamMarkText": "G2-2",
+        "markSourceHandle": "520B5",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 20302.738000000001,
+          "y": 3957.096
+        },
+        "markAnchorPoint": {
+          "x": 20302.738000000001,
+          "y": 3957.096
+        },
+        "markInsertionPoint": {
+          "x": 20244.881000000001,
+          "y": 3942.096
+        },
+        "markDistance": 25,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 50,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "50 x 75 cm | \u5927\u6881(G\u6216CG\u958B\u982D\u8005)",
+          "matchedPrefix": "G",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 50,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0038",
+      "name": "G2",
+      "sourceHandle": "52069\u002B5206C",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1075,
+        "startY": -850,
+        "endX": 1550,
+        "endY": -850,
+        "width": 50,
+        "depth": 75,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "G2",
+        "comments": "G2-3"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 20775.162,
+          "y": 3892.096
+        },
+        "rawEnd": {
+          "x": 21250.162,
+          "y": 3892.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 20775.162,
+          "minY": 3867.096,
+          "maxX": 21250.162,
+          "maxY": 3917.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1075,
+          "minY": -875,
+          "maxX": 1550,
+          "maxY": -825
+        },
+        "beamMark": "G2",
+        "beamMarkText": "G2-3",
+        "markSourceHandle": "520B4",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 21010.162,
+          "y": 3942.096
+        },
+        "markAnchorPoint": {
+          "x": 21010.162,
+          "y": 3942.096
+        },
+        "markInsertionPoint": {
+          "x": 20952.305,
+          "y": 3927.096
+        },
+        "markDistance": 25,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 50,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "50 x 75 cm | \u5927\u6881(G\u6216CG\u958B\u982D\u8005)",
+          "matchedPrefix": "G",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 50,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0039",
+      "name": "CG2",
+      "sourceHandle": "5206A\u002B5206D",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1670,
+        "startY": -850,
+        "endX": 1994.0989999999999,
+        "endY": -850,
+        "width": 50,
+        "depth": 75,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "CG2",
+        "comments": "CG2-4"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 21370.162,
+          "y": 3892.096
+        },
+        "rawEnd": {
+          "x": 21694.260999999999,
+          "y": 3892.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 21370.162,
+          "minY": 3867.096,
+          "maxX": 21694.260999999999,
+          "maxY": 3917.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1670,
+          "minY": -875,
+          "maxX": 1994.0989999999999,
+          "maxY": -825
+        },
+        "beamMark": "CG2",
+        "beamMarkText": "CG2-4",
+        "markSourceHandle": "520B3",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 21512.263999999999,
+          "y": 3942.096
+        },
+        "markAnchorPoint": {
+          "x": 21512.263999999999,
+          "y": 3942.096
+        },
+        "markInsertionPoint": {
+          "x": 21438.692999999999,
+          "y": 3927.096
+        },
+        "markDistance": 25,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 50,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "50 x 75 cm | \u5927\u6881(G\u6216CG\u958B\u982D\u8005)",
+          "matchedPrefix": "CG",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 50,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0040",
+      "name": "G3",
+      "sourceHandle": "5206E\u002B52071",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 50,
+        "startY": -1435,
+        "endX": 955,
+        "endY": -1435,
+        "width": 50,
+        "depth": 75,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "G3",
+        "comments": "G3-2"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 19750.162,
+          "y": 3307.096
+        },
+        "rawEnd": {
+          "x": 20655.162,
+          "y": 3307.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 19750.162,
+          "minY": 3282.096,
+          "maxX": 20655.162,
+          "maxY": 3332.096
+        },
+        "relativeBoundingBox": {
+          "minX": 50,
+          "minY": -1460,
+          "maxX": 955,
+          "maxY": -1410
+        },
+        "beamMark": "G3",
+        "beamMarkText": "G3-2",
+        "markSourceHandle": "52115",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 20304.217000000001,
+          "y": 3357.096
+        },
+        "markAnchorPoint": {
+          "x": 20304.217000000001,
+          "y": 3357.096
+        },
+        "markInsertionPoint": {
+          "x": 20246.360000000001,
+          "y": 3342.096
+        },
+        "markDistance": 25,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 50,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "50 x 75 cm | \u5927\u6881(G\u6216CG\u958B\u982D\u8005)",
+          "matchedPrefix": "G",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 50,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0041",
+      "name": "G3",
+      "sourceHandle": "5206F\u002B52072",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1090,
+        "startY": -1435,
+        "endX": 1550,
+        "endY": -1435,
+        "width": 50,
+        "depth": 75,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "G3",
+        "comments": "G3-3"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 20790.162,
+          "y": 3307.096
+        },
+        "rawEnd": {
+          "x": 21250.162,
+          "y": 3307.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 20790.162,
+          "minY": 3282.096,
+          "maxX": 21250.162,
+          "maxY": 3332.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1090,
+          "minY": -1460,
+          "maxX": 1550,
+          "maxY": -1410
+        },
+        "beamMark": "G3",
+        "beamMarkText": "G3-3",
+        "markSourceHandle": "52116",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 21111.076000000001,
+          "y": 3357.096
+        },
+        "markAnchorPoint": {
+          "x": 21111.076000000001,
+          "y": 3357.096
+        },
+        "markInsertionPoint": {
+          "x": 21053.219000000001,
+          "y": 3342.096
+        },
+        "markDistance": 25,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 50,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "50 x 75 cm | \u5927\u6881(G\u6216CG\u958B\u982D\u8005)",
+          "matchedPrefix": "G",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 50,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0042",
+      "name": "G4",
+      "sourceHandle": "52076\u002B52079",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 50,
+        "startY": -2330,
+        "endX": 965,
+        "endY": -2330,
+        "width": 50,
+        "depth": 75,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "G4",
+        "comments": "G4-2"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 19750.162,
+          "y": 2412.096
+        },
+        "rawEnd": {
+          "x": 20665.162,
+          "y": 2412.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 19750.162,
+          "minY": 2387.096,
+          "maxX": 20665.162,
+          "maxY": 2437.096
+        },
+        "relativeBoundingBox": {
+          "minX": 50,
+          "minY": -2355,
+          "maxX": 965,
+          "maxY": -2305
+        },
+        "beamMark": "G4",
+        "beamMarkText": "G4-2",
+        "markSourceHandle": "520AA",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 20308.042000000001,
+          "y": 2462.096
+        },
+        "markAnchorPoint": {
+          "x": 20308.042000000001,
+          "y": 2462.096
+        },
+        "markInsertionPoint": {
+          "x": 20250.185000000001,
+          "y": 2447.096
+        },
+        "markDistance": 25,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 50,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "50 x 75 cm | \u5927\u6881(G\u6216CG\u958B\u982D\u8005)",
+          "matchedPrefix": "G",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 50,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0043",
+      "name": "G5",
+      "sourceHandle": "5207A\u002B5207B",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 50.000999999999998,
+        "startY": -2875,
+        "endX": 960,
+        "endY": -2875,
+        "width": 50,
+        "depth": 75,
+        "rotationDegree": 180
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "G5",
+        "comments": "G5-2"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 19750.163,
+          "y": 1867.096
+        },
+        "rawEnd": {
+          "x": 20660.162,
+          "y": 1867.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 19750.163,
+          "minY": 1842.096,
+          "maxX": 20660.162,
+          "maxY": 1892.096
+        },
+        "relativeBoundingBox": {
+          "minX": 50.000999999999998,
+          "minY": -2900,
+          "maxX": 960,
+          "maxY": -2850
+        },
+        "beamMark": "G5",
+        "beamMarkText": "G5-2",
+        "markSourceHandle": "520BB",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 20137.242999999999,
+          "y": 1913.962
+        },
+        "markAnchorPoint": {
+          "x": 20137.242999999999,
+          "y": 1913.962
+        },
+        "markInsertionPoint": {
+          "x": 20079.385999999999,
+          "y": 1898.962
+        },
+        "markDistance": 21.864999999999998,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 50,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "50 x 75 cm | \u5927\u6881(G\u6216CG\u958B\u982D\u8005)",
+          "matchedPrefix": "G",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 50,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0044",
+      "name": "G5",
+      "sourceHandle": "5207C\u002B5207D",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1065,
+        "startY": -2865,
+        "endX": 1625,
+        "endY": -2865,
+        "width": 70,
+        "depth": 65,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "G5",
+        "comments": "G5-3 (70x65)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 20765.162,
+          "y": 1877.096
+        },
+        "rawEnd": {
+          "x": 21325.162,
+          "y": 1877.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 20765.162,
+          "minY": 1842.096,
+          "maxX": 21325.162,
+          "maxY": 1912.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1065,
+          "minY": -2900,
+          "maxX": 1625,
+          "maxY": -2830
+        },
+        "beamMark": "G5",
+        "beamMarkText": "G5-3 (70x65)",
+        "markSourceHandle": "520BC",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 21040.598000000002,
+          "y": 1934.175
+        },
+        "markAnchorPoint": {
+          "x": 21040.598000000002,
+          "y": 1934.175
+        },
+        "markInsertionPoint": {
+          "x": 20867.026000000002,
+          "y": 1921.318
+        },
+        "markDistance": 22.079000000000001,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 70,
+          "depth": 65,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "G5-3 (70x65)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 70,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0045",
+      "name": "G5",
+      "sourceHandle": "5207F\u002BC1598",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1740,
+        "startY": -2860,
+        "endX": 1985,
+        "endY": -2860,
+        "width": 80,
+        "depth": 75,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "G5",
+        "comments": "G5-4(80x75)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 21440.162,
+          "y": 1882.096
+        },
+        "rawEnd": {
+          "x": 21685.162,
+          "y": 1882.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 21440.162,
+          "minY": 1842.096,
+          "maxX": 21685.162,
+          "maxY": 1922.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1740,
+          "minY": -2900,
+          "maxX": 1985,
+          "maxY": -2820
+        },
+        "beamMark": "G5",
+        "beamMarkText": "G5-4(80x75)",
+        "markSourceHandle": "520BD",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 21539.194,
+          "y": 1943.566
+        },
+        "markAnchorPoint": {
+          "x": 21539.194,
+          "y": 1943.566
+        },
+        "markInsertionPoint": {
+          "x": 21392.766,
+          "y": 1930.7090000000001
+        },
+        "markDistance": 21.469999999999999,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 80,
+          "depth": 75,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "G5-4(80x75)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 80,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0046",
+      "name": "BA",
+      "sourceHandle": "52081\u002B52085",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": -25,
+        "startY": -2700,
+        "endX": -25,
+        "endY": -2355,
+        "width": 50,
+        "depth": 75,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "BA",
+        "comments": "BA-2"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 19675.162,
+          "y": 2042.096
+        },
+        "rawEnd": {
+          "x": 19675.162,
+          "y": 2387.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 19650.162,
+          "minY": 2042.096,
+          "maxX": 19700.162,
+          "maxY": 2387.096
+        },
+        "relativeBoundingBox": {
+          "minX": -50,
+          "minY": -2700,
+          "maxX": 0,
+          "maxY": -2355
+        },
+        "beamMark": "BA",
+        "beamMarkText": "BA-2",
+        "markSourceHandle": "520A5",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 19625.162,
+          "y": 2207.096
+        },
+        "markAnchorPoint": {
+          "x": 19625.162,
+          "y": 2207.096
+        },
+        "markInsertionPoint": {
+          "x": 19640.162,
+          "y": 2147.8110000000001
+        },
+        "markDistance": 25,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 50,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "50 x 75 cm | \u5927\u6881(B\u6216CB\u958B\u982D\u8005)",
+          "matchedPrefix": "B",
+          "sourceRowIndex": 3
+        },
+        "originalScannedGeometry": {
+          "width": 50,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0047",
+      "name": "BB",
+      "sourceHandle": "5208A\u002B5208D",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 990,
+        "startY": -2235,
+        "endX": 990,
+        "endY": -1495,
+        "width": 50,
+        "depth": 75,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "BB",
+        "comments": "BB-3"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 20690.162,
+          "y": 2507.096
+        },
+        "rawEnd": {
+          "x": 20690.162,
+          "y": 3247.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 20665.162,
+          "minY": 2507.096,
+          "maxX": 20715.162,
+          "maxY": 3247.096
+        },
+        "relativeBoundingBox": {
+          "minX": 965,
+          "minY": -2235,
+          "maxX": 1015,
+          "maxY": -1495
+        },
+        "beamMark": "BB",
+        "beamMarkText": "BB-3",
+        "markSourceHandle": "5212C",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 20640.162,
+          "y": 2877.096
+        },
+        "markAnchorPoint": {
+          "x": 20640.162,
+          "y": 2877.096
+        },
+        "markInsertionPoint": {
+          "x": 20655.162,
+          "y": 2818.5250000000001
+        },
+        "markDistance": 25,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 50,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "50 x 75 cm | \u5927\u6881(B\u6216CB\u958B\u982D\u8005)",
+          "matchedPrefix": "B",
+          "sourceRowIndex": 3
+        },
+        "originalScannedGeometry": {
+          "width": 50,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0048",
+      "name": "BB",
+      "sourceHandle": "5208B\u002B5208E",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 990,
+        "startY": -1405,
+        "endX": 990,
+        "endY": -895,
+        "width": 50,
+        "depth": 75,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "BB",
+        "comments": "BB-4"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 20690.162,
+          "y": 3337.096
+        },
+        "rawEnd": {
+          "x": 20690.162,
+          "y": 3847.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 20665.162,
+          "minY": 3337.096,
+          "maxX": 20715.162,
+          "maxY": 3847.096
+        },
+        "relativeBoundingBox": {
+          "minX": 965,
+          "minY": -1405,
+          "maxX": 1015,
+          "maxY": -895
+        },
+        "beamMark": "BB",
+        "beamMarkText": "BB-4",
+        "markSourceHandle": "520B7",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 20640.162,
+          "y": 3592.096
+        },
+        "markAnchorPoint": {
+          "x": 20640.162,
+          "y": 3592.096
+        },
+        "markInsertionPoint": {
+          "x": 20655.162,
+          "y": 3532.8110000000001
+        },
+        "markDistance": 25,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 50,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "50 x 75 cm | \u5927\u6881(B\u6216CB\u958B\u982D\u8005)",
+          "matchedPrefix": "B",
+          "sourceRowIndex": 3
+        },
+        "originalScannedGeometry": {
+          "width": 50,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0049",
+      "name": "BB",
+      "sourceHandle": "5208C\u002B5208F",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 980,
+        "startY": -805,
+        "endX": 980,
+        "endY": -50,
+        "width": 50,
+        "depth": 75,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "BB",
+        "comments": "BB-5"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 20680.162,
+          "y": 3937.096
+        },
+        "rawEnd": {
+          "x": 20680.162,
+          "y": 4692.0959999999995
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 20655.162,
+          "minY": 3937.096,
+          "maxX": 20705.162,
+          "maxY": 4692.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 955,
+          "minY": -805,
+          "maxX": 1005,
+          "maxY": -50
+        },
+        "beamMark": "BB",
+        "beamMarkText": "BB-5",
+        "markSourceHandle": "5212D",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 20630.162,
+          "y": 4287.0959999999995
+        },
+        "markAnchorPoint": {
+          "x": 20630.162,
+          "y": 4287.0959999999995
+        },
+        "markInsertionPoint": {
+          "x": 20645.162,
+          "y": 4228.5249999999996
+        },
+        "markDistance": 25,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 50,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "50 x 75 cm | \u5927\u6881(B\u6216CB\u958B\u982D\u8005)",
+          "matchedPrefix": "B",
+          "sourceRowIndex": 3
+        },
+        "originalScannedGeometry": {
+          "width": 50,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0050",
+      "name": "BC",
+      "sourceHandle": "52090\u002B52091",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1645,
+        "startY": -1400,
+        "endX": 1645,
+        "endY": -900,
+        "width": 50,
+        "depth": 75,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "BC",
+        "comments": "BC-4"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 21345.162,
+          "y": 3342.096
+        },
+        "rawEnd": {
+          "x": 21345.162,
+          "y": 3842.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 21320.162,
+          "minY": 3342.096,
+          "maxX": 21370.162,
+          "maxY": 3842.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1620,
+          "minY": -1400,
+          "maxX": 1670,
+          "maxY": -900
+        },
+        "beamMark": "BC",
+        "beamMarkText": "BC-4",
+        "markSourceHandle": "520BA",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 21295.162,
+          "y": 3592.096
+        },
+        "markAnchorPoint": {
+          "x": 21295.162,
+          "y": 3592.096
+        },
+        "markInsertionPoint": {
+          "x": 21310.162,
+          "y": 3532.8110000000001
+        },
+        "markDistance": 25,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 50,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "50 x 75 cm | \u5927\u6881(B\u6216CB\u958B\u982D\u8005)",
+          "matchedPrefix": "B",
+          "sourceRowIndex": 3
+        },
+        "originalScannedGeometry": {
+          "width": 50,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0051",
+      "name": "BC",
+      "sourceHandle": "52094\u002B52095",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1660,
+        "startY": -2780,
+        "endX": 1660,
+        "endY": -2330,
+        "width": 70,
+        "depth": 65,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "BC",
+        "comments": "BC-2(70x65)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 21360.162,
+          "y": 1962.096
+        },
+        "rawEnd": {
+          "x": 21360.162,
+          "y": 2412.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 21325.162,
+          "minY": 1962.096,
+          "maxX": 21395.162,
+          "maxY": 2412.096
+        },
+        "relativeBoundingBox": {
+          "minX": 1625,
+          "minY": -2780,
+          "maxX": 1695,
+          "maxY": -2330
+        },
+        "beamMark": "BC",
+        "beamMarkText": "BC-2(70x65)",
+        "markSourceHandle": "5216C",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 21299.805,
+          "y": 2182.096
+        },
+        "markAnchorPoint": {
+          "x": 21299.805,
+          "y": 2182.096
+        },
+        "markInsertionPoint": {
+          "x": 21312.662,
+          "y": 2034.954
+        },
+        "markDistance": 25.356999999999999,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 70,
+          "depth": 65,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "BC-2(70x65)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 70,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0052",
+      "name": "CBC",
+      "sourceHandle": "52096\u002B52097",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1645,
+        "startY": -800,
+        "endX": 1645,
+        "endY": -435.87700000000001,
+        "width": 50,
+        "depth": 75,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "CBC",
+        "comments": "CBC-5"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 21345.162,
+          "y": 3942.096
+        },
+        "rawEnd": {
+          "x": 21345.162,
+          "y": 4306.2190000000001
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 21320.162,
+          "minY": 3942.096,
+          "maxX": 21370.162,
+          "maxY": 4306.2190000000001
+        },
+        "relativeBoundingBox": {
+          "minX": 1620,
+          "minY": -800,
+          "maxX": 1670,
+          "maxY": -435.87700000000001
+        },
+        "beamMark": "CBC",
+        "beamMarkText": "CBC-5",
+        "markSourceHandle": "5215C",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 21295.162,
+          "y": 4128.0129999999999
+        },
+        "markAnchorPoint": {
+          "x": 21295.162,
+          "y": 4128.0129999999999
+        },
+        "markInsertionPoint": {
+          "x": 21310.162,
+          "y": 4054.442
+        },
+        "markDistance": 25,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 50,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "50 x 75 cm | \u5927\u6881(B\u6216CB\u958B\u982D\u8005)",
+          "matchedPrefix": "CB",
+          "sourceRowIndex": 3
+        },
+        "originalScannedGeometry": {
+          "width": 50,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0053",
+      "name": "G2",
+      "sourceHandle": "52098\u002B52099",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": -285,
+        "startY": -855,
+        "endX": -60,
+        "endY": -855,
+        "width": 90,
+        "depth": 75,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "G2",
+        "comments": "G2-1(90x75)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 19415.162,
+          "y": 3887.096
+        },
+        "rawEnd": {
+          "x": 19640.162,
+          "y": 3887.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 19415.162,
+          "minY": 3842.096,
+          "maxX": 19640.162,
+          "maxY": 3932.096
+        },
+        "relativeBoundingBox": {
+          "minX": -285,
+          "minY": -900,
+          "maxX": -60,
+          "maxY": -810
+        },
+        "beamMark": "G2",
+        "beamMarkText": "G2-1(90x75)",
+        "markSourceHandle": "520B2",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 19550.802,
+          "y": 3954.9540000000002
+        },
+        "markAnchorPoint": {
+          "x": 19550.802,
+          "y": 3954.9540000000002
+        },
+        "markInsertionPoint": {
+          "x": 19407.23,
+          "y": 3942.096
+        },
+        "markDistance": 22.856999999999999,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 90,
+          "depth": 75,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "G2-1(90x75)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 90,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0054",
+      "name": "G3",
+      "sourceHandle": "5209A\u002B5209B",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": -285,
+        "startY": -1455,
+        "endX": -85,
+        "endY": -1455,
+        "width": 90,
+        "depth": 75,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "G3",
+        "comments": "G3-1(90x75)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 19415.162,
+          "y": 3287.096
+        },
+        "rawEnd": {
+          "x": 19615.162,
+          "y": 3287.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 19415.162,
+          "minY": 3242.096,
+          "maxX": 19615.162,
+          "maxY": 3332.096
+        },
+        "relativeBoundingBox": {
+          "minX": -285,
+          "minY": -1500,
+          "maxX": -85,
+          "maxY": -1410
+        },
+        "beamMark": "G3",
+        "beamMarkText": "G3-1(90x75)",
+        "markSourceHandle": "520AE",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 19541.558000000001,
+          "y": 3355.5839999999998
+        },
+        "markAnchorPoint": {
+          "x": 19541.558000000001,
+          "y": 3355.5839999999998
+        },
+        "markInsertionPoint": {
+          "x": 19397.987000000001,
+          "y": 3342.7269999999999
+        },
+        "markDistance": 23.488,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 90,
+          "depth": 75,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "G3-1(90x75)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 90,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0055",
+      "name": "G4",
+      "sourceHandle": "5209C\u002B5209D",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": -285,
+        "startY": -2280,
+        "endX": -85,
+        "endY": -2280,
+        "width": 80,
+        "depth": 75,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "G4",
+        "comments": "G4-1(80x75)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 19415.162,
+          "y": 2462.096
+        },
+        "rawEnd": {
+          "x": 19615.162,
+          "y": 2462.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 19415.162,
+          "minY": 2422.096,
+          "maxX": 19615.162,
+          "maxY": 2502.096
+        },
+        "relativeBoundingBox": {
+          "minX": -285,
+          "minY": -2320,
+          "maxX": -85,
+          "maxY": -2240
+        },
+        "beamMark": "G4",
+        "beamMarkText": "G4-1(80x75)",
+        "markSourceHandle": "520AB",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 19549.496999999999,
+          "y": 2538.0549999999998
+        },
+        "markAnchorPoint": {
+          "x": 19549.496999999999,
+          "y": 2538.0549999999998
+        },
+        "markInsertionPoint": {
+          "x": 19405.924999999999,
+          "y": 2525.1979999999999
+        },
+        "markDistance": 35.959000000000003,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 80,
+          "depth": 75,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "G4-1(80x75)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 80,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0056",
+      "name": "G5",
+      "sourceHandle": "5209E\u002B5209F",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": -255,
+        "startY": -2860,
+        "endX": -50,
+        "endY": -2860,
+        "width": 80,
+        "depth": 75,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "G5",
+        "comments": "G5-1(80x75)"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 19445.162,
+          "y": 1882.096
+        },
+        "rawEnd": {
+          "x": 19650.162,
+          "y": 1882.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 19445.162,
+          "minY": 1842.096,
+          "maxX": 19650.162,
+          "maxY": 1922.096
+        },
+        "relativeBoundingBox": {
+          "minX": -255,
+          "minY": -2900,
+          "maxX": -50,
+          "maxY": -2820
+        },
+        "beamMark": "G5",
+        "beamMarkText": "G5-1(80x75)",
+        "markSourceHandle": "520CD",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 19540.162,
+          "y": 1946.048
+        },
+        "markAnchorPoint": {
+          "x": 19540.162,
+          "y": 1946.048
+        },
+        "markInsertionPoint": {
+          "x": 19396.591,
+          "y": 1933.191
+        },
+        "markDistance": 23.952000000000002,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 80,
+          "depth": 75,
+          "unit": "cm",
+          "source": "MarkSuffix",
+          "sourceText": "G5-1(80x75)",
+          "matchedPrefix": ""
+        },
+        "originalScannedGeometry": {
+          "width": 80,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0057",
+      "name": "BB",
+      "sourceHandle": "520A0\u002B520A1",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 990,
+        "startY": -3520,
+        "endX": 990.00099999999998,
+        "endY": -2900,
+        "width": 50,
+        "depth": 75,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "BB",
+        "comments": "BB-1"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 20690.162,
+          "y": 1222.096
+        },
+        "rawEnd": {
+          "x": 20690.163,
+          "y": 1842.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 20665.162,
+          "minY": 1222.096,
+          "maxX": 20715.162,
+          "maxY": 1842.096
+        },
+        "relativeBoundingBox": {
+          "minX": 965,
+          "minY": -3520,
+          "maxX": 1015,
+          "maxY": -2900
+        },
+        "beamMark": "BB",
+        "beamMarkText": "BB-1",
+        "markSourceHandle": "520A7",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 20640.162,
+          "y": 1502.096
+        },
+        "markAnchorPoint": {
+          "x": 20640.162,
+          "y": 1502.096
+        },
+        "markInsertionPoint": {
+          "x": 20655.162,
+          "y": 1449.954
+        },
+        "markDistance": 25.001000000000001,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 50,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "50 x 75 cm | \u5927\u6881(B\u6216CB\u958B\u982D\u8005)",
+          "matchedPrefix": "B",
+          "sourceRowIndex": 3
+        },
+        "originalScannedGeometry": {
+          "width": 49.999000000000002,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0058",
+      "name": "BA",
+      "sourceHandle": "52127\u002B52128",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 120.001,
+        "startY": -810,
+        "endX": 120.001,
+        "endY": -50,
+        "width": 50,
+        "depth": 75,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "BA",
+        "comments": "BA\u0027-5"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 19820.163,
+          "y": 3932.096
+        },
+        "rawEnd": {
+          "x": 19820.163,
+          "y": 4692.0959999999995
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 19795.163,
+          "minY": 3932.096,
+          "maxX": 19845.163,
+          "maxY": 4692.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 95.001000000000005,
+          "minY": -810,
+          "maxX": 145.001,
+          "maxY": -50
+        },
+        "beamMark": "BA",
+        "beamMarkText": "BA\u0027-5",
+        "markSourceHandle": "52129",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 19767.306,
+          "y": 4307.0959999999995
+        },
+        "markAnchorPoint": {
+          "x": 19767.306,
+          "y": 4307.0959999999995
+        },
+        "markInsertionPoint": {
+          "x": 19785.163,
+          "y": 4241.3819999999996
+        },
+        "markDistance": 27.856999999999999,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 50,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "50 x 75 cm | \u5927\u6881(B\u6216CB\u958B\u982D\u8005)",
+          "matchedPrefix": "B",
+          "sourceRowIndex": 3
+        },
+        "originalScannedGeometry": {
+          "width": 50,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0059",
+      "name": "k1",
+      "sourceHandle": "64915\u002B64916",
+      "sourceLayer": "BEAM",
+      "geometry": {
+        "startX": 0,
+        "startY": -2490,
+        "endX": 495,
+        "endY": -2490,
+        "width": 30,
+        "depth": 60,
+        "rotationDegree": 0
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "k1",
+        "comments": "k1"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 19700.162,
+          "y": 2252.096
+        },
+        "rawEnd": {
+          "x": 20195.162,
+          "y": 2252.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 19700.162,
+          "minY": 2237.096,
+          "maxX": 20195.162,
+          "maxY": 2267.096
+        },
+        "relativeBoundingBox": {
+          "minX": 0,
+          "minY": -2505,
+          "maxX": 495,
+          "maxY": -2475
+        },
+        "beamMark": "k1",
+        "beamMarkText": "k1",
+        "markSourceHandle": "1C9F08",
+        "markSourceLayer": "b-TEXT",
+        "markRawPoint": {
+          "x": 19947.662,
+          "y": 2292.096
+        },
+        "markAnchorPoint": {
+          "x": 19947.662,
+          "y": 2292.096
+        },
+        "markInsertionPoint": {
+          "x": 19931.948,
+          "y": 2277.096
+        },
+        "markDistance": 25,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 30,
+          "depth": 60,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "30 x 60 cm | \u5C0F\u6881(k\u6216ck\u958B\u982D\u8005)",
+          "matchedPrefix": "k",
+          "sourceRowIndex": 2
+        },
+        "originalScannedGeometry": {
+          "width": 30,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0060",
+      "name": "b1",
+      "sourceHandle": "6527D\u002B6527E",
+      "sourceLayer": "BEAM",
+      "geometry": {
+        "startX": 512.5,
+        "startY": -2850,
+        "endX": 512.5,
+        "endY": -2355,
+        "width": 35,
+        "depth": 70,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "b1",
+        "comments": "b1-1"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 20212.662,
+          "y": 1892.096
+        },
+        "rawEnd": {
+          "x": 20212.662,
+          "y": 2387.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 20195.162,
+          "minY": 1892.096,
+          "maxX": 20230.162,
+          "maxY": 2387.096
+        },
+        "relativeBoundingBox": {
+          "minX": 495,
+          "minY": -2850,
+          "maxX": 530,
+          "maxY": -2355
+        },
+        "beamMark": "b1",
+        "beamMarkText": "b1-1",
+        "markSourceHandle": "64914",
+        "markSourceLayer": "b-TEXT",
+        "markRawPoint": {
+          "x": 20252.485000000001,
+          "y": 2162.096
+        },
+        "markAnchorPoint": {
+          "x": 20252.485000000001,
+          "y": 2162.096
+        },
+        "markInsertionPoint": {
+          "x": 20267.485000000001,
+          "y": 2114.9540000000002
+        },
+        "markDistance": 22.323,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 35,
+          "depth": 70,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "35 x 70 cm | \u5C0F\u6881(b\u6216cb\u958B\u982D\u8005)",
+          "matchedPrefix": "b",
+          "sourceRowIndex": 1
+        },
+        "originalScannedGeometry": {
+          "width": 35,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0061",
+      "name": "DB2",
+      "sourceHandle": "C1515\u002BC1516",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": 1834.153,
+        "startY": -64.141999999999996,
+        "endX": 2360.4929999999999,
+        "endY": -590.48199999999997,
+        "width": 40,
+        "depth": 75,
+        "rotationDegree": 135
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "DB2",
+        "comments": "DB2"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 21534.314999999999,
+          "y": 4677.9539999999997
+        },
+        "rawEnd": {
+          "x": 22060.654999999999,
+          "y": 4151.6139999999996
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 21531.887999999999,
+          "minY": 4148.2790000000005,
+          "maxX": 22074.796999999999,
+          "maxY": 4692.0959999999995
+        },
+        "relativeBoundingBox": {
+          "minX": 1831.7260000000001,
+          "minY": -593.81799999999998,
+          "maxX": 2374.6350000000002,
+          "maxY": -50
+        },
+        "beamMark": "DB2",
+        "beamMarkText": "DB2",
+        "markSourceHandle": "C1518",
+        "markSourceLayer": "G-TEXT",
+        "markRawPoint": {
+          "x": 21733.165000000001,
+          "y": 4415.9719999999998
+        },
+        "markAnchorPoint": {
+          "x": 21733.165000000001,
+          "y": 4415.9719999999998
+        },
+        "markInsertionPoint": {
+          "x": 21772.056,
+          "y": 4398.2939999999999
+        },
+        "markDistance": 24.640999999999998,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 40,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "40 x 75 cm | \u8ECA\u9053\u908A\u6881(DB\u958B\u982D\u8005)",
+          "matchedPrefix": "DB",
+          "sourceRowIndex": 5
+        },
+        "originalScannedGeometry": {
+          "width": 40,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0062",
+      "name": "BA",
+      "sourceHandle": "ECF9A\u002BECF9B",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": -25,
+        "startY": -2240,
+        "endX": -25,
+        "endY": -1500,
+        "width": 50,
+        "depth": 75,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "BA",
+        "comments": "BA-3"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 19675.162,
+          "y": 2502.096
+        },
+        "rawEnd": {
+          "x": 19675.162,
+          "y": 3242.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 19650.162,
+          "minY": 2502.096,
+          "maxX": 19700.162,
+          "maxY": 3242.096
+        },
+        "relativeBoundingBox": {
+          "minX": -50,
+          "minY": -2240,
+          "maxX": 0,
+          "maxY": -1500
+        },
+        "beamMark": "BA",
+        "beamMarkText": "BA-3",
+        "markSourceHandle": "ECF9E",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 19625.162,
+          "y": 2865.779
+        },
+        "markAnchorPoint": {
+          "x": 19625.162,
+          "y": 2865.779
+        },
+        "markInsertionPoint": {
+          "x": 19640.162,
+          "y": 2806.4929999999999
+        },
+        "markDistance": 25,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 50,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "50 x 75 cm | \u5927\u6881(B\u6216CB\u958B\u982D\u8005)",
+          "matchedPrefix": "B",
+          "sourceRowIndex": 3
+        },
+        "originalScannedGeometry": {
+          "width": 50,
+          "depth": 60
+        }
+      }
+    },
+    {
+      "type": "Beam",
+      "id": "BEAM-0063",
+      "name": "BA",
+      "sourceHandle": "ECF9C\u002BECF9D",
+      "sourceLayer": "GIRDER",
+      "geometry": {
+        "startX": -25,
+        "startY": -1410,
+        "endX": -25,
+        "endY": -900,
+        "width": 50,
+        "depth": 75,
+        "rotationDegree": 90
+      },
+      "revit": {
+        "category": "StructuralFraming",
+        "familyType": "",
+        "baseLevel": "B4F",
+        "baseOffset": 0,
+        "floorName": "B4F",
+        "mark": "BA",
+        "comments": "BA-4"
+      },
+      "metadata": {
+        "entityType": "LinePair",
+        "extractionMethod": "ParallelLinePairCenterline",
+        "rawStart": {
+          "x": 19675.162,
+          "y": 3332.096
+        },
+        "rawEnd": {
+          "x": 19675.162,
+          "y": 3842.096
+        },
+        "origin": {
+          "x": 19700.162,
+          "y": 4742.0959999999995
+        },
+        "boundingBox": {
+          "minX": 19650.162,
+          "minY": 3332.096,
+          "maxX": 19700.162,
+          "maxY": 3842.096
+        },
+        "relativeBoundingBox": {
+          "minX": -50,
+          "minY": -1410,
+          "maxX": 0,
+          "maxY": -900
+        },
+        "beamMark": "BA",
+        "beamMarkText": "BA-4",
+        "markSourceHandle": "ECF9F",
+        "markSourceLayer": "GY-TEXT",
+        "markRawPoint": {
+          "x": 19625.162,
+          "y": 3575.799
+        },
+        "markAnchorPoint": {
+          "x": 19625.162,
+          "y": 3575.799
+        },
+        "markInsertionPoint": {
+          "x": 19640.162,
+          "y": 3515.799
+        },
+        "markDistance": 25,
+        "markSearchDistance": 200,
+        "markAssignmentMethod": "Direct",
+        "inheritedFromBeamHandles": "",
+        "inheritedBeamMark": "",
+        "diagonalEndpointMarkDistance": 0,
+        "diagonalEndpoint": "",
+        "beamSize": {
+          "width": 50,
+          "depth": 75,
+          "unit": "cm",
+          "source": "TextFrameRule",
+          "sourceText": "50 x 75 cm | \u5927\u6881(B\u6216CB\u958B\u982D\u8005)",
+          "matchedPrefix": "B",
+          "sourceRowIndex": 3
+        },
+        "originalScannedGeometry": {
+          "width": 50,
+          "depth": 60
+        }
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "handle": "520E4",
+      "layer": "GIRDER",
+      "reason": "Beam boundary segment was not paired."
+    },
+    {
+      "handle": "52112#0",
+      "layer": "GIRDER",
+      "reason": "Beam boundary segment was not paired."
+    },
+    {
+      "handle": "52118#0",
+      "layer": "GIRDER",
+      "reason": "Beam boundary segment was not paired."
+    },
+    {
+      "handle": "52126#0\u002B52126#1",
+      "layer": "GIRDER",
+      "reason": "Beam boundary segment was not paired."
+    },
+    {
+      "handle": "52126#2",
+      "layer": "GIRDER",
+      "reason": "Beam boundary segment was not paired."
+    },
+    {
+      "handle": "5212E#0",
+      "layer": "GIRDER",
+      "reason": "Beam boundary segment was not paired."
+    },
+    {
+      "handle": "205091#2",
+      "layer": "GIRDER",
+      "reason": "Beam boundary segment was not paired."
+    },
+    {
+      "handle": "20512C#0",
+      "layer": "GIRDER",
+      "reason": "Beam boundary segment was not paired."
+    },
+    {
+      "handle": "27D565",
+      "layer": "GIRDER",
+      "reason": "Beam boundary segment was not paired."
+    },
+    {
+      "handle": "27D574#0",
+      "layer": "GIRDER",
+      "reason": "Beam boundary segment was not paired."
+    },
+    {
+      "handle": "27D57D#0",
+      "layer": "GIRDER",
+      "reason": "Beam boundary segment was not paired."
+    }
+  ]
+}

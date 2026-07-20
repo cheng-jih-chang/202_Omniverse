@@ -1,0 +1,25 @@
+﻿Created: 2026-07-20 11:50:24
+Project: Omniverse
+ScriptDir: C:\Users\sunny\Project\202_Omniverse
+RunDir: C:\Users\sunny\Project\202_Omniverse
+ProjectRoot: C:\Users\sunny\Project\202_Omniverse
+Format: Bundle
+OutputDirectory: C:\Users\sunny\Project\202_Omniverse\AIContext-20260720-115024
+BundlePath: C:\Users\sunny\Project\202_Omniverse\AIContext-20260720-115024\AIContext-20260720-115024.md
+CopyDirectory: 
+CopiedFileCount: 0
+BundledFileCount: 11
+SkippedFileCount: 0
+
+Input paths:
+convert2usd\pyproject.toml
+convert2usd\README.md
+convert2usd\src\column_usd\__init__.py
+convert2usd\src\column_usd\cli.py
+convert2usd\src\column_usd\converter.py
+convert2usd\tests\test_converter.py
+convert2usd\input\1F_building-columns.json
+convert2usd\input\1F_building-beams.json
+convert2usd\input\1F_building-slabs.json
+convert2usd\input\1F_building-walls.json
+convert2usd\output\1F_building-columns.usda
